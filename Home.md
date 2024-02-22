@@ -20,7 +20,7 @@
 * Ativ 1 - OK
 * Ativ 2 - OK
 * Ativ 3 - OK
-* Ativ 4 - 
+* Ativ 4 - https://github.com/DanielVAraujo/htmlcssjs
 * Ativ 5 - 
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
