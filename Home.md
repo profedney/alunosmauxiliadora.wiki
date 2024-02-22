@@ -54,7 +54,7 @@ site https://insomniazzz0.github.io/htmlcssjs/
 
 * Ativ 1 - Ok
 * Ativ 2 - 
-* Ativ 3 - 
+* Ativ 3 - OK
 * Ativ 4 -
 * Ativ 5 - 
 
