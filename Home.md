@@ -4,10 +4,11 @@
 
 * Repositório GitHub: https://github.com/profedney
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
-* Ativ 4 - 
+* Ativ 1 - Liberdade, moral e ética
+* Ativ 2 - apresentação TI
+* Ativ 3 - Questões portal sequencial
+* Ativ 4 - Site HTML, CSS, JS - Repositório:
+* Site:
 * Ativ 5 - 
 
 
@@ -16,9 +17,9 @@
 
 ### DANIEL VITAL ARAUJO5
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 - 
 * Ativ 5 - 
 
@@ -41,15 +42,15 @@
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - Ok
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 - 
 * Ativ 5 - 
 
 ### IAGHO MARTINS CARLOS
 
-* Ativ 1 - 
+* Ativ 1 - Ok
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 -
@@ -57,7 +58,7 @@
 
 ### ISABELA RUBINHO MARTINS
 
-* Ativ 1 - 
+* Ativ 1 - OK
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
@@ -65,42 +66,42 @@
 
 ### JHONATHAN MARQUES SATURNINO
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 -
 * Ativ 5 - 
 
 ### JOÃO PEDRO MACIEL SOUSA
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 -
 * Ativ 5 -
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 - 
 * Ativ 5 - 
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 -
 * Ativ 5 - 
 
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 1 - OK
+* Ativ 2 - OK
+* Ativ 3 - OK
 * Ativ 4 -
 * Ativ 5 - 
