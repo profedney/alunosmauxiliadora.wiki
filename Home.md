@@ -8,7 +8,7 @@
 * Ativ 2 - apresentação TI
 * Ativ 3 - Questões portal sequencial
 * Ativ 4 - Site HTML, CSS, JS - Repositório:https://github.com/profedney/htmlcssjs
-* Site:
+* Site:https://profedney.github.io/htmlcssjs/
 * Ativ 5 - 
 
 
