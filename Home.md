@@ -14,7 +14,7 @@
 
 ## Atividades Ética
 
-### Aluno1
+### DANIEL VITAL ARAUJO5
 
 * Ativ 1 - 
 * Ativ 2 - 
@@ -22,7 +22,82 @@
 * Ativ 4 - 
 * Ativ 5 - 
 
-### Aluno2
+### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 - 
+
+### GRAZIELLY VITÓRIA OLIVEIRA TEODORO
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 -
+
+
+### GUSTAVO SILVA DE OLIVEIRA
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+
+### IAGHO MARTINS CARLOS
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 - 
+
+### ISABELA RUBINHO MARTINS
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+
+### JHONATHAN MARQUES SATURNINO
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 - 
+
+### JOÃO PEDRO MACIEL SOUSA
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 -
+
+
+### MARIA EDUARDA VIEIRA DA CRUZ
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+
+### TATIANE MUNIZ
+
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
+* Ativ 5 - 
+
+
+### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - 
 * Ativ 2 - 
