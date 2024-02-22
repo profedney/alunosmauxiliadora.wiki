@@ -7,7 +7,7 @@
 * Ativ 1 - Liberdade, moral e ética
 * Ativ 2 - apresentação TI
 * Ativ 3 - Questões portal sequencial
-* Ativ 4 - Site HTML, CSS, JS - Repositório:https://github.com/profedney
+* Ativ 4 - Site HTML, CSS, JS - Repositório:https://github.com/profedney/htmlcssjs
 * Site:
 * Ativ 5 - 
 
