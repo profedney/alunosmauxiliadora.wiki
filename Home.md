@@ -78,7 +78,8 @@ https://github.com/IsahMr/htmcssjs
 * Ativ 1 - OK
 * Ativ 2 - OK
 * Ativ 3 - OK
-* Ativ 4 - repositorio https://bolodepotecincoreais.github.io/htmlccsjs/
+* Ativ 4 - site https://bolodepotecincoreais.github.io/htmlccsjs/
+repositorio https://github.com/bolodepotecincoreais/htmlccsjs
 * Ativ 5 -
 
 
