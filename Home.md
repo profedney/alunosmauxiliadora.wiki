@@ -109,4 +109,4 @@ repositorio https://github.com/bolodepotecincoreais/htmlccsjs
 * Ativ 3 - OK
 * Ativ 4 - Repositório: https://github.com/Vinicius-X/htmlcssjs
 Site: https://vinicius-x.github.io/htmlcssjs/
-* Ativ 5 - Repositório:https://github.com/Vinicius-X/atv5 Site: https://vinicius-x.github.io/atv5/
+* Ativ 5 - Repositório: https://github.com/Vinicius-X/atv5 Site: https://vinicius-x.github.io/atv5/
