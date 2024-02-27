@@ -69,7 +69,7 @@
 ### JHONATHAN MARQUES SATURNINO
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://github.com/jhowMarqs/musica-html
 * Ativ 3 - 
 * Ativ 4 -
 * Ativ 5 - 
