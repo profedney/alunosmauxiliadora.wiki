@@ -59,21 +59,21 @@
 
 ### ISABELA RUBINHO MARTINS
 
-* Ativ 1 - OK
+* Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 - 
-* Ativ 4 - https://github.com/IsahMr/htmcssjs site https://isahmr.github.io/htmcssjs/
-* Ativ 5 - https://github.com/IsahMr?tab=repositories site https://isahmr.github.io/atv5/
-* Ativ 6 - https://docs.google.com/document/d/1fpRvEjxtU7HXfOyZZqio14N7HnN109ThMH-5T2THJ-8/edit?usp=sharing
+* Ativ 4 - 
+* Ativ 5 - 
+* Ativ 6 - 
 
 ### JHONATHAN MARQUES SATURNINO
 
-* Ativ 1 - OK
-* Ativ 2 - OK
-* Ativ 3 - OK
-* Ativ 4 -repositorio:https://github.com/jhowMarqs/html site:https://jhowmarqs.github.io/html/
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 -
 * Ativ 5 - 
-* Ativ 6 - https://docs.google.com/document/d/1fpRvEjxtU7HXfOyZZqio14N7HnN109ThMH-5T2THJ-8/edit?usp=sharing
+* Ativ 6 - 
 
 ### JOÃO PEDRO MACIEL SOUSA
 
