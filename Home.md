@@ -19,9 +19,9 @@
 
 * Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - OK
-* Ativ 4 - Repositório:https://github.com/DanielVAraujo/htmlcssjs
-* Ativ 5 - : https://danielvaraujo.github.io/htmlcssjs/* Ativ 5 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 -  
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
 
@@ -42,19 +42,18 @@
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
-* Ativ 1 - Ok
-* Ativ 2 - OK
-* Ativ 3 - OK
-* Ativ 4 - repositorio https://github.com/insomniaZzz0/htmlcssjs
-site https://insomniazzz0.github.io/htmlcssjs/
-* Ativ 5 - https://insomniazzz0.github.io/htmlcssjs/ repositorio https://github.com/insomniaZzz0?tab=repositories
-* Ativ 6 - https://docs.google.com/document/d/1fpRvEjxtU7HXfOyZZqio14N7HnN109ThMH-5T2THJ-8/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+* Ativ 6 - 
 
 ### IAGHO MARTINS CARLOS
 
-* Ativ 1 - Ok
+* Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - OK
+* Ativ 3 - 
 * Ativ 4 -
 * Ativ 5 - 
 
