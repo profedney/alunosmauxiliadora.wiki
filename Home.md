@@ -17,12 +17,11 @@
 
 ### DANIEL VITAL ARAUJO5
 
-* Ativ 1 - OK
-* Ativ 2 - OK
+* Ativ 1 - 
+* Ativ 2 - 
 * Ativ 3 - OK
 * Ativ 4 - Repositório:https://github.com/DanielVAraujo/htmlcssjs
-Site Ativ 4: https://danielvaraujo.github.io/htmlcssjs/
-* Ativ 5 - 
+* Ativ 5 - : https://danielvaraujo.github.io/htmlcssjs/* Ativ 5 - 
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
 
