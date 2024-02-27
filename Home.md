@@ -87,14 +87,12 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - OK
-* Ativ 2 - OK
-* Ativ 3 - OK
-* Ativ 4 - Repositório: https: //github.com/maducz/htmlcssjs
-  Site: https://maducz.github.io/htmlcssjs/
-* Ativ 5 - Repositório: https://github.com/maducz/Atividade-5
-  Site: https://maducz.github.io/Atividade-5/
-* Ativ 6 - https://docs.google.com/document/d/1fpRvEjxtU7HXfOyZZqio14N7HnN109ThMH-5T2THJ-8/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+* Ativ 6 - 
 
 ### TATIANE MUNIZ
 
