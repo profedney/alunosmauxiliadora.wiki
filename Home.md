@@ -4,11 +4,10 @@
 
 * Repositório GitHub: https://github.com/profedney
 
-* Ativ 1 - Liberdade, moral e ética
-* Ativ 2 - apresentação TI
-* Ativ 3 - Questões portal sequencial
-* Ativ 4 - Site HTML, CSS, JS - Repositório:https://github.com/profedney/htmlcssjs
-* Site:https://profedney.github.io/htmlcssjs/
+* Ativ 1 - pagina parédia
+* Ativ 2 - meta tags e links
+* Ativ 3 - 
+* Ativ 4 - 
 * Ativ 5 - 
 * Ativ 6 -
 
