@@ -87,8 +87,10 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - 
-* Ativ 2 - 
+* Ativ 1 - Repositório: https://github.com/maducz/Atividade-1-2
+Site: file:///C:/Users/PROATEC/Documents/Par%C3%B3dia/pagina2.html
+* Ativ 2 - Repositório: https://github.com/maducz/Atividade-1-2
+Site: file:///C:/Users/PROATEC/Documents/Par%C3%B3dia/index.html
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
