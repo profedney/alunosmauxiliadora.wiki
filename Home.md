@@ -4,7 +4,7 @@
 
 * Repositório GitHub: https://github.com/profedney
 
-* Ativ 1 - pagina parédia
+* Ativ 1 - pagina paródia
 * Ativ 2 - meta tags e links
 * Ativ 3 - 
 * Ativ 4 - 
