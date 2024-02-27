@@ -77,13 +77,12 @@
 
 ### JOÃO PEDRO MACIEL SOUSA
 
-* Ativ 1 - OK
-* Ativ 2 - OK
-* Ativ 3 - OK
-* Ativ 4 - site https://bolodepotecincoreais.github.io/htmlccsjs/
-repositorio https://github.com/bolodepotecincoreais/htmlccsjs
-* Ativ 5 - site https://bolodepotecincoreais.github.io/atv-5/ repositorio https://github.com/bolodepotecincoreais/atv-5
-* Ativ 6 - https://docs.google.com/document/d/1fpRvEjxtU7HXfOyZZqio14N7HnN109ThMH-5T2THJ-8/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - 
+* Ativ 6 - 
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
