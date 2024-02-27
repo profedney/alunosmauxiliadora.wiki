@@ -106,7 +106,7 @@
 ### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Repositório: https://github.com/Vinicius-X/atividade2 Site: https://vinicius-x.github.io/atividade2
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
