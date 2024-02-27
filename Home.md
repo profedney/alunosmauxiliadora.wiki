@@ -43,7 +43,7 @@
 ### GUSTAVO SILVA DE OLIVEIRA
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 -repositorio https://github.com/insomniaZzz0/musica.html site
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
