@@ -78,7 +78,7 @@
 ### JOÃO PEDRO MACIEL SOUSA
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - site https://bolodepotecincoreais.github.io/atividade2/ repositorio https://github.com/bolodepotecincoreais/atividade2
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 5 - 
