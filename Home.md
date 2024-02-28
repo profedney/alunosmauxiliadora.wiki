@@ -44,7 +44,7 @@
 
 * Ativ 1 - 
 * Ativ 2 -repositorio https://github.com/insomniaZzz0/musica.html site https://insomniazzz0.github.io/musica.html/
-* Ativ 3 - repositorio:https://github.com/insomniaZzz0/biogafia.html site:file:///C:/Users/GustavoSilvaDeOlivei/Downloads/biografia/index.html
+* Ativ 3 - repositorio:https://github.com/insomniaZzz0/biogafia.html site:https://insomniazzz0.github.io/biogafia.html/
 * Ativ 4 - 
 * Ativ 5 - 
 * Ativ 6 - 
