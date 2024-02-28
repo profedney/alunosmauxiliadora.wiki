@@ -79,7 +79,7 @@
 
 * Ativ 1 - 
 * Ativ 2 - site https://bolodepotecincoreais.github.io/atividade2/ repositorio https://github.com/bolodepotecincoreais/atividade2
-* Ativ 3 - 
+* Ativ 3 - repositorio https://github.com/bolodepotecincoreais/site-web-pessoal site file:///C:/Users/Jo%C3%A3oPedroMacielSousa/Desktop/atividade/index.html
 * Ativ 4 - 
 * Ativ 5 - 
 * Ativ 6 - 
