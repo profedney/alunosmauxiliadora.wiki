@@ -6,7 +6,7 @@
 
 * Ativ 1 - pagina paródia
 * Ativ 2 - meta tags e links
-* Ativ 3 - 
+* Ativ 3 - biografia pessoal
 * Ativ 4 - 
 * Ativ 5 - 
 * Ativ 6 -
