@@ -20,6 +20,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://danielvaraujo.github.io/Atividade-2/
 * Ativ 3 - https://github.com/DanielVAraujo/Atividade-3
+Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - 
 * Ativ 5 -  
 
