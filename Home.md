@@ -103,6 +103,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 2 - Repositório: https://github.com/Tatianemun/Atividade-2
            Site: https://tatianemun.github.io/Atividade-2/
 * Ativ 3 - Repositório: https://github.com/Tatianemun/Atividade-3---Autobiografia
+           Site: https://tatianemun.github.io/Atividade-3---Autobiografia/
 * Ativ 4 - 
 * Ativ 5 - 
 * Ativ 6 - 
