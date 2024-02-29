@@ -92,7 +92,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
   Site: https://maducz.github.io/Atividade-1-2/
 * Ativ 2 - Repositório: https://github.com/maducz/Atividade-1-2
   Site: https://maducz.github.io/Atividade-1-2/pagina2.html
-* Ativ 3 - Repositório: https://github.com/maducz/Atividade3B/settings/pages
+* Ativ 3 - Repositório: https://github.com/maducz/Atividade3B
   Site: https://maducz.github.io/Atividade3B/
 * Ativ 4 - ok
 * Ativ 5 - 
