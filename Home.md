@@ -17,7 +17,7 @@
 
 ### DANIEL VITAL ARAUJO
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - Repositório:https://github.com/DanielVAraujo/Atividade-2 Site:https://danielvaraujo.github.io/Atividade-2/
 * Ativ 3 - Repositório:https://github.com/DanielVAraujo/Atividade-3
 Site: https://danielvaraujo.github.io/Atividade-3/
@@ -43,7 +43,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 -repositorio https://github.com/insomniaZzz0/musica.html site https://insomniazzz0.github.io/musica.html/
 * Ativ 3 - repositorio:https://github.com/insomniaZzz0/biogafia.html site:https://insomniazzz0.github.io/biogafia.html/
 * Ativ 4 - ok
@@ -52,7 +52,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### IAGHO MARTINS CARLOS
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - 
 * Ativ 3 - ok
 * Ativ 4 -
@@ -60,7 +60,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### ISABELA RUBINHO MARTINS
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 -   https://github.com/IsahMr/htmcssjs site: https://isahmr.github.io/musica/
 * Ativ 3 -   https://github.com/IsahMr/biografia.html site: https://isahmr.github.io/biografia.html/
 * Ativ 4 - 
@@ -69,7 +69,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### JHONATHAN MARQUES SATURNINO
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - https://github.com/jhowMarqs/musica-html
 * Ativ 3 - 
 * Ativ 4 -ok
@@ -78,7 +78,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### JOÃO PEDRO MACIEL SOUSA
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - site https://bolodepotecincoreais.github.io/atividade2/ repositorio https://github.com/bolodepotecincoreais/atividade2
 * Ativ 3 - repositorio https://github.com/bolodepotecincoreais/site-web-pessoal site https://bolodepotecincoreais.github.io/site-web-pessoal/
 * Ativ 4 - ok
@@ -99,7 +99,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Tatianemun/Atividade-2
            Site: https://tatianemun.github.io/Atividade-2/
 * Ativ 3 - Repositório: https://github.com/Tatianemun/Atividade-3---Autobiografia
@@ -110,7 +110,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - 
+* Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Vinicius-X/atividade2 Site: https://vinicius-x.github.io/atividade2
 * Ativ 3 - Repositório: https://github.com/Vinicius-X/Biografia Site: https://vinicius-x.github.io/Biografia/
 * Ativ 4 - ok
