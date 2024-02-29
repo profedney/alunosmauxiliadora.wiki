@@ -21,7 +21,7 @@
 * Ativ 2 - Repositório:https://github.com/DanielVAraujo/Atividade-2 Site:https://danielvaraujo.github.io/Atividade-2/
 * Ativ 3 - Repositório:https://github.com/DanielVAraujo/Atividade-3
 Site: https://danielvaraujo.github.io/Atividade-3/
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 -  
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
@@ -46,7 +46,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 1 - 
 * Ativ 2 -repositorio https://github.com/insomniaZzz0/musica.html site https://insomniazzz0.github.io/musica.html/
 * Ativ 3 - repositorio:https://github.com/insomniaZzz0/biogafia.html site:https://insomniazzz0.github.io/biogafia.html/
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - 
 
@@ -54,7 +54,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 * Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - 
+* Ativ 3 - ok
 * Ativ 4 -
 * Ativ 5 - 
 
@@ -72,7 +72,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 1 - 
 * Ativ 2 - https://github.com/jhowMarqs/musica-html
 * Ativ 3 - 
-* Ativ 4 -
+* Ativ 4 -ok
 * Ativ 5 - 
 * Ativ 6 - 
 
@@ -81,7 +81,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 1 - 
 * Ativ 2 - site https://bolodepotecincoreais.github.io/atividade2/ repositorio https://github.com/bolodepotecincoreais/atividade2
 * Ativ 3 - repositorio https://github.com/bolodepotecincoreais/site-web-pessoal site https://bolodepotecincoreais.github.io/site-web-pessoal/
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - 
 
@@ -93,7 +93,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 2 - Repositório: https://github.com/maducz/Atividade-1-2
   Site: https://maducz.github.io/Atividade-1-2/pagina2.html
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - 
 
@@ -104,7 +104,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
            Site: https://tatianemun.github.io/Atividade-2/
 * Ativ 3 - Repositório: https://github.com/Tatianemun/Atividade-3---Autobiografia
            Site: https://tatianemun.github.io/Atividade-3---Autobiografia/
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - 
 
@@ -113,6 +113,6 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 1 - 
 * Ativ 2 - Repositório: https://github.com/Vinicius-X/atividade2 Site: https://vinicius-x.github.io/atividade2
 * Ativ 3 - Repositório: https://github.com/Vinicius-X/Biografia Site: https://vinicius-x.github.io/Biografia/
-* Ativ 4 - 
+* Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - 
