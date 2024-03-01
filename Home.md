@@ -96,7 +96,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
   Site: https://maducz.github.io/Atividade3B/
 * Ativ 4 - ok
 * Ativ 5 - Repositório:https://github.com/maducz/Atividade5
-  Site: file:///C:/Users/MARIAEDUARDAVIEIRADA/Documents/JS/index.html
+  Site: 
 * Ativ 6 - 
 
 ### TATIANE MUNIZ
