@@ -7,8 +7,8 @@
 * Ativ 1 - pagina paródia
 * Ativ 2 - meta tags e links
 * Ativ 3 - biografia pessoal
-* Ativ 4 - 
-* Ativ 5 - 
+* Ativ 4 - entrevista de emprego
+* Ativ 5 - ola mundo javascript
 * Ativ 6 -
 
 
