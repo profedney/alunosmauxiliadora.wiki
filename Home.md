@@ -9,7 +9,7 @@
 * Ativ 3 - biografia pessoal
 * Ativ 4 - entrevista de emprego
 * Ativ 5 - ola mundo javascript: https://github.com/profedney/js
-* Ativ 6 -
+* Ativ 6 - Questões TI
 
 
 
