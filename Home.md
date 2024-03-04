@@ -49,7 +49,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 3 - repositorio:https://github.com/insomniaZzz0/biogafia.html site:https://insomniazzz0.github.io/biogafia.html/
 * Ativ 4 - ok
 * Ativ 5 - 
-* Ativ 6 - 
+* Ativ 6 - site https://insomniazzz0.github.io/insomnia.html/ repositorio https://github.com/insomniaZzz0/insomnia.html
 
 ### IAGHO MARTINS CARLOS
 
