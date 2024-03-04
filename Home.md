@@ -110,7 +110,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - ok
 * Ativ 5 - Repositório: https://github.com/Tatianemun/Atividade-5
 * Ativ 6 - Repositório: https://github.com/Tatianemun/Atividade-6
-           Site: 
+           Site: https://tatianemun.github.io/Atividade-6/
 
 ### VINICIUS SOUSA MORAIS
 
