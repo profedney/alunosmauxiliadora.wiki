@@ -22,7 +22,8 @@
 * Ativ 3 - Repositório:https://github.com/DanielVAraujo/Atividade-3
 Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - ok
-* Ativ 5 -  https://github.com/DanielVAraujo/Atividade-5---Acessibilidade
+* Ativ 5 -  https://github.com/DanielVAraujo/Atividade-5-Acessibilidade
+* Ativ 6 - Repositório: https://github.com/DanielVAraujo/Atividade-6 Site: https://danielvaraujo.github.io/Atividade-6/
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
 
