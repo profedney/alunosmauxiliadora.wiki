@@ -75,7 +75,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 3 - 
 * Ativ 4 -ok
 * Ativ 5 - 
-* Ativ 6 - 
+* Ativ 6 - repositorio https://github.com/jhowMarqs/perguntas- site https://jhowmarqs.github.io/perguntas-/
 
 ### JOÃO PEDRO MACIEL SOUSA
 
