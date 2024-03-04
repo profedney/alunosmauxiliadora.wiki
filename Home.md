@@ -84,7 +84,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 3 - repositorio https://github.com/bolodepotecincoreais/site-web-pessoal site https://bolodepotecincoreais.github.io/site-web-pessoal/
 * Ativ 4 - ok
 * Ativ 5 - repositorio https://github.com/bolodepotecincoreais/site-pra-mostrar-frase-e-hora
-* Ativ 6 - 
+* Ativ 6 - site https://bolodepotecincoreais.github.io/perguntas-e-respostas/ repositorio https://github.com/bolodepotecincoreais/perguntas-e-respostas
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
