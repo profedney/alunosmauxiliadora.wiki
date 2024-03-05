@@ -103,6 +103,8 @@ Site: https://danielvaraujo.github.io/Atividade-3/
   Site: https://maducz.github.io/Atividade5/
 * Ativ 6 - Repositório: https://github.com/maducz/Atividade6
 Site: https://maducz.github.io/Atividade6/
+* Ativ 1 - Repositóri: https://github.com/maducz/Atividade-7/settings/pages
+Site: https://maducz.github.io/Atividade-7/
 
 ### TATIANE MUNIZ
 
