@@ -89,7 +89,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 7 - site https://bolodepotecincoreais.github.io/Declara-o-dos-direitos-humanos/ repositorio https://github.com/bolodepotecincoreais/Declara-o-dos-direitos-humanos
 
 
-### MARIA EDUARDA VIEIRA DA CRUZ
+### MARIA EDUARDA VIEIRA DA CRUZ* Ativ 7 -
 
 * Ativ 1 - Repositório: https://github.com/maducz/Atividade-1-2
   Site: https://maducz.github.io/Atividade-1-2/
@@ -103,7 +103,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 6 - Repositório: https://github.com/maducz/Atividade6
 Site: https://maducz.github.io/Atividade6/
 
-### TATIANE MUNIZ
+### TATIANE MUNIZ* Ativ 7 -
 
 * Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Tatianemun/Atividade-2
@@ -116,7 +116,7 @@ Site: https://maducz.github.io/Atividade6/
 * Ativ 6 - Repositório: https://github.com/Tatianemun/Atividade-6
            Site: https://tatianemun.github.io/Atividade-6/
 
-### VINICIUS SOUSA MORAIS
+### VINICIUS SOUSA MORAIS* Ativ 7 -
 
 * Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Vinicius-X/atividade2 Site: https://vinicius-x.github.io/atividade2
@@ -124,3 +124,4 @@ Site: https://maducz.github.io/Atividade6/
 * Ativ 4 - ok
 * Ativ 5 - Repositório: https://github.com/Vinicius-X/atividade-5 Site: https://vinicius-x.github.io/atividade-5/
 * Ativ 6 - Repositório: https://github.com/Vinicius-X/atv6 Site: https://vinicius-x.github.io/atv6/
+* Ativ 7 - Repositório: https://github.com/Vinicius-X/atv7 Site:
