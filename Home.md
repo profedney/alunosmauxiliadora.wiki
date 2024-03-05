@@ -50,6 +50,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - ok
 * Ativ 5 - 
 * Ativ 6 - site https://insomniazzz0.github.io/insomnia.html/ repositorio https://github.com/insomniaZzz0/insomnia.html
+* Ativ 7 - site https://insomniazzz0.github.io/luz.html/ repositorio https://github.com/insomniaZzz0/luz.html
 
 ### IAGHO MARTINS CARLOS
 
@@ -85,7 +86,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - ok
 * Ativ 5 - repositorio https://github.com/bolodepotecincoreais/site-pra-mostrar-frase-e-hora
 * Ativ 6 - site https://bolodepotecincoreais.github.io/perguntas-e-respostas/ repositorio https://github.com/bolodepotecincoreais/perguntas-e-respostas
-
+* Ativ 7 -
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
