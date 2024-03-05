@@ -10,6 +10,7 @@
 * Ativ 4 - entrevista de emprego
 * Ativ 5 - ola mundo javascript: https://github.com/profedney/js
 * Ativ 6 - Questões TI
+Ativ 7 - js e direitos humanos
 
 
 
