@@ -120,7 +120,8 @@ Site: https://maducz.github.io/Atividade-7/
            Site: https://tatianemun.github.io/Atividade-6/
 * Ativ 7 - Repertório: https://github.com/Tatianemun/Atividade-7
            Site: https://tatianemun.github.io/Atividade-7/ 
-* Ativ 8 - Site: https://tatianemun.github.io/Atividade-8/
+* Ativ 8 - Repositório: https://github.com/Tatianemun/Atividade-8
+           Site: https://tatianemun.github.io/Atividade-8/
 
 ### VINICIUS SOUSA MORAIS
 
