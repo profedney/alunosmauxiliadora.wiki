@@ -135,4 +135,4 @@ Site: https://maducz.github.io/Atividade-7/
 * Ativ 5 - Repositório: https://github.com/Vinicius-X/atividade-5 Site: https://vinicius-x.github.io/atividade-5/
 * Ativ 6 - Repositório: https://github.com/Vinicius-X/atv6 Site: https://vinicius-x.github.io/atv6/
 * Ativ 7 - Repositório: https://github.com/Vinicius-X/atv7 Site: https://vinicius-x.github.io/atv7/
-* Ativ 8 - Repositório: https://github.com/Vinicius-X/atv8 Site:
+* Ativ 8 - Repositório: https://github.com/Vinicius-X/atv8 Site: https://vinicius-x.github.io/atv8/
