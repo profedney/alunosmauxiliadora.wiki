@@ -58,11 +58,11 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### IAGHO MARTINS CARLOS
 
-* Ativ 1 - ok
-* Ativ 2 - 
-* Ativ 3 - ok
-* Ativ 4 -
-* Ativ 5 - 
+* Ativ 1 - fail
+* Ativ 2 - fail
+* Ativ 3 - fail
+* Ativ 4 - fail
+* Ativ 5 - fail
 
 ### ISABELA RUBINHO MARTINS
 
@@ -108,6 +108,8 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 Site: https://maducz.github.io/Atividade6/
 * Ativ 7 - Repositório: https://github.com/maducz/Atividade-7
 Site: https://maducz.github.io/Atividade-7/
+* Ativ 8 - Repositóro: https://github.com/maducz/Atividade8
+Site: https://maducz.github.io/Atividade8/
 
 ### TATIANE MUNIZ
 
