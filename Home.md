@@ -54,6 +54,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 5 - 
 * Ativ 6 - site https://insomniazzz0.github.io/insomnia.html/ repositorio https://github.com/insomniaZzz0/insomnia.html
 * Ativ 7 - site https://insomniazzz0.github.io/luz.html/ repositorio https://github.com/insomniaZzz0/luz.html
+* Ativ 8 - site https://insomniazzz0.github.io/random.html/ repositorio https://github.com/insomniaZzz0/random.html
 
 ### IAGHO MARTINS CARLOS
 
