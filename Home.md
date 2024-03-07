@@ -95,8 +95,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 6 - site https://bolodepotecincoreais.github.io/perguntas-e-respostas/ repositorio https://github.com/bolodepotecincoreais/perguntas-e-respostas
 * Ativ 7 - site https://bolodepotecincoreais.github.io/Declara-o-dos-direitos-humanos/ repositorio https://github.com/bolodepotecincoreais/Declara-o-dos-direitos-humanos
 * Ativ 8 - site https://bolodepotecincoreais.github.io/ayusgdxnuwxgwu/ repositorio https://github.com/bolodepotecincoreais/ayusgdxnuwxgwu/settings/pages
-* Ativ 9 - https://docs.google.com/document/d/1flrBeBshfjhItKsUmA8Ruxa8v9zTw7QGELOmUvf7brs/edit?usp=sharing
-
+* Ativ 9 -https://docs.google.com/document/d/1flrBeBshfjhItKsUmA8Ruxa8v9zTw7QGELOmUvf7brs/edit?usp=sharing
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
