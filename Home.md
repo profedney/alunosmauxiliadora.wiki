@@ -132,7 +132,7 @@ Site: https://maducz.github.io/Atividade8/
 ### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - ok
-* Ativ 2 - Repositório: https://github.com/Vinicius-X/atividade2 Site: https://vinicius-x.github.io/atividade2
+* Ativ 2 - Repositório: https://github.com/Vinicius-X/atv2 Site: https://vinicius-x.github.io/atv2/
 * Ativ 3 - Repositório: https://github.com/Vinicius-X/Biografia Site: https://vinicius-x.github.io/Biografia/
 * Ativ 4 - ok
 * Ativ 5 - Repositório: https://github.com/Vinicius-X/atividade-5 Site: https://vinicius-x.github.io/atividade-5/
