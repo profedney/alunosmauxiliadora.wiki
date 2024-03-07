@@ -77,7 +77,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 * Ativ 1 - ok
 * Ativ 2 - https://github.com/jhowMarqs/musica-html
-* Ativ 3 - 
+* Ativ 3 - jhowMarqs/atividade-3/blob/main/cor.css  /jhowMarqs/atividade-3/blob/main/index.html
 * Ativ 4 -ok
 * Ativ 5 - https://jhowmarqs.github.io/atividade-5/
 * Ativ 6 - repositorio https://github.com/jhowMarqs/perguntas- site https://jhowmarqs.github.io/perguntas-/
