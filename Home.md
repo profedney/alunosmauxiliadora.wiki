@@ -82,8 +82,8 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 -ok
 * Ativ 5 - https://jhowmarqs.github.io/atividade-5/
 * Ativ 6 - repositorio https://github.com/jhowMarqs/perguntas- site https://jhowmarqs.github.io/perguntas-/
-* ativ 9 - ok
-
+* Ativ 9 - ok
+* Ativ 10 -repositorio:https://github.com/jhowMarqs/atividade-10
 
 ### JOÃO PEDRO MACIEL SOUSA
 
