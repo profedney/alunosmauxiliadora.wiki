@@ -74,10 +74,6 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 4 - https://docs.google.com/document/d/16htvsME8hGViD9iYxY2XScTcSUCWNBBOSJWPm-ojR_E/edit?usp=sharing
 * Ativ 5 -  https://github.com/IsahMr/java-script
 * Ativ 6 - 
-* Ativ 7 -
-* Ativ 8 -
-* Ativ 9 -
-* Ativ 10 - https://github.com/IsahMr/calculadora site: https://isahmr.github.io/calculadora/ repositorio https://github.com/IsahMr/calculadora
 
 ### JHONATHAN MARQUES SATURNINO
 
@@ -88,7 +84,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 5 - https://jhowmarqs.github.io/atividade-5/
 * Ativ 6 - repositorio https://github.com/jhowMarqs/perguntas- site https://jhowmarqs.github.io/perguntas-/
 * Ativ 9 - ok
-* Ativ 10 -repositorio:https://github.com/jhowMarqs/atividade-10
+* Ativ 10 -repositorio:https://github.com/jhowMarqs/atividade-10 site https://jhowmarqs.github.io/atividade-10/
 
 ### JOÃO PEDRO MACIEL SOUSA
 
