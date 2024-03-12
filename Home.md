@@ -61,11 +61,11 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 
 ### IAGHO MARTINS CARLOS
 
-* Ativ 1 - fail
-* Ativ 2 - fail
-* Ativ 3 - fail
-* Ativ 4 - fail
-* Ativ 5 - fail
+* Ativ 1 -
+* Ativ 2 -
+* Ativ 3 -
+* Ativ 4 -
+* Ativ 5 -
 
 ### ISABELA RUBINHO MARTINS
 
