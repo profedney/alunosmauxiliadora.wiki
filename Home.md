@@ -103,6 +103,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 8 - site https://bolodepotecincoreais.github.io/ayusgdxnuwxgwu/ repositorio https://github.com/bolodepotecincoreais/ayusgdxnuwxgwu/settings/pages
 * Ativ 9 -https://docs.google.com/document/d/1flrBeBshfjhItKsUmA8Ruxa8v9zTw7QGELOmUvf7brs/edit?usp=sharing
 * Ativ 10 site: https://bolodepotecincoreais.github.io/calculadora/ repositorio https://github.com/bolodepotecincoreais/calculadora
+* Ativ 11 site: https://bolodepotecincoreais.github.io/scrum-e-metodologias-ageis/ repositorio https://github.com/bolodepotecincoreais/scrum-e-metodologias-ageis/settings/pages
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
