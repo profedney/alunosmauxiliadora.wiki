@@ -11,6 +11,7 @@
 * Ativ 5 - ola mundo javascript: https://github.com/profedney/js
 * Ativ 6 - Questões TI
 * Ativ 7 - js e direitos humanos: https://profedney.github.io/direi_huma/
+* ATiv 11 - https://github.com/profedney/semantico
 
 
 
