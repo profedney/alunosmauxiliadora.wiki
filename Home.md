@@ -134,7 +134,7 @@ Site: https://maducz.github.io/Atividade11/
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - Repositório: https://github.com/Vinicius-X/atv1 Site: https://vinicius-x.github.io/atv1/index.html
+* Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Tatianemun/Atividade-2
            Site: https://tatianemun.github.io/Atividade-2/
 * Ativ 3 - Repositório: https://github.com/Tatianemun/Atividade-3---Autobiografia
@@ -156,7 +156,7 @@ Site: https://maducz.github.io/Atividade11/
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - ok
+* Ativ 1 - Repositório: https://github.com/Vinicius-X/atv1 Site: https://vinicius-x.github.io/atv1/index.html
 * Ativ 2 - Repositório: https://github.com/Vinicius-X/atv2 Site: https://vinicius-x.github.io/atv2/
 * Ativ 3 - Repositório: https://github.com/Vinicius-X/Biografia Site: https://vinicius-x.github.io/Biografia/
 * Ativ 4 - ok
