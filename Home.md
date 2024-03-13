@@ -28,6 +28,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 6 - Repositório: https://github.com/DanielVAraujo/Atividade-6 Site: https://danielvaraujo.github.io/Atividade-6/
 * Ativ 7
 * Ativ 8 - Repositório: https://github.com/DanielVAraujo/Atividade-8  Site: https://danielvaraujo.github.io/Atividade-8/
+* Ativ 12 - Repositório:https://github.com/DanielVAraujo/Atividade-12-
 
 ### GABRIELLE FERREIRA DE ALMEIDA TAVARES25
 
