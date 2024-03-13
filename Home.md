@@ -174,4 +174,4 @@ Planilha: https://docs.google.com/spreadsheets/d/1zMkkxHzz_0Xeok7gl34pxLGq1e3MK8
 * Ativ 9 - https://docs.google.com/document/d/1AtW4WgBgrK5dBbYSgYnQES8owdzTuthpI1vcmU7PSwc/edit?usp=sharing
 * Ativ 10 - Repositório: https://github.com/Vinicius-X/atv10 Site: https://vinicius-x.github.io/atv10/
 * Ativ 11 - Repositório: https://github.com/Vinicius-X/semantico Site: https://vinicius-x.github.io/semantico/
-* Ativ 12 - Repositório:
+* Ativ 12 - Link da planilha: https://docs.google.com/spreadsheets/d/1kzu_U3rf8z0L9MVy1FI2vm-vJd9gtEkiVpIW8gb8XXw/edit?usp=sharing Repositório: https://github.com/Vinicius-X/atv12
