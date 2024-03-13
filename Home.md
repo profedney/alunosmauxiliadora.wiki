@@ -131,6 +131,7 @@ Site: https://maducz.github.io/Atividade8/
 Site: https://maducz.github.io/atividade10/
 * Ativ 11 - Repositório: https://github.com/maducz/Atividade11
 Site: https://maducz.github.io/Atividade11/
+* Ativ 12 - Planilha: https://docs.google.com/spreadsheets/d/1zMkkxHzz_0Xeok7gl34pxLGq1e3MK8puG5mJBh01B1c/edit?usp=sharing
 
 ### TATIANE MUNIZ
 
