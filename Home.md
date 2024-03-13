@@ -82,6 +82,8 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 9 -   https://docs.google.com/document/d/1aAEE2jp8cbjUkh0gsVh9P8lXU5e3lcR9OSQmBQtewNM/edit?usp=sharing
 * Ativ 10 -  https://github.com/IsahMr/calculadora site: https://isahmr.github.io/calculadora/ 
 * Ativ 11 -  https://github.com/IsahMr/atvd.11 site: https://isahmr.github.io/atvd.11/
+* Ativ 12 -  https://github.com/IsahMr/avdd12
+https://docs.google.com/spreadsheets/d/1DQbS2KZwV2ySZR-f8SMyDpHyv0MfQtb1VwP22CCii0c/edit?usp=sharing
 
 
 ### JHONATHAN MARQUES SATURNINO
