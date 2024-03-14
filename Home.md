@@ -161,7 +161,7 @@ Planilha: https://docs.google.com/spreadsheets/d/1zMkkxHzz_0Xeok7gl34pxLGq1e3MK8
 * Ativ 10 - Repositório: https://github.com/Tatianemun/Atividade-10
             Site: https://tatianemun.github.io/Atividade-10/
 * Ativ 11 - Repositório: https://github.com/Tatianemun/Atividade-11
-            Site: https://tatianemun.github.its/d/1kzu_U3rf8z0L9MVy1FI2vm-vJd9gtEkiVpIW8gb8XXw/edit?usp=sharingo/Atividade-11/
+            Site: https://tatianemun.github.io/Atividade-11/
 * Ativ 12 - Link da planilha: https://docs.google.com/spreadsheets/d/1kzu_U3rf8z0L9MVy1FI2vm-vJd9gtEkiVpIW8gb8XXw/edit?usp=sharing
             Repositório: https://github.com/Tatianemun/Atividade-12
 
