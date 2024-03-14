@@ -62,7 +62,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 10 - site https://insomniazzz0.github.io/calculo_html/ repositorio https://github.com/insomniaZzz0/calculo_html
 * Ativ 11 - site https://insomniazzz0.github.io/ativ11_html/ repositorio https://github.com/insomniaZzz0/ativ11_html
 * Ativ 12 - repositorio https://github.com/insomniaZzz0/OoO_php
-* Ativ 13 -  site https://insomniazzz0.github.io/ativ11_html/ repositorio https://github.com/insomniaZzz0/ativ11_html
+* Ativ 13 -  site https://insomniazzz0.github.io/ativ11_html/ repositorio https://github.com/insomniaZzz0/ativ11_html repositorio: https://github.com/IsahMr/chatbot site:
 
 ### IAGHO MARTINS CARLOS
 
@@ -87,7 +87,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 11 -  https://github.com/IsahMr/atvd.11 site: https://isahmr.github.io/atvd.11/
 * Ativ 12 -  https://github.com/IsahMr/avdd12
 https://docs.google.com/spreadsheets/d/1DQbS2KZwV2ySZR-f8SMyDpHyv0MfQtb1VwP22CCii0c/edit?usp=sharing
-* Ativ 13 -  https://github.com/IsahMr/atvd.11 site: https://isahmr.github.io/atvd.11/
+* Ativ 13 -  https://github.com/IsahMr/atvd.11 site: https://isahmr.github.io/atvd.11/ https://github.com/IsahMr/chatbot site:
 
 
 ### JHONATHAN MARQUES SATURNINO
@@ -179,4 +179,4 @@ Planilha: https://docs.google.com/spreadsheets/d/1zMkkxHzz_0Xeok7gl34pxLGq1e3MK8
 * Ativ 10 - Repositório: https://github.com/Vinicius-X/atv10 Site: https://vinicius-x.github.io/atv10/
 * Ativ 11 - Repositório: https://github.com/Vinicius-X/semantico Site: https://vinicius-x.github.io/semantico/
 * Ativ 12 - Link da planilha: https://docs.google.com/spreadsheets/d/1kzu_U3rf8z0L9MVy1FI2vm-vJd9gtEkiVpIW8gb8XXw/edit?usp=sharing Repositório: https://github.com/Vinicius-X/atv12
-* Ativ 13 - https://github.com/Vinicius-X/semantico site: https://vinicius-x.github.io/semantico/
+* Ativ 13 - Repositório: https://github.com/Vinicius-X/semantico site: https://vinicius-x.github.io/semantico/ Repositório: https://github.com/IsahMr/chatbot Site:
