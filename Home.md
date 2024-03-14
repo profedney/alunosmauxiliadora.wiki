@@ -164,7 +164,7 @@ Planilha: https://docs.google.com/spreadsheets/d/1zMkkxHzz_0Xeok7gl34pxLGq1e3MK8
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - Repositório: https://github.com/Vinicius-X/atv1 Site: https://vinicius-x.github.io/atv1/index.html
+* Ativ 1 - ok
 * Ativ 2 - Repositório: https://github.com/Vinicius-X/atv2 Site: https://vinicius-x.github.io/atv2/
 * Ativ 3 - Repositório: https://github.com/Vinicius-X/Biografia Site: https://vinicius-x.github.io/Biografia/
 * Ativ 4 - ok
