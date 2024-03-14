@@ -12,6 +12,7 @@
 * Ativ 6 - Questões TI
 * Ativ 7 - js e direitos humanos: https://profedney.github.io/direi_huma/
 * ATiv 11 - https://github.com/profedney/semantico
+* Ativ 13 - https://github.com/profedney/semantico
 
 
 
