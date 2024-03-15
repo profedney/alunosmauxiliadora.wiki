@@ -29,6 +29,7 @@ Site: https://danielvaraujo.github.io/Atividade-3/
 * Ativ 6 - Repositório: https://github.com/DanielVAraujo/Atividade-6 Site: https://danielvaraujo.github.io/Atividade-6/
 * Ativ 7 - Repositório: https://github.com/DanielVAraujo/NovoTec-Atividade-7 Site: https://danielvaraujo.github.io/NovoTec-Atividade-7/
 * Ativ 8 - Repositório: https://github.com/DanielVAraujo/Atividade-8  Site: https://danielvaraujo.github.io/Atividade-8/
+* Ativ 10 -
 * Ativ 12 - Repositório:https://github.com/DanielVAraujo/Atividade-12-
 * Ativ 13 - Repositório: https://github.com/Tatianemun/Atividade-13
 
