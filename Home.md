@@ -100,6 +100,7 @@ https://github.com/IsahMr/chatbot site:
 * Ativ 4 -ok
 * Ativ 5 - https://jhowmarqs.github.io/atividade-5/
 * Ativ 6 - repositorio https://github.com/jhowMarqs/perguntas- site https://jhowmarqs.github.io/perguntas-/
+* Ativ 7 - sithttps://jhowmarqs.github.io/atv-7/e 
 * Ativ 9 - ok
 * Ativ 10 -repositorio:https://github.com/jhowMarqs/atividade-10 site https://jhowmarqs.github.io/atividade-10/
 
