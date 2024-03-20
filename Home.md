@@ -4,19 +4,15 @@
 
 * Repositório GitHub: https://github.com/profedney
 
-* Ativ 1 - pagina paródia: https://profedney.github.io/parodia/
-* Ativ 2 - meta tags e links
-* Ativ 3 - biografia pessoal
-* Ativ 4 - entrevista de emprego
-* Ativ 5 - ola mundo javascript: https://github.com/profedney/js
-* Ativ 6 - Questões TI
-* Ativ 7 - js e direitos humanos: https://profedney.github.io/direi_huma/
-* ATiv 11 - https://github.com/profedney/semantico
-* Ativ 13 - https://github.com/profedney/semantico
+* Ativ 1 - Atividade RENPY
+* Ativ 2 - 
+* Ativ 3 - 
+* Ativ 4 - 
 
 
 
-## Atividades Acessibilidade
+
+## Atividades Banco de Dados
 
 ### DANIEL VITAL ARAUJO
 
