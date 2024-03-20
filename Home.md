@@ -66,7 +66,7 @@
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - Atividade RENPY
+* Ativ 1 - Atividade RENPY Repositório: https://github.com/Vinicius-X/gamerenpy
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
