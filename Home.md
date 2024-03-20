@@ -59,7 +59,7 @@
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - Atividade RENPY
+* Ativ 1 - Atividade RENPY Repositório: https://github.com/Tatianemun/gamerenpy
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
