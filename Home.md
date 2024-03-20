@@ -31,7 +31,7 @@
 
 ### ISABELA RUBINHO MARTINS
 
-* Ativ 1 - Atividade RENPY
+* Ativ 1 - Atividade RENPY = https://github.com/IsahMr/gamerenpy14
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
