@@ -16,7 +16,7 @@
 
 ### DANIEL VITAL ARAUJO
 
-* Ativ 1 - Atividade RENPY Repositório: https://github.com/DanielVAraujo/Jogo-RenPy
+* Ativ 1 - Atividade RENPY Repositório: 
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
