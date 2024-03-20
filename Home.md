@@ -45,7 +45,7 @@
 
 ### JOÃO PEDRO MACIEL SOUSA
 
-* Ativ 1 - Atividade RENPY
+* Ativ 1 - Atividade RENPY https://github.com/bolodepotecincoreais/gamerenpy
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
