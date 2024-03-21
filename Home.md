@@ -24,7 +24,7 @@
 ### GUSTAVO SILVA DE OLIVEIRA
 
 * Ativ 1 - Atividade RENPY
-* Ativ 2 - 
+* Ativ 2 - https://github.com/insomniaZzz0/caderno.phpedb/wiki
 * Ativ 3 - 
 * Ativ 4 - 
 
