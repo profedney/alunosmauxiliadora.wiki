@@ -46,7 +46,7 @@
 ### JOÃO PEDRO MACIEL SOUSA
 
 * Ativ 1 - Atividade RENPY https://github.com/bolodepotecincoreais/gamerenpy
-* Ativ 2 - 
+* Ativ 2 - Caderno PHP e Banco de Dadoshttps://github.com/bolodepotecincoreais/cadernophpedb/wiki
 * Ativ 3 - 
 * Ativ 4 - 
 
