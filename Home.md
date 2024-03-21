@@ -53,7 +53,7 @@
 ### MARIA EDUARDA VIEIRA DA CRUZCaderno PHP e Banco de Dados
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
-* Ativ 2 - 
+* Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 - 
 * Ativ 4 - 
 
