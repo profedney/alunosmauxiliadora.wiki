@@ -5,7 +5,7 @@
 * Repositório GitHub: https://github.com/profedney
 
 * Ativ 1 - Atividade RENPY
-* Ativ 2 - 
+* Ativ 2 - Tutorial Ola Mundo PHP
 * Ativ 3 - 
 * Ativ 4 - 
 
