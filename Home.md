@@ -50,7 +50,7 @@
 * Ativ 3 - 
 * Ativ 4 - 
 
-### MARIA EDUARDA VIEIRA DA CRUZ
+### MARIA EDUARDA VIEIRA DA CRUZCaderno PHP e Banco de Dados
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
 * Ativ 2 - 
@@ -64,9 +64,9 @@
 * Ativ 3 - 
 * Ativ 4 - 
 
-### VINICIUS SOUSA MORAIS
+### VINICIUS SOUSA MORAISCaderno PHP e Banco de Dados
 
 * Ativ 1 - Atividade RENPY Repositório: https://github.com/Vinicius-X/gamerenpy
-* Ativ 2 - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
+* Ativ 2 - Caderno PHP e Banco de Dados Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 3 - 
 * Ativ 4 - 
