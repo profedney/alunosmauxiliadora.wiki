@@ -52,7 +52,7 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - Atividade RENPY - Repositório: 
+* Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
