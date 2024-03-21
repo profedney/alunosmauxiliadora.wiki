@@ -64,7 +64,7 @@
 * Ativ 3 - 
 * Ativ 4 - 
 
-### VINICIUS SOUSA MORAISCaderno PHP e Banco de Dados
+### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/Vinicius-X/gamerenpy
 * Ativ 2 - Caderno PHP e Banco de Dados - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
