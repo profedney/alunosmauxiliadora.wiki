@@ -69,4 +69,4 @@
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/Vinicius-X/gamerenpy
 * Ativ 2 - Caderno PHP e Banco de Dados - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 3 - Projeto RENPY - Repositório: https://github.com/Vinicius-X/gamerenpy
-* Ativ 4 - 
+* Ativ 4 - https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing
