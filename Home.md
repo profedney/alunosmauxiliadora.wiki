@@ -55,7 +55,7 @@
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
 * Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/12Gwvn4EiknPqCtVTTV_IEh0ZQdwl8-CCZ622ke8IqiE/edit?usp=sharing
 
 ### TATIANE MUNIZ
 
