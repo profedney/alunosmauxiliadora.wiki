@@ -60,7 +60,7 @@
 ### TATIANE MUNIZ
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/Tatianemun/gamerenpy
-* Ativ 2 - Tutorial Ola Mundo PHP/ Caderno PHP e Banco de Dados: https://github.com/Tatianemun/cadernophpedb/wiki
+* Ativ 2 - Caderno PHP e Banco de Dados: https://github.com/Tatianemun/cadernophpedb/wiki
 * Ativ 3 - 
 * Ativ 4 - 
 
