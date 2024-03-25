@@ -17,9 +17,9 @@
 ### DANIEL VITAL ARAUJO
 
 * Ativ 1 - Atividade RENPY Repositório: https://github.com/DanielVAraujo/Jogo-RenPy
-* Ativ 2 - 
+* Ativ 2 - Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb/wiki/Caderno-PHP
 * Ativ 3 - 
-* Ativ 4 - https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
+* Ativ 4 - Questões: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
