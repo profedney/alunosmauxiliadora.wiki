@@ -7,7 +7,9 @@
 * Ativ 1 - Atividade RENPY
 * Ativ 2 - Tutorial Ola Mundo PHP
 * Ativ 3 - projeto renpy: https://github.com/profedney/gamerenpy2
-* Ativ 4 - 
+* Ativ 4 - Questões
+* ATiv 5 - Conexão entre PHP e DB tutorial
+
 
 
 
