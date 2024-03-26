@@ -20,6 +20,7 @@
 * Ativ 2 - Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb/wiki/Caderno-PHP
 * Ativ 3 - Continuação Jogo RenPy Repositório: https://github.com/DanielVAraujo/Jogo-RenPy
 * Ativ 4 - Questões: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
+* Ativ 5 - Continuação do Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
