@@ -72,3 +72,4 @@
 * Ativ 2 - Caderno PHP e Banco de Dados - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 3 - Projeto RENPY - Repositório: https://github.com/Vinicius-X/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing
+* Ativ 5 - Tutorial 2 Caderno PHP e Banco de Dados - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
