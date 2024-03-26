@@ -64,7 +64,7 @@
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/Tatianemun/gamerenpy
 * Ativ 2 - Caderno PHP e Banco de Dados: https://github.com/Tatianemun/cadernophpedb/wiki
-* Ativ 3 - 
+* Ativ 3 - Jogo Renpy : https://github.com/Tatianemun/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/19rzDJwp18VUXfUC4ZLJfasd7x5ECiYKfn_3Ex4bgUXA/edit?usp=sharing
 
 
