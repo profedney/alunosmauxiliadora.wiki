@@ -45,6 +45,7 @@
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
+* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -53,6 +54,7 @@
 * Ativ 3 - Projeto RENPY https://github.com/bolodepotecincoreais/gamerenpy
 * Ativ 4 - 
 * Ativ 5 - repositorio: https://github.com/bolodepotecincoreais/aula-5/wiki
+* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 
 ### MARIA EDUARDA VIEIRA DA CRUZCaderno PHP e Banco de Dados
 
@@ -60,6 +62,7 @@
 * Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 - Jogo Renpy : https://github.com/maducz/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/12Gwvn4EiknPqCtVTTV_IEh0ZQdwl8-CCZ622ke8IqiE/edit?usp=sharing
+* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 
 ### TATIANE MUNIZ
 
@@ -67,6 +70,7 @@
 * Ativ 2 - Caderno PHP e Banco de Dados: https://github.com/Tatianemun/cadernophpedb/wiki
 * Ativ 3 - Jogo Renpy : https://github.com/Tatianemun/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/19rzDJwp18VUXfUC4ZLJfasd7x5ECiYKfn_3Ex4bgUXA/edit?usp=sharing
+* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 
 
 ### VINICIUS SOUSA MORAIS
