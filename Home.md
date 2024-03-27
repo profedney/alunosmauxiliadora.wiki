@@ -80,3 +80,4 @@
 * Ativ 3 - Projeto RENPY - Repositório: https://github.com/Vinicius-X/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing
 * Ativ 5 - Conexão entre PHP e DB tutorial: - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
+* Ativ 6 - Jogo - Repositório:
