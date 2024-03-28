@@ -41,6 +41,7 @@
 * Ativ 2 - 
 * Ativ 3 - 
 * Ativ 4 - 
+* Ativ 7 - https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 
 ### JHONATHAN MARQUES SATURNINO
 
