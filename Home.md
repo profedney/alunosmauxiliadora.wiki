@@ -27,6 +27,7 @@
 * Ativ 5 - Continuação do Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb
 * Ativ 6 - Rotten Carnis: https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - Questões BD: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
+* Ativ 7 Parte 2 - https://github.com/DanielVAraujo/cadernophpedb
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
