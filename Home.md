@@ -89,4 +89,4 @@ https://github.com/IsahMr/PHPselect site:
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing
 * Ativ 5 - Conexão entre PHP e DB tutorial: - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 6 - Jogo - Repositório: https://github.com/DanielVAraujo/Rotten-Carnis
-* Ativ 7 - Capa Questões - Repositório: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing
+* Ativ 7 - Capa Questões - Repositório: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing Part 2: https://github.com/Vinicius-X/cadernophpedb/wiki
