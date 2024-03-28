@@ -9,6 +9,7 @@
 * Ativ 3 - projeto renpy: https://github.com/profedney/gamerenpy2
 * Ativ 4 - Questões
 * ATiv 5 - Conexão entre PHP e DB tutorial: https://github.com/profedney/cadernophpedb
+* Ativ 6 - Projeto game REnpy
 
 
 
