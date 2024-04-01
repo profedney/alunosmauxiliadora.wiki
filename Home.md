@@ -49,6 +49,7 @@
 * Ativ 6 -
 * Ativ 7 - https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 pt 2 https://github.com/IsahMr/cadernophpedb
+* Ativ 8: https://drive.google.com/file/d/1NiJVlTnWduRU6S3leeq3UPFBOWYy-ld7/view?usp=sharing
 
 ### JHONATHAN MARQUES SATURNINO
 
