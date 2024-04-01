@@ -11,6 +11,7 @@
 * ATiv 5 - Conexão entre PHP e DB tutorial: https://github.com/profedney/cadernophpedb
 * Ativ 6 - Projeto game REnpy
 * Ativ 7 - parte 1 - Capa e Folha rosto ABNT - Parte 2 - https://github.com/profedney/cadernophpedb
+* Ativ 8 - Projeto game REnpy (roteiro e fluxograma capitulo 1)
 
 
 
