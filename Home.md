@@ -68,7 +68,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 5 - repositorio: https://github.com/bolodepotecincoreais/aula-5/wiki
 * Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 
-### MARIA EDUARDA VIEIRA DA CRUZCaderno PHP e Banco de Dados
+### MARIA EDUARDA VIEIRA DA CRUZ
 
 * Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
 * Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
