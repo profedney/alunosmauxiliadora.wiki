@@ -76,7 +76,9 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 - Jogo Renpy : https://github.com/maducz/gamerenpy
 * Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/12Gwvn4EiknPqCtVTTV_IEh0ZQdwl8-CCZ622ke8IqiE/edit?usp=sharing
+* Ativ 5 - Continuação do Caderno PHP (Tutorial 2): https://github.com/maducz/cadernophpedb/wiki
 * Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 7 - Parte 1 - Capa e Folha rosto ABNT:
 
 ### TATIANE MUNIZ
 
