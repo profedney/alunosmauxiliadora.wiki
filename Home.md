@@ -29,6 +29,7 @@
 * Ativ 6 - Rotten Carnis: https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - Questões BD: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
 * Ativ 7 Parte 2 - https://github.com/DanielVAraujo/cadernophpedb
+* Ativ 8: https://github.com/IsahMr/atvd-8-game
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
@@ -37,19 +38,20 @@
 * Ativ 3 - 
 * Ativ 4 - 
 * Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
-
+* Ativ 8: https://github.com/IsahMr/atvd-8-game
 
 ### ISABELA RUBINHO MARTINS
 
 * Ativ 1 - Atividade RENPY = https://github.com/IsahMr/gamerenpy14
 * Ativ 2 - 
-* Ativ 3 - 
+* Ativ 3 - Jogo renpy: https://github.com/IsahMr/gamerenpy14
 * Ativ 4 - Questões: https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 * Ativ 5 -
 * Ativ 6 -
 * Ativ 7 - https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 pt 2 https://github.com/IsahMr/cadernophpedb
-* Ativ 8: https://drive.google.com/file/d/1NiJVlTnWduRU6S3leeq3UPFBOWYy-ld7/view?usp=sharing
+* Ativ 8: https://github.com/IsahMr/atvd-8-game
+
 
 ### JHONATHAN MARQUES SATURNINO
 
@@ -95,3 +97,4 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 5 - Conexão entre PHP e DB tutorial: - Repositório: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 6 - Jogo - Repositório: https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - Capa Questões - Repositório: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing Part 2: https://github.com/Vinicius-X/cadernophpedb/wiki
+* Ativ 8: https://github.com/IsahMr/atvd-8-game
