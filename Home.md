@@ -13,7 +13,7 @@
 * Ativ 7 - parte 1 - Capa e Folha rosto ABNT - Parte 2 - https://github.com/profedney/cadernophpedb
 * Ativ 8 - Projeto game REnpy (roteiro e fluxograma capitulo 1)
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* ATiv 10 - Projeto Agenda
+* ATiv 10 - Projeto Agenda: https://github.com/profedney/agendaphpmysql
 
 
 
