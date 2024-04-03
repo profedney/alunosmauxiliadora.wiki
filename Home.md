@@ -76,6 +76,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 5 - repositorio: https://github.com/bolodepotecincoreais/aula-5/wiki
 * Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 9 - Game de perguntas Banco Dados- Ativ OK - Ganhador ponto extra
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -112,4 +113,4 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 6 - Jogo - Repositório: https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - Capa Questões - Repositório: https://docs.google.com/document/d/17kXVKMnMEmAtKWX0SqGgunHmpC-kpnsiZqAn3U3Yxt8/edit?usp=sharing Part 2: https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 9 - Game de perguntas Banco Dados- Ativ OK - ganhador ponto extra
