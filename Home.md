@@ -76,6 +76,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 11- https://github.com/jhowMarqs/ativ-jogo
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -88,6 +89,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK - Ganhador ponto extra
 * Ativ 10 - Projeto Agenda https://github.com/bolodepotecincoreais/agenda-empresas-dante
+* Ativ 11 - https://github.com/jhowMarqs/ativ-jogo
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -100,6 +102,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 7 - Parte 1 - Capa e Folha rosto ABNT: https://docs.google.com/document/d/1DcPU3VaceWszwPJ2J4MiUZc4iQJdWJzY8ZCuOwaosdk/edit?usp=sharing Parte 2 - Caderno PHP e BD (Tutorial 3): https://github.com/maducz/cadernophpedb/wiki
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 11- https://github.com/jhowMarqs/ativ-jogo
 
 ### TATIANE MUNIZ
 
@@ -113,6 +116,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 10 - Projeto Agenda: https://github.com/Tatianemun/agenda
+* Ativ 11 - https://github.com/jhowMarqs/ativ-jogo
 
 ### VINICIUS SOUSA MORAIS
 
