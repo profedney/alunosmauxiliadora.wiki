@@ -74,6 +74,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 3 - https://github.com/JhowMarqs/gamerenpy14/tree/main/cache
 * Ativ 4 - Questões https://docs.google.com/document/d/1TaDwZstAmJYh5Y4s3oQzzqxR_n2ui0_jY51Bnz857Bw/edit?usp=sharing
 * Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 7 - https://docs.google.com/document/d/1brBZXhCWdgRLGzSwXnIFpUz3XfEYMtJD3mIEuHJiZQQ/edit?usp=sharing
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 11- https://github.com/jhowMarqs/ativ-jogo
