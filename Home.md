@@ -45,6 +45,8 @@
 * Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+
 
 ### ISABELA RUBINHO MARTINS
 
@@ -58,6 +60,8 @@
 pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+
 
 
 ### JHONATHAN MARQUES SATURNINO
@@ -119,3 +123,4 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK - ganhador ponto extra
 * Ativ 10 - Projeto Agenda - https://github.com/Vinicius-X/paginaempresa
+* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
