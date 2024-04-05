@@ -43,7 +43,7 @@
 * Ativ 3 - https://github.com/insomniaZzz0/renpygames
 * Ativ 4 - https://docs.google.com/document/d/1cFkuGj46ME7kFuu6Skack8-ISJx6nY2SQyaMkSdQgtk/edit?usp=sharing
 * Ativ 5 - https://github.com/insomniaZzz0/caderno.phpedb/wiki
-* Ativ 6 -
+* Ativ 6 - https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
@@ -56,7 +56,7 @@
 * Ativ 3 - Jogo renpy: https://github.com/IsahMr/gamerenpy14
 * Ativ 4 - Questões: https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 * Ativ 5 -
-* Ativ 6 -
+* Ativ 6 - https://github.com/DanielVAraujo/Rotten-Carnis
 * Ativ 7 - https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
