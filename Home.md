@@ -47,7 +47,7 @@
 * Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 10 -
+* Ativ 10 - https://github.com/insomniaZzz0/ativ-10
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
 
 ### ISABELA RUBINHO MARTINS
