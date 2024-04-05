@@ -52,7 +52,7 @@
 ### ISABELA RUBINHO MARTINS
 
 * Ativ 1 - Atividade RENPY = https://github.com/IsahMr/gamerenpy14
-* Ativ 2 - 
+* Ativ 2 - https://github.com/IsahMr/atvd-2.wiki.git
 * Ativ 3 - Jogo renpy: https://github.com/IsahMr/gamerenpy14
 * Ativ 4 - Questões: https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
 * Ativ 5 -
