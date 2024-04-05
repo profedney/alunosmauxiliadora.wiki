@@ -40,7 +40,7 @@
 
 * Ativ 1 - Atividade RENPY https://github.com/insomniaZzz0/renpygames
 * Ativ 2 - https://github.com/insomniaZzz0/caderno.phpedb/wiki
-* Ativ 3 - 
+* Ativ 3 - https://github.com/insomniaZzz0/renpygames
 * Ativ 4 - 
 * Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
