@@ -58,6 +58,9 @@
 pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8: https://github.com/IsahMr/atvd-8-game
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
+* Ativ 10 -
+* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+
 
 
 ### JHONATHAN MARQUES SATURNINO
