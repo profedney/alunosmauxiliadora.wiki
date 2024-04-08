@@ -117,7 +117,8 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 10 - Projeto Agenda: https://github.com/Tatianemun/agenda
-* Ativ 11 - https://github.com/jhowMarqs/ativ-jogo
+* Ativ 11 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 12 - Revisão MySQL: https://github.com/Tatianemun/cadernophpedb/wiki
 
 ### VINICIUS SOUSA MORAIS
 
