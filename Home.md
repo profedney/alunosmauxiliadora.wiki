@@ -132,3 +132,4 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK - ganhador ponto extra
 * Ativ 10 - Projeto Agenda - https://github.com/Vinicius-X/paginaempresa
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 12 - Revisão MySQL - https://github.com/Vinicius-X/cadernophpedb/wiki
