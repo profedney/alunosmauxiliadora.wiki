@@ -35,6 +35,7 @@
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 10 - Repositório: https://github.com/DanielVAraujo/Atividade-10---Agenda
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 12 - https://github.com/DanielVAraujo/cadernophpedb
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
