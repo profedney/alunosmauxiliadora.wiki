@@ -1,7 +1,7 @@
 # Repositório dos Alunos da Escola Maria Auxiliadora
 
 ## Prof. Edney
-
+https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 * Repositório GitHub: https://github.com/profedney
 
 * Ativ 1 - Atividade RENPY
@@ -65,6 +65,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 10 - https://github.com/IsahMr/atvd-10
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 12 - https://github.com/IsahMr/atvdd12/wiki/Caderno-PHP-e-DB-de-dados-da-isaa
 
 
 
