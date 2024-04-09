@@ -36,6 +36,7 @@ https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 * Ativ 10 - Repositório: https://github.com/DanielVAraujo/Atividade-10---Agenda
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
 * Ativ 12 - https://github.com/DanielVAraujo/cadernophpedb
+* Ativ 13 - https://github.com/DanielVAraujo/Atividade-13
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
