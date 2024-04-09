@@ -50,6 +50,7 @@ https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 10 - https://github.com/insomniaZzz0/ativ-10
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 12 -https://github.com/insomniaZzz0/atvd12.wiki.git
 
 ### ISABELA RUBINHO MARTINS
 
