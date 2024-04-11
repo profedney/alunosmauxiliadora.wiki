@@ -57,6 +57,8 @@
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
 * Ativ 1- https://github.com/jhowMarqs/ativ-jogo
+* Ativ 2 - 
+* Ativ 3 -
 * ATiv 4 - Ok Caderno vistado
 
 
