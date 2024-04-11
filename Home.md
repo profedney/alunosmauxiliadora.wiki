@@ -7,7 +7,7 @@
 
 * ATiv 1 - apresentação projeto RENPY
 * Ativ 2 - Revisão MySQL - Caderno PHP
-* Ativ 3 - Projeto Agenda
+* Ativ 3 - Projeto Agenda: https://github.com/profedney/agendaphpmysql
 * ATiv 4 - Aividade insert MySQL (Visto no caderno)
 
 
