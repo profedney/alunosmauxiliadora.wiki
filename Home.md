@@ -2,8 +2,8 @@
 
 ## Prof. Edney
 https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
-* Repositório GitHub: https://github.com/profedney
 
+* Repositório GitHub: https://github.com/profedney
 
 
 * ATiv 1 - apresentação projeto RENPY
@@ -23,42 +23,30 @@ https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 * Ativ 2 - https://github.com/DanielVAraujo/cadernophpedb
 * Ativ 3 - https://github.com/DanielVAraujo/Atividade-13
 
+
+
 ### GUSTAVO SILVA DE OLIVEIRA
 
 
 * Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
 * Ativ 2 -https://github.com/insomniaZzz0/atvd12.wiki.git
 
+
+
 ### ISABELA RUBINHO MARTINS
 
-* Ativ 1 - Atividade RENPY = https://github.com/IsahMr/gamerenpy14
-* Ativ 2 - https://github.com/IsahMr/atvd-2.wiki.git
-* Ativ 3 - Jogo renpy: https://github.com/IsahMr/gamerenpy14
-* Ativ 4 - Questões: https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
-* Ativ 5 - https://github.com/IsahMr/atvd-5.wiki.git
-* Ativ 6 - https://github.com/DanielVAraujo/Rotten-Carnis
-* Ativ 7 - https://docs.google.com/document/d/1hhNowbXpoL1Nal0bd6a1uohWlctqu2KN0EeCQFbQfaQ/edit?usp=sharing
-pt 2 https://github.com/IsahMr/cadernophpedb
-* Ativ 8: https://github.com/IsahMr/atvd-8-game
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 10 - https://github.com/IsahMr/atvd-10
-* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
-* Ativ 12 - https://github.com/IsahMr/atvdd12/wiki/Caderno-PHP-e-DB-de-dados-da-isaa
-* ATiv 14 - Ok Caderno vistado
+* Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 2 - https://github.com/IsahMr/atvdd12/wiki/Caderno-PHP-e-DB-de-dados-da-isaa
+* ATiv 4 - Ok Caderno vistado
 
 
 
 ### JHONATHAN MARQUES SATURNINO
 
-* Ativ 1 - Atividade RENPY
-* Ativ 2 - 
-* Ativ 3 - https://github.com/JhowMarqs/gamerenpy14/tree/main/cache
-* Ativ 4 - Questões https://docs.google.com/document/d/1TaDwZstAmJYh5Y4s3oQzzqxR_n2ui0_jY51Bnz857Bw/edit?usp=sharing
-* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 7 - https://docs.google.com/document/d/1brBZXhCWdgRLGzSwXnIFpUz3XfEYMtJD3mIEuHJiZQQ/edit?usp=sharing
-* Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 11- https://github.com/jhowMarqs/ativ-jogo
+
+* Ativ 1- https://github.com/jhowMarqs/ativ-jogo
+
+
 
 ### JOÃO PEDRO MACIEL SOUSA
 
