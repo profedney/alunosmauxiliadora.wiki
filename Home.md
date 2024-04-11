@@ -50,48 +50,26 @@ https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 
 ### JOÃO PEDRO MACIEL SOUSA
 
-* Ativ 1 - Atividade RENPY https://github.com/bolodepotecincoreais/gamerenpy
-* Ativ 2 - Caderno PHP e Banco de Dados https://github.com/bolodepotecincoreais/cadernophpedb/wiki
-* Ativ 3 - Projeto RENPY https://github.com/bolodepotecincoreais/gamerenpy
-* Ativ 4 - 
-* Ativ 5 - repositorio: https://github.com/bolodepotecincoreais/aula-5/wiki
-* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK - Ganhador ponto extra
-* Ativ 10 - Projeto Agenda https://github.com/bolodepotecincoreais/agenda-empresas-dante
-* Ativ 11 - https://github.com/jhowMarqs/ativ-jogo
-* ATiv 14 - Ok Caderno vistado
+* Ativ 1 - https://github.com/jhowMarqs/ativ-jogo
+* ATiv 4 - Ok Caderno vistado
+
+
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - Atividade RENPY - Repositório: https://github.com/maducz/gamerenpy
-* Ativ 2 -  Caderno PHP e Banco de Dados: https://github.com/maducz/cadernophpedb/wiki
-* Ativ 3 - Jogo Renpy : https://github.com/maducz/gamerenpy
-* Ativ 4 - Perguntas Banco de dados: https://docs.google.com/document/d/12Gwvn4EiknPqCtVTTV_IEh0ZQdwl8-CCZ622ke8IqiE/edit?usp=sharing
-* Ativ 5 - Continuação do Caderno PHP (Tutorial 2): https://github.com/maducz/cadernophpedb/wiki
-* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 7 - Parte 1 - Capa e Folha rosto ABNT: https://docs.google.com/document/d/1DcPU3VaceWszwPJ2J4MiUZc4iQJdWJzY8ZCuOwaosdk/edit?usp=sharing Parte 2 - Caderno PHP e BD (Tutorial 3): https://github.com/maducz/cadernophpedb/wiki
-* Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 11- https://github.com/jhowMarqs/ativ-jogo
-* ATiv 14 - Ok Caderno vistado
+* Ativ 1- https://github.com/jhowMarqs/ativ-jogo
+* ATiv 4 - Ok Caderno vistado
+
+
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - Atividade RENPY - Repositório: https://github.com/Tatianemun/gamerenpy
-* Ativ 2 - Caderno PHP e Banco de Dados: https://github.com/Tatianemun/cadernophpedb/wiki
-* Ativ 3 - Jogo Renpy : https://github.com/Tatianemun/gamerenpy
-* Ativ 4 - Questões Banco de dados: https://docs.google.com/document/d/19rzDJwp18VUXfUC4ZLJfasd7x5ECiYKfn_3Ex4bgUXA/edit?usp=sharing
-* Ativ 5 - Continuação do Caderno PHP (Tutorial 2): https://github.com/Tatianemun/cadernophpedb/wiki
-* Ativ 6 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 7 - Parte 1 - Capa e Folha rosto ABNT: https://docs.google.com/document/d/19gc5GGPSwJqjlpo_rAENBA3sNh4He2j_jVQ_86jG6kI/edit?usp=sharing  Parte 2 - Caderno PHP e BD (Tutorial 3): https://github.com/Tatianemun/cadernophpedb/wiki
-* Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 10 - Projeto Agenda: https://github.com/Tatianemun/agenda
-* Ativ 11 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
-* Ativ 12 - Revisão MySQL: https://github.com/Tatianemun/cadernophpedb/wiki
-* Ativ 13 - Atualização página php - Repositório: https://github.com/Tatianemun/Agenda2
-* ATiv 14 - Ok Caderno vistado
+* Ativ 1 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 2 - Revisão MySQL: https://github.com/Tatianemun/cadernophpedb/wiki
+* Ativ 3 - Atualização página php - Repositório: https://github.com/Tatianemun/Agenda2
+* ATiv 4 - Ok Caderno vistado
+
+
 
 ### VINICIUS SOUSA MORAIS
 
