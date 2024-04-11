@@ -15,39 +15,19 @@ https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 
 
 
-## Atividades Banco de Dados
+## Atividades Gestão Conteúdo WEB
 
 ### DANIEL VITAL ARAUJO
 
-* Ativ 1 - Atividade RenPy Repositório: https://github.com/DanielVAraujo/Jogo-RenPy
-* Ativ 2 - Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb/wiki/Caderno-PHP
-* Ativ 3 - Continuação Jogo RenPy Repositório: https://github.com/DanielVAraujo/Jogo-RenPy
-* Ativ 4 - Questões: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
-* Ativ 5 - Continuação do Caderno PHP: https://github.com/DanielVAraujo/cadernophpedb
-* Ativ 6 - Rotten Carnis: https://github.com/DanielVAraujo/Rotten-Carnis
-* Ativ 7 - Questões BD: https://docs.google.com/document/d/1SVaKvwohmBqFUsrz847iW-1tjhpP8xUv2LriUemkV_Q/edit?usp=sharing
-* Ativ 7 Parte 2 - https://github.com/DanielVAraujo/cadernophpedb
-* Ativ 8: https://github.com/IsahMr/atvd-8-game
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 10 - Repositório: https://github.com/DanielVAraujo/Atividade-10---Agenda
-* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
-* Ativ 12 - https://github.com/DanielVAraujo/cadernophpedb
-* Ativ 13 - https://github.com/DanielVAraujo/Atividade-13
+* Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 2 - https://github.com/DanielVAraujo/cadernophpedb
+* Ativ 3 - https://github.com/DanielVAraujo/Atividade-13
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
-* Ativ 1 - Atividade RENPY https://github.com/insomniaZzz0/renpygames
-* Ativ 2 - https://github.com/insomniaZzz0/caderno.phpedb/wiki
-* Ativ 3 - https://github.com/insomniaZzz0/renpygames
-* Ativ 4 - https://docs.google.com/document/d/1cFkuGj46ME7kFuu6Skack8-ISJx6nY2SQyaMkSdQgtk/edit?usp=sharing
-* Ativ 5 - https://github.com/insomniaZzz0/caderno.phpedb/wiki
-* Ativ 6 - https://github.com/DanielVAraujo/Rotten-Carnis
-* Ativ 7 - https://docs.google.com/document/d/1M78XyLq10lOelaIIZyuM0blqu8aR9aQUNXlk5Zbvt_s/edit?usp=sharing pt2 https://github.com/insomniaZzz0/conectaphp/blob/main/select.php
-* Ativ 8: https://github.com/IsahMr/atvd-8-game
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* Ativ 10 - https://github.com/insomniaZzz0/ativ-10
-* Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
-* Ativ 12 -https://github.com/insomniaZzz0/atvd12.wiki.git
+
+* Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
+* Ativ 2 -https://github.com/insomniaZzz0/atvd12.wiki.git
 
 ### ISABELA RUBINHO MARTINS
 
