@@ -96,6 +96,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK - Ganhador ponto extra
 * Ativ 10 - Projeto Agenda https://github.com/bolodepotecincoreais/agenda-empresas-dante
 * Ativ 11 - https://github.com/jhowMarqs/ativ-jogo
+* ATiv 14 - Ok Caderno vistado
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -109,6 +110,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 11- https://github.com/jhowMarqs/ativ-jogo
+* ATiv 14 - Ok Caderno vistado
 
 ### TATIANE MUNIZ
 
@@ -125,6 +127,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 11 - Jogo - Repositório: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 12 - Revisão MySQL: https://github.com/Tatianemun/cadernophpedb/wiki
 * Ativ 13 - Atualização página php - Repositório: https://github.com/Tatianemun/Agenda2
+* ATiv 14 - Ok Caderno vistado
 
 ### VINICIUS SOUSA MORAIS
 
@@ -141,3 +144,4 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
 * Ativ 12 - Revisão MySQL - https://github.com/Vinicius-X/cadernophpedb/wiki
 * Ativ 13 - Atualização pagina - https://github.com/Vinicius-X/paginaempresa
+* ATiv 14 - Ok Caderno vistado
