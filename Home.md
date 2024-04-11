@@ -1,7 +1,6 @@
 # Repositório dos Alunos da Escola Maria Auxiliadora
 
 ## Prof. Edney
-https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
 
 * Repositório GitHub: https://github.com/profedney
 
