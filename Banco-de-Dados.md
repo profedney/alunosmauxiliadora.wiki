@@ -108,7 +108,10 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 8 - Projeto Game renpy: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 9 - Game de perguntas Banco Dados- Ativ OK
 * Ativ 11- https://github.com/jhowMarqs/ativ-jogo
-* ATiv 14 - Ok Caderno vistado
+* Ativ 10 -
+* Ativ 12 - Revisão MySQL: https://github.com/maducz/cadernophpedb/wiki
+* Ativ 13 - 
+* Ativ 14 - Ok Caderno vistado
 
 ### TATIANE MUNIZ
 
