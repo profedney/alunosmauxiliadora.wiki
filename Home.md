@@ -68,6 +68,7 @@ pt 2 https://github.com/IsahMr/cadernophpedb
 * Ativ 10 - https://github.com/IsahMr/atvd-10
 * Ativ 11 - https://github.com/DanielVAraujo/Atividade-11
 * Ativ 12 - https://github.com/IsahMr/atvdd12/wiki/Caderno-PHP-e-DB-de-dados-da-isaa
+* ATiv 14 - Ok Caderno vistado
 
 
 
