@@ -1,19 +1,11 @@
 # Banco de dados
 
 ## Prof. Edney
-https://github.com/profedney/alunosmauxiliadora/wiki/Home/_history
-* Repositório GitHub: https://github.com/profedney
 
-* Ativ 1 - Atividade RENPY
-* Ativ 2 - Tutorial Ola Mundo PHP
-* Ativ 3 - projeto renpy: https://github.com/profedney/gamerenpy2
-* Ativ 4 - Questões
-* ATiv 5 - Conexão entre PHP e DB tutorial: https://github.com/profedney/cadernophpedb
-* Ativ 6 - Projeto game REnpy
-* Ativ 7 - parte 1 - Capa e Folha rosto ABNT - Parte 2 - https://github.com/profedney/cadernophpedb
-* Ativ 8 - Projeto game REnpy (roteiro e fluxograma capitulo 1)
-* Ativ 9 - Game de perguntas Banco Dados- Ativ OK
-* ATiv 10 - Projeto Agenda: https://github.com/profedney/agendaphpmysql
+* ATiv 1 - apresentação projeto RENPY
+* Ativ 2 - Revisão MySQL - Caderno PHP
+* Ativ 3 - Projeto Agenda
+* ATiv 4 - Aividade insert MySQL (Visto no caderno)
 
 
 
