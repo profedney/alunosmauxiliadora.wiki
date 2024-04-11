@@ -56,8 +56,8 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1- https://github.com/jhowMarqs/ativ-jogo
-* Ativ 2 - 
+* Ativ 1- Jogo: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 2 - Revisão MySQL: https://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 -
 * ATiv 4 - Ok Caderno vistado
 
