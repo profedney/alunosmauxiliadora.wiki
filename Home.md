@@ -34,7 +34,6 @@
 * Ativ 6 -https://docs.google.com/document/d/1pEYqPSBtDVd2XfTFQM-Mi_C7LFeq5infqKBb81MMcrw/edit?usp=sharing
 
 
-
 ### ISABELA RUBINHO MARTINS
 
 * Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
