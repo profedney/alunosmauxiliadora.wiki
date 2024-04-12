@@ -52,7 +52,10 @@
 ### JOÃO PEDRO MACIEL SOUSA
 
 * Ativ 1 - https://github.com/jhowMarqs/ativ-jogo
+* Ativ 2 -
+* Ativ 3 -
 * ATiv 4 - Ok Caderno vistado
+* Ativ 5 - https://github.com/bolodepotecincoreais/agenda-php-empresa
 
 
 
