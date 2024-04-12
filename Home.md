@@ -56,6 +56,7 @@
 * Ativ 3 -
 * ATiv 4 - Ok Caderno vistado
 * Ativ 5 - https://github.com/bolodepotecincoreais/agenda-php-empresa
+* Ativ 6 - https://docs.google.com/document/d/1ChIs3A8Hup-QB_2b4Ud0AaFb01dOW2bV/edit?usp=sharing&ouid=111089500399332420044&rtpof=true&sd=true
 
 
 
