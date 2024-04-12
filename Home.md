@@ -84,3 +84,4 @@
 * Ativ 3 - Atualização pagina - https://github.com/Vinicius-X/paginaempresa
 * Ativ 4 - Ok Caderno vistado
 * Ativ 5 - Pagina cadastro - https://github.com/Vinicius-X/paginaempresa
+* Ativ 6 - Questões Marketing Digital - https://docs.google.com/document/d/1GZzXcD8KnhDK94D-72q7D9QVy2QS1ZeCW3239maL7wI/edit?usp=sharing
