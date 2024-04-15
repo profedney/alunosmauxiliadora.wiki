@@ -77,7 +77,7 @@
 
 * Ativ 1- Jogo: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 2 - Revisão MySQL: https://github.com/maducz/cadernophpedb/wiki
-* Ativ 3 -
+* Ativ 3 - Atualização página php: https://github.com/maducz/agenda
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - 
 * ATiv 6 -
