@@ -26,6 +26,7 @@
 * Ativ 4 - 
 * Ativ 5 - https://github.com/DanielVAraujo/cadernophpedb
 * Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1ZUwNYdSaFMUjRgxP1_PHxtoY8sOF0UC3fmQpFlrXWwE/edit?usp=sharing
+* Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
 
 
 
