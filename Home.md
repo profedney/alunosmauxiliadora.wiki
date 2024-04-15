@@ -60,6 +60,7 @@
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 -
+* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 
 
 
@@ -71,6 +72,7 @@
 * ATiv 4 - Ok Caderno vistado
 * Ativ 5 - https://github.com/bolodepotecincoreais/agenda-php-empresa
 * Ativ 6 - https://docs.google.com/document/d/1ChIs3A8Hup-QB_2b4Ud0AaFb01dOW2bV/edit?usp=sharing&ouid=111089500399332420044&rtpof=true&sd=true
+* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 
 
 
@@ -82,6 +84,7 @@
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - 
 * ATiv 6 -
+* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 
 
 
