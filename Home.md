@@ -39,6 +39,7 @@
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - https://github.com/insomniaZzz0/atividade5
 * Ativ 6 -https://docs.google.com/document/d/1pEYqPSBtDVd2XfTFQM-Mi_C7LFeq5infqKBb81MMcrw/edit?usp=sharing
+* Aativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
 
 
 ### ISABELA RUBINHO MARTINS
@@ -49,6 +50,7 @@
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - https://github.com/IsahMr/atvd5
 * ATiv 6 - https://docs.google.com/document/d/1AuUhQz69Ef5HWyHoCg-nAVe6t5XLjAkYFZcqAhSOvio/edit?usp=sharing
+* Aativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
 
 
 ### JHONATHAN MARQUES SATURNINO
@@ -107,3 +109,4 @@
 * Ativ 4 - Ok Caderno vistado
 * Ativ 5 - Pagina cadastro - https://github.com/Vinicius-X/paginaempresa
 * Ativ 6 - Questões Marketing Digital - https://docs.google.com/document/d/1GZzXcD8KnhDK94D-72q7D9QVy2QS1ZeCW3239maL7wI/edit?usp=sharing
+* Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
