@@ -63,6 +63,7 @@
 * ATiv 5 - 
 * ATiv 6 -
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
+* Ativ 8 -
 
 
 
@@ -75,6 +76,7 @@
 * Ativ 5 - https://github.com/bolodepotecincoreais/agenda-php-empresa
 * Ativ 6 - https://docs.google.com/document/d/1ChIs3A8Hup-QB_2b4Ud0AaFb01dOW2bV/edit?usp=sharing&ouid=111089500399332420044&rtpof=true&sd=true
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
+* Ativ 8 -
 
 
 
@@ -87,6 +89,7 @@
 * ATiv 5 - 
 * ATiv 6 -
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
+* Ativ 8 - 
 
 
 
@@ -99,6 +102,7 @@
 * Ativ 5 - Página cadastro: Repositório: https://github.com/Tatianemun/Agenda2
 * Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1_svxY8RIkZMQLyGqp5OPGS___ahO7NdJGe4opmF8wXk/edit?usp=sharing 
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
+* Ativ 8 -
 
 
 ### VINICIUS SOUSA MORAIS
@@ -110,3 +114,4 @@
 * Ativ 5 - Pagina cadastro - https://github.com/Vinicius-X/paginaempresa
 * Ativ 6 - Questões Marketing Digital - https://docs.google.com/document/d/1GZzXcD8KnhDK94D-72q7D9QVy2QS1ZeCW3239maL7wI/edit?usp=sharing
 * Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
+* Ativ 8 -
