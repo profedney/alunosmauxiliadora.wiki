@@ -67,6 +67,7 @@
 * ATiv 6 -
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 -
+* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
 
@@ -80,6 +81,7 @@
 * Ativ 6 - https://docs.google.com/document/d/1ChIs3A8Hup-QB_2b4Ud0AaFb01dOW2bV/edit?usp=sharing&ouid=111089500399332420044&rtpof=true&sd=true
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - Vencedor -  https://docs.google.com/document/d/1FtLhhC17m92sUDRhYx6sNnewwi1ALQI-AGMO0BPjoZ4/edit?usp=sharing
+* Aativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
 
@@ -93,6 +95,7 @@
 * ATiv 6 -
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - 
+* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
 
@@ -106,6 +109,7 @@
 * Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1_svxY8RIkZMQLyGqp5OPGS___ahO7NdJGe4opmF8wXk/edit?usp=sharing 
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - Roteiro Apresentação: https://docs.google.com/document/d/1nnYa0aqypcx1Kmk9ooIZSy705etxsUNAoeoYe5SD3Ww/edit?usp=sharing
+* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
 ### VINICIUS SOUSA MORAIS
