@@ -98,7 +98,7 @@
 * ATiv 5 - Página Cadastro: https://github.com/maducz/agenda
 * ATiv 6 - Questões marketing: https://docs.google.com/document/d/1aYF3T2fKs0gJ7cTkJAV6PbSIl5PMxtgfyNvO2tvNp1g/edit?usp=sharing 
 * Ativ 7 - Apresentação do Projeto Game RENPY: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
-* Ativ 8 -
+* Ativ 8 - https://docs.google.com/document/d/1kGTPrrz5evKIwXKZj4BLCcNX6k8cX_HfmK-svwwf97U/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
 
