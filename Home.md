@@ -63,7 +63,7 @@
 
 
 * Ativ 1- https://github.com/jhowMarqs/ativ-jogo
-* Ativ 2 - 
+* Ativ 2 -https://github.com/jhowMarqs/Caderno-PHP-e-banco-de-Dados-do-jhow/wiki 
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
