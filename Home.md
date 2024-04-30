@@ -100,6 +100,7 @@
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - 
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
+* Ativ 10 - https://github.com/maducz/Empresas
 
 
 
