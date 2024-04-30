@@ -85,6 +85,7 @@
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - Vencedor -  https://docs.google.com/document/d/1FtLhhC17m92sUDRhYx6sNnewwi1ALQI-AGMO0BPjoZ4/edit?usp=sharing
 * Aativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
+* Ativ 10- https://github.com/bolodepotecincoreais/empresas-30-04
 
 
 
