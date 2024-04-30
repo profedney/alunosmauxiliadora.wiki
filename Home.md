@@ -27,7 +27,7 @@
 * Ativ 5 - https://github.com/DanielVAraujo/cadernophpedb
 * Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1ZUwNYdSaFMUjRgxP1_PHxtoY8sOF0UC3fmQpFlrXWwE/edit?usp=sharing
 * Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
-* Ativ 8 -
+* Ativ 8 - Apresentação: https://docs.google.com/document/d/1JifYKA8bslwf6Cvcy0ThJIYm6M1dslDlsq8dfE590fs/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
 * Ativ 10 - Empresas (DokuWiki): https://github.com/DanielVAraujo/Atividade-10---DokuWiki-Empresas
 
