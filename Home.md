@@ -96,7 +96,7 @@
 * Ativ 3 - Atualização página php: https://github.com/maducz/agenda
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - Página Cadastro: https://github.com/maducz/agenda
-* ATiv 6 -
+* ATiv 6 - Questões marketing: https://docs.google.com/document/d/1aYF3T2fKs0gJ7cTkJAV6PbSIl5PMxtgfyNvO2tvNp1g/edit?usp=sharing 
 * Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
 * Ativ 8 - 
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
