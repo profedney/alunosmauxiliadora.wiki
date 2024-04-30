@@ -68,8 +68,8 @@
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 -
-* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
-* Ativ 8 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 7 - Apresentação do Projeto Game RENPY:  https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 8 - 
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
@@ -82,8 +82,8 @@
 * ATiv 4 - Ok Caderno vistado
 * Ativ 5 - https://github.com/bolodepotecincoreais/agenda-php-empresa
 * Ativ 6 - https://docs.google.com/document/d/1ChIs3A8Hup-QB_2b4Ud0AaFb01dOW2bV/edit?usp=sharing&ouid=111089500399332420044&rtpof=true&sd=true
-* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
-* Ativ 8 - Vencedor - https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 7 - Apresentação do Projeto Game RENPY:  https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 8 - Vencedor - 
 * Aativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10- https://github.com/bolodepotecincoreais/empresas-30-04
 
@@ -97,8 +97,8 @@
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - Página Cadastro: https://github.com/maducz/agenda
 * ATiv 6 - Questões marketing: https://docs.google.com/document/d/1aYF3T2fKs0gJ7cTkJAV6PbSIl5PMxtgfyNvO2tvNp1g/edit?usp=sharing 
-* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
-* Ativ 8 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 7 - Apresentação do Projeto Game RENPY: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 8 -
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
 
@@ -112,8 +112,9 @@
 * Ativ 4 - Ok Caderno vistado
 * Ativ 5 - Página cadastro: Repositório: https://github.com/Tatianemun/Agenda2
 * Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1_svxY8RIkZMQLyGqp5OPGS___ahO7NdJGe4opmF8wXk/edit?usp=sharing 
-* Ativ 7 - Apresentação do Projeto Game RENPY: word:https://docs.google.com/document/d/1wnB-VzKK2f41bkUFJ76keiQ7PvQkIe3u8Xqf461Ai1k/edit?usp=sharing
-* Ativ 8 - Roteiro Apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
+* Ativ 7 - Apresentação do Projeto Game RENPY: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 8 - Roteiro Apresentação:
+* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 
 
 ### VINICIUS SOUSA MORAIS
