@@ -85,7 +85,8 @@
 * Ativ 7 - Apresentação do Projeto Game RENPY:  https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
 * Ativ 8 - Vencedor - 
 * Aativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
-* Ativ 10- https://github.com/bolodepotecincoreais/empresas-30-04
+* Ativ 10 - https://github.com/bolodepotecincoreais/empresas-30-04
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 
 
 
