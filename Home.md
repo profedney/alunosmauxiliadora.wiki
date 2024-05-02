@@ -30,7 +30,8 @@
 * Ativ 8 - Apresentação: https://docs.google.com/document/d/1JifYKA8bslwf6Cvcy0ThJIYm6M1dslDlsq8dfE590fs/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
 * Ativ 10 - Empresas (DokuWiki): https://github.com/DanielVAraujo/Atividade-10---DokuWiki-Empresas
-* Ativ 11 - https://wordpress.com/posts/desveja3.wordpress.com
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+
 
 
 
@@ -47,6 +48,7 @@
 * Ativ 8 - Vencedor-  https://docs.google.com/document/d/1Ej3xQOewdv7o2MEC0rktdUDA-AeCxa-cJ52KeISVefM/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
 * Ativ 10 - https://github.com/insomniaZzz0/marcas
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 
 
 ### ISABELA RUBINHO MARTINS
@@ -58,7 +60,6 @@
 * ATiv 5 - https://github.com/IsahMr/atvd5
 * ATiv 6 - https://docs.google.com/document/d/1AuUhQz69Ef5HWyHoCg-nAVe6t5XLjAkYFZcqAhSOvio/edit?usp=sharing
 * Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
-* Ativ 11 - https://wordpress.com/posts/desveja3.wordpress.com
 
 
 ### JHONATHAN MARQUES SATURNINO
@@ -72,8 +73,7 @@
 * ATiv 6 -
 * Ativ 7 - Apresentação do Projeto Game RENPY:  https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
 * Ativ 8 - 
-* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
-* Ativ 11 - https://wordpress.com/posts/desveja3.wordpress.com
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 
 
 
@@ -105,6 +105,7 @@
 * Ativ 8 - https://docs.google.com/document/d/1kGTPrrz5evKIwXKZj4BLCcNX6k8cX_HfmK-svwwf97U/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 
 
 
@@ -120,7 +121,7 @@
 * Ativ 8 - Roteiro Apresentação: https://docs.google.com/document/d/1nnYa0aqypcx1Kmk9ooIZSy705etxsUNAoeoYe5SD3Ww/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/Tatianemun/Dokuwiki
-* Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6
+* Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6    atividade em grupo: https://desveja3.wordpress.com/wp-admin/
 
 
 ### VINICIUS SOUSA MORAIS
@@ -135,3 +136,4 @@
 * Ativ 8 - Roteiro Apresentação: https://docs.google.com/document/d/1QybYjBAO_4z2ITmpmUD_xksAl7seahiSSpw5ngaxkUQ/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit
 * Ativ 10 - https://github.com/Vinicius-X/empresa
+* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
