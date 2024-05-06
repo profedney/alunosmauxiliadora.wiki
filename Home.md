@@ -128,6 +128,7 @@
 * Ativ 10 - https://github.com/Tatianemun/Dokuwiki
 * Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6    atividade em grupo: https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
+* Ativ 13 - https://docs.google.com/document/d/1j9VFMvDuV_gm9BP4w8ZZZbqBRWDkham7iUBPbOCnYHk/edit?usp=sharing
 
 
 ### VINICIUS SOUSA MORAIS
