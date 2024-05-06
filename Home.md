@@ -31,6 +31,7 @@
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
 * Ativ 10 - Empresas (DokuWiki): https://github.com/DanielVAraujo/Atividade-10---DokuWiki-Empresas
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
 
 
 
@@ -74,6 +75,7 @@
 * Ativ 7 - Apresentação do Projeto Game RENPY:  https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
 * Ativ 8 - 
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
 
 
 
@@ -90,6 +92,7 @@
 * Aativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/bolodepotecincoreais/empresas-30-04
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - https://docs.google.com/document/d/1a2Yru1YQbFwf-weR0xNxlV2ncZ4nHXgq3S4giIA-No4/edit?usp=sharing
 
 
@@ -107,6 +110,7 @@
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
 
 
 
@@ -123,6 +127,7 @@
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/Tatianemun/Dokuwiki
 * Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6    atividade em grupo: https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
 
 
 ### VINICIUS SOUSA MORAIS
@@ -138,3 +143,4 @@
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit
 * Ativ 10 - https://github.com/Vinicius-X/empresa
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
+* Ativ 12 - Intalação Wordpress- OK
