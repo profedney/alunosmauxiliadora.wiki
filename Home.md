@@ -143,4 +143,5 @@
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit
 * Ativ 10 - https://github.com/Vinicius-X/empresa
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 - Intalação Wordpress- OK
+* Ativ 12 - Instalação Wordpress- OK
+* Ativ 13 - https://docs.google.com/document/d/1MT2i-fNjC_Z3qc_yve52k-2ykwu5YaYjJGFLRYzJvYw/edit?usp=sharing
