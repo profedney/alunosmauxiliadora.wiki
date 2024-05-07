@@ -77,6 +77,7 @@
 * Ativ 8 - 
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
+* Ativ 13 - https://docs.google.com/document/d/1wJFpyV-Y3b8ft5OGl76h6OXypHfS8I_fNhjvWXY5HTk/edit
 
 
 
