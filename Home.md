@@ -50,7 +50,8 @@
 * Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
 * Ativ 10 - https://github.com/insomniaZzz0/marcas
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-
+* Ativ 12 -
+*Ativ 13 - https://docs.google.com/document/d/1MT5gVqLZVRBszl2mm7o48mWqq2QvSLnnvpUO2eCslAk/edit?usp=sharing
 
 ### ISABELA RUBINHO MARTINS
 
