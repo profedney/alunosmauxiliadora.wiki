@@ -33,6 +33,7 @@
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - https://docs.google.com/document/d/1UnT_ESPVLaARTycW1Kl5v7abYpoH3WD-LMu69JJZL8Q/edit?usp=sharing
+* Ativ 14 - https://danielvaraujo.github.io/Atividade-14-Jogo-M-e/
 
 
 
