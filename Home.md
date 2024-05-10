@@ -142,6 +142,7 @@
 * Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - Trabalho WordPress, CMS e Identidade Visual: https://docs.google.com/document/d/1j9VFMvDuV_gm9BP4w8ZZZbqBRWDkham7iUBPbOCnYHk/edit?usp=sharing
 * Ativ 14 - https://tatianemun.github.io/game-da-m-e/
+* Ativ 15 - https://docs.google.com/document/d/1CK03KTA50u0x3zZQcxFz6AbnhiBrXqLWK51baTyGhdU/edit?usp=sharing
 
 
 ### VINICIUS SOUSA MORAIS
