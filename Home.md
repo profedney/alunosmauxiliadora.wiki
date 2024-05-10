@@ -100,7 +100,8 @@
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - https://docs.google.com/document/d/1a2Yru1YQbFwf-weR0xNxlV2ncZ4nHXgq3S4giIA-No4/edit?usp=sharing
-* Ativ 14 e 15 - https://bolodepotecincoreais.github.io/JogoDiaDasMaes08-05/
+* Ativ 14 - https://bolodepotecincoreais.github.io/JogoDiaDasMaes08-05/
+* Ativ 15 - https://docs.google.com/document/d/1qo_-NJuUvZa2zA8AiLpSaPrJtNHcbQ-vyMRUZe4W5Ko/edit?usp=sharing
 
 
 
