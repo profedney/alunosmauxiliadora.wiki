@@ -118,7 +118,9 @@
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 - Intalação Wordpress- OK* Ativ 14 e 15 -
+* Ativ 12 - Questôes sobre wordpress cms e identidade visual - https://docs.google.com/document/d/1ax_g2sxFlZzIUoMWDPXG0p5WRtCYG99vx6rIoVha2tk/edit?usp=sharing
+* Ativ 13 -
+* Ativ 14 -
 
 
 
