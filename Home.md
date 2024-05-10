@@ -122,7 +122,7 @@
 * Ativ 12 -  Intalação Wordpress- OK
 * Ativ 13 - Questôes sobre wordpress cms e identidade visual - https://docs.google.com/document/d/1ax_g2sxFlZzIUoMWDPXG0p5WRtCYG99vx6rIoVha2tk/edit?usp=sharing
 * Ativ 14 - https://maducz.github.io/Mamasita/
-
+* Ativ 15 -
 
 
 ### TATIANE MUNIZ
