@@ -156,4 +156,4 @@
 * Ativ 12 - Instalação Wordpress- OK
 * Ativ 13 - https://docs.google.com/document/d/1MT2i-fNjC_Z3qc_yve52k-2ykwu5YaYjJGFLRYzJvYw/edit?usp=sharing
 * Ativ 14 - https://vinicius-x.github.io/gamediadasmaes/
-* Ativ 15 https://docs.google.com/document/d/1hf2ZqpH-t58sivefVlLQKFJlc-YZbeXuPGt1IJoYP78/edit?usp=sharing
+* Ativ 15 - https://docs.google.com/document/d/1hf2ZqpH-t58sivefVlLQKFJlc-YZbeXuPGt1IJoYP78/edit?usp=sharing
