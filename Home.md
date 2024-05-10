@@ -81,7 +81,8 @@
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - https://docs.google.com/document/d/1wJFpyV-Y3b8ft5OGl76h6OXypHfS8I_fNhjvWXY5HTk/edit
-* Ativ 14 e 15 - https://github.com/jhowMarqs/JogoDiaDasMaes
+* Ativ 14 - https://github.com/jhowMarqs/JogoDiaDasMaes
+* Ativ 15 - https://docs.google.com/document/d/1WOpAsXEHm-oaSGkHwTn1oJBi0MIM-FgVaZ2hJPxf0O4/edit?usp=sharing
 
 
 
