@@ -84,8 +84,7 @@
 * Ativ 13 - https://docs.google.com/document/d/1wJFpyV-Y3b8ft5OGl76h6OXypHfS8I_fNhjvWXY5HTk/edit
 * Ativ 14 - https://github.com/jhowMarqs/JogoDiaDasMaes
 * Ativ 15 - https://docs.google.com/document/d/1WOpAsXEHm-oaSGkHwTn1oJBi0MIM-FgVaZ2hJPxf0O4/edit?usp=sharing
-
-
+* Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -104,7 +103,7 @@
 * Ativ 13 - https://docs.google.com/document/d/1a2Yru1YQbFwf-weR0xNxlV2ncZ4nHXgq3S4giIA-No4/edit?usp=sharing
 * Ativ 14 - https://bolodepotecincoreais.github.io/JogoDiaDasMaes08-05/
 * Ativ 15 - https://docs.google.com/document/d/1qo_-NJuUvZa2zA8AiLpSaPrJtNHcbQ-vyMRUZe4W5Ko/edit?usp=sharing
-
+* Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -125,6 +124,7 @@
 * Ativ 14 - https://maducz.github.io/Mamasita/
 * Ativ 15 - 
 * Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
+* Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 
 
 ### TATIANE MUNIZ
@@ -144,6 +144,7 @@
 * Ativ 13 - Trabalho WordPress, CMS e Identidade Visual: https://docs.google.com/document/d/1j9VFMvDuV_gm9BP4w8ZZZbqBRWDkham7iUBPbOCnYHk/edit?usp=sharing
 * Ativ 14 - https://tatianemun.github.io/game-da-m-e/
 * Ativ 15 - https://docs.google.com/document/d/1CK03KTA50u0x3zZQcxFz6AbnhiBrXqLWK51baTyGhdU/edit?usp=sharing
+* Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 
 ### VINICIUS SOUSA MORAIS
 
