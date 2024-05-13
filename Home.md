@@ -144,7 +144,6 @@
 * Ativ 14 - https://tatianemun.github.io/game-da-m-e/
 * Ativ 15 - https://docs.google.com/document/d/1CK03KTA50u0x3zZQcxFz6AbnhiBrXqLWK51baTyGhdU/edit?usp=sharing
 
-
 ### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
