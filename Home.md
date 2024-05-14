@@ -106,6 +106,7 @@
 * Ativ 14 - https://bolodepotecincoreais.github.io/JogoDiaDasMaes08-05/
 * Ativ 15 - https://docs.google.com/document/d/1qo_-NJuUvZa2zA8AiLpSaPrJtNHcbQ-vyMRUZe4W5Ko/edit?usp=sharing
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
+* Ativ 17 - https://github.com/bolodepotecincoreais/atividade-podcast-14-05
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
