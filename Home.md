@@ -36,6 +36,7 @@
 * Ativ 14 - https://danielvaraujo.github.io/Atividade-14-Jogo-M-e/
 * Ativ 15 - https://docs.google.com/document/d/1borAQj_OvFmFDXxLb7La6aLTTgIe2ly4CoUKIqHkJi8/edit?usp=sharing
 * Ativ 16 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
+* Ativ 17 - 
 
 
 
