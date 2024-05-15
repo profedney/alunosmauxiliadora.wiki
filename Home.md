@@ -89,6 +89,8 @@
 * Ativ 14 - https://github.com/jhowMarqs/JogoDiaDasMaes
 * Ativ 15 - https://docs.google.com/document/d/1WOpAsXEHm-oaSGkHwTn1oJBi0MIM-FgVaZ2hJPxf0O4/edit?usp=sharing
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
+* Ativ 18 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
+
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -109,6 +111,7 @@
 * Ativ 15 - https://docs.google.com/document/d/1qo_-NJuUvZa2zA8AiLpSaPrJtNHcbQ-vyMRUZe4W5Ko/edit?usp=sharing
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - https://github.com/bolodepotecincoreais/atividade-podcast-14-05
+* Ativ 18 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -131,6 +134,7 @@
 * Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
 * Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - https://github.com/maducz/atividade-17
+* Ativ 18 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
 
 
 ### TATIANE MUNIZ
@@ -152,6 +156,8 @@
 * Ativ 15 -https://docs.google.com/document/d/1CK03KTA50u0x3zZQcxFz6AbnhiBrXqLWK51baTyGhdU/edit?usp=sharing
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - áudio: https://github.com/Tatianemun/-udio?tab=readme-ov-file
+* Ativ 18 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
+
 
 ### VINICIUS SOUSA MORAIS
 
