@@ -111,24 +111,24 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1- Jogo: https://github.com/jhowMarqs/ativ-jogo
+* Ativ 1-  Jogo: https://github.com/jhowMarqs/ativ-jogo
 * Ativ 2 - Revisão MySQL: htt* Ativ 14 e 15 -ps://github.com/maducz/cadernophpedb/wiki
 * Ativ 3 - Atualização página php: https://github.com/maducz/agenda
 * ATiv 4 - Ok Caderno vistado
 * ATiv 5 - Página Cadastro: https://github.com/maducz/agenda
 * ATiv 6 - Questões marketing: https://docs.google.com/document/d/1aYF3T2fKs0gJ7cTkJAV6PbSIl5PMxtgfyNvO2tvNp1g/edit?usp=sharing 
-* Ativ 7 - Apresentação do Projeto Game RENPY: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
-* Ativ 8 - https://docs.google.com/document/d/1kGTPrrz5evKIwXKZj4BLCcNX6k8cX_HfmK-svwwf97U/edit?usp=sharing
-* Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
+* Ativ 7 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
+* Ativ 8 -  https://docs.google.com/document/d/1kGTPrrz5evKIwXKZj4BLCcNX6k8cX_HfmK-svwwf97U/edit?usp=sharing
+* Ativ 9 -  https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/maducz/Empresas
 * Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 -  Intalação Wordpress- OK
-* Ativ 13 - Questôes sobre wordpress cms e identidade visual - https://docs.google.com/document/d/1ax_g2sxFlZzIUoMWDPXG0p5WRtCYG99vx6rIoVha2tk/edit?usp=sharing
+* Ativ 12 - Intalação Wordpress- OK
+* Ativ 13 - https://docs.google.com/document/d/1ax_g2sxFlZzIUoMWDPXG0p5WRtCYG99vx6rIoVha2tk/edit?usp=sharing
 * Ativ 14 - https://maducz.github.io/Mamasita/
-* Ativ 15 - 
+* Ativ 15 - https://docs.google.com/document/d/1R6HaWUgzpQSCoycJJMo50-RHxDrAKGTxVYZl1yjJ7zU/edit?usp=sharing
 * Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=sharing
-* Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
-* Ativ 17 -https://github.com/maducz/atividade-17
+* Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
+* Ativ 17 - https://github.com/maducz/atividade-17
 
 
 ### TATIANE MUNIZ
