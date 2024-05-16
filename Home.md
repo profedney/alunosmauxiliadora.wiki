@@ -39,6 +39,7 @@
 * Ativ 16 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
 * Ativ 17 - https://github.com/DanielVAraujo/Atividade-17
 * Ativ 18 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
+* Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 
 
 
@@ -61,6 +62,7 @@
 *Ativ 14 - https://github.com/insomniaZzz0/comedia
 *Ativ 16 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
 *Ativ 18 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
+*Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 
 ### ISABELA RUBINHO MARTINS
 
