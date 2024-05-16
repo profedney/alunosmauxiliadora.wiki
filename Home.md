@@ -11,6 +11,7 @@
 * ATiv 4 - Aividade insert MySQL (Visto no caderno)
 * ATiv 5 - Aividade insert adiciona na agenda:https://github.com/profedney/agendaphpmysql
 * Ativ 6 - Questões sobre Marketing Digital e Redes Sociais
+* Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/prof-edney
 
 
 
