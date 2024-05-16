@@ -93,7 +93,7 @@
 * Ativ 15 - https://docs.google.com/document/d/1WOpAsXEHm-oaSGkHwTn1oJBi0MIM-FgVaZ2hJPxf0O4/edit?usp=sharing
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 18 - https://github.com/bolodepotecincoreais/podcast-15-05
-
+* Ativ 19 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -115,6 +115,7 @@
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - https://github.com/bolodepotecincoreais/atividade-podcast-14-05
 * Ativ 18 - https://github.com/bolodepotecincoreais/podcast-15-05
+* Ativ 19 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -138,6 +139,7 @@
 * Ativ 16 - https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - https://github.com/maducz/atividade-17
 * Ativ 18 - https://github.com/bolodepotecincoreais/podcast-15-05
+* Ativ 19 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 
 
 ### TATIANE MUNIZ
@@ -160,6 +162,7 @@
 * Ativ 16 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
 * Ativ 17 - áudio: https://github.com/Tatianemun/-udio?tab=readme-ov-file
 * Ativ 18 - https://github.com/bolodepotecincoreais/podcast-15-05
+* Ativ 19 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 
 ### VINICIUS SOUSA MORAIS
 
