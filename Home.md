@@ -5,41 +5,22 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* ATiv 1 - apresentação projeto RENPY
-* Ativ 2 - Revisão MySQL - Caderno PHP
-* Ativ 3 - Projeto Agenda: https://github.com/profedney/agendaphpmysql
-* ATiv 4 - Aividade insert MySQL (Visto no caderno)
-* ATiv 5 - Aividade insert adiciona na agenda:https://github.com/profedney/agendaphpmysql
-* Ativ 6 - Questões sobre Marketing Digital e Redes Sociais
-* Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/prof-edney
+* ATiv 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
+* ATiv 4 - 
+* ATiv 5 - 
+* Ativ 6 - 
 
 
-
-
-
-## Atividades Gestão Conteúdo WEB
+## Atividades UX UI
 
 ### DANIEL VITAL ARAUJO
 
-* Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
-* Ativ 2 - https://github.com/DanielVAraujo/cadernophpedb
-* Ativ 3 - https://github.com/DanielVAraujo/Atividade-13
-* Ativ 4 - 
-* Ativ 5 - https://github.com/DanielVAraujo/cadernophpedb
-* Ativ 6 - Questões Marketing Digital: https://docs.google.com/document/d/1ZUwNYdSaFMUjRgxP1_PHxtoY8sOF0UC3fmQpFlrXWwE/edit?usp=sharing
-* Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
-* Ativ 8 - Apresentação: https://docs.google.com/document/d/1JifYKA8bslwf6Cvcy0ThJIYm6M1dslDlsq8dfE590fs/edit?usp=sharing
-* Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
-* Ativ 10 - Empresas (DokuWiki): https://github.com/DanielVAraujo/Atividade-10---DokuWiki-Empresas
-* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 - Intalação Wordpress- OK
-* Ativ 13 - https://docs.google.com/document/d/1UnT_ESPVLaARTycW1Kl5v7abYpoH3WD-LMu69JJZL8Q/edit?usp=sharing
-* Ativ 14 - https://danielvaraujo.github.io/Atividade-14-Jogo-M-e/
-* Ativ 15 - https://docs.google.com/document/d/1borAQj_OvFmFDXxLb7La6aLTTgIe2ly4CoUKIqHkJi8/edit?usp=sharing
-* Ativ 16 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
-* Ativ 17 - https://github.com/DanielVAraujo/Atividade-17
-* Ativ 18 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
-* Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
+* Ativ 1 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
+* Ativ 2 - https://github.com/DanielVAraujo/Atividade-17
+* Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
+* Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 
 
 
