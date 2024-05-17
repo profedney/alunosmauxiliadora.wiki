@@ -155,7 +155,7 @@
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
 * Ativ 10 - https://github.com/Tatianemun/Dokuwiki
 * Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6    atividade em grupo: https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 - Intalação Wordpress- OK
+* Ativ 12 - Instalação Wordpress- OK
 * Ativ 13 - Trabalho WordPress, CMS e Identidade Visual: https://docs.google.com/document/d/1j9VFMvDuV_gm9BP4w8ZZZbqBRWDkham7iUBPbOCnYHk/edit?usp=sharing
 * Ativ 14 - https://tatianemun.github.io/game-da-m-e/
 * Ativ 15 -https://docs.google.com/document/d/1CK03KTA50u0x3zZQcxFz6AbnhiBrXqLWK51baTyGhdU/edit?usp=sharing
