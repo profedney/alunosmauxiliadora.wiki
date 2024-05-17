@@ -27,23 +27,10 @@
 ### GUSTAVO SILVA DE OLIVEIRA
 
 
-* Ativ 1 - https://github.com/DanielVAraujo/Atividade-11
-* Ativ 2 -https://github.com/insomniaZzz0/atvd12.wiki.git
-* Ativ 3 - https://github.com/insomniaZzz0/atividade3
-* ATiv 4 - Ok Caderno vistado
-* ATiv 5 - https://github.com/insomniaZzz0/atividade5
-* Ativ 6 -https://docs.google.com/document/d/1pEYqPSBtDVd2XfTFQM-Mi_C7LFeq5infqKBb81MMcrw/edit?usp=sharing
-* Ativ 7 - https://prezi.com/view/5wlg9YI7NX4HUi4XEyq1/
-* Ativ 8 - Vencedor-  https://docs.google.com/document/d/1Ej3xQOewdv7o2MEC0rktdUDA-AeCxa-cJ52KeISVefM/edit?usp=sharing
-* Ativ 9 - https://docs.google.com/document/d/1yevSLbblpH6iNyXIfEVrxeIQtIQ53gtkSALsv1dlvbA/edit?usp=sharing
-* Ativ 10 - https://github.com/insomniaZzz0/marcas
-* Ativ 11 - https://desveja3.wordpress.com/wp-admin/
-* Ativ 12 -
-*Ativ 13 - https://docs.google.com/document/d/1MT5gVqLZVRBszl2mm7o48mWqq2QvSLnnvpUO2eCslAk/edit?usp=sharing
-*Ativ 14 - https://github.com/insomniaZzz0/comedia
-*Ativ 16 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
-*Ativ 18 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
-*Ativ 19 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
+* Ativ 1 - https://docs.google.com/document/d/1xfSPRtcLErxy7XB4NT807qJTUbgDQ-_gUsly0t559F8/edit?usp=sharing
+* ATiv 2 - 
+* Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
+* Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 
 ### ISABELA RUBINHO MARTINS
 
