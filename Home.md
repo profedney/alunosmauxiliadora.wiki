@@ -21,6 +21,9 @@
 * Ativ 2 - https://github.com/DanielVAraujo/Atividade-17
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
 
 
 
@@ -31,6 +34,9 @@
 * ATiv 2 - 
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
 
 ### ISABELA RUBINHO MARTINS
 
@@ -60,6 +66,9 @@
 * Ativ 2 - https://github.com/bolodepotecincoreais/atividade-podcast-14-05
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -69,6 +78,9 @@
 * Ativ 2 - https://github.com/maducz/atividade-17
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
 
 
 ### TATIANE MUNIZ
@@ -78,6 +90,9 @@
 * Ativ 2 - áudio: https://github.com/Tatianemun/-udio?tab=readme-ov-file
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
 
 ### VINICIUS SOUSA MORAIS
 
@@ -86,3 +101,6 @@
 * Ativ 2 - áudio: https://github.com/Vinicius-X/Atividade-Audio
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
+* ATiv 5 - 
+* ATiv 6 - 
+* Ativ 7 - 
