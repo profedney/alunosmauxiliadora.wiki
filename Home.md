@@ -153,7 +153,7 @@
 * Ativ 7 - Apresentação do Projeto Game RENPY: https://seducsp-my.sharepoint.com/:p:/g/personal/00001084470019sp_aluno_educacao_sp_gov_br/Ebf2gNh8-qNLoT89RWW35l0BjexnigcY2BtvQHLF9MMEzg?e=FfrLXf
 * Ativ 8 - Roteiro Apresentação: https://docs.google.com/document/d/1nnYa0aqypcx1Kmk9ooIZSy705etxsUNAoeoYe5SD3Ww/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/13pD2AOdI3q15hLA-67MZbHAwg2qeOfMmBE1lvKydyTo/edit
-* Ativ 10 - https://github.com/Tatianemun/Dokuwiki* Ativ 14 e 15 -
+* Ativ 10 - https://github.com/Tatianemun/Dokuwiki
 * Ativ 11 - atividade individual: https://wordpress.com/post/tatii08.wordpress.com/6    atividade em grupo: https://desveja3.wordpress.com/wp-admin/
 * Ativ 12 - Intalação Wordpress- OK
 * Ativ 13 - Trabalho WordPress, CMS e Identidade Visual: https://docs.google.com/document/d/1j9VFMvDuV_gm9BP4w8ZZZbqBRWDkham7iUBPbOCnYHk/edit?usp=sharing
