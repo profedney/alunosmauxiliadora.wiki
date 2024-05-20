@@ -22,7 +22,7 @@
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - 
 
 
@@ -35,7 +35,7 @@
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - 
 
 ### ISABELA RUBINHO MARTINS
@@ -102,5 +102,5 @@
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - 
