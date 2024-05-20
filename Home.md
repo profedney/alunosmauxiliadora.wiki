@@ -56,7 +56,7 @@
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
-* ATiv 5 - 
+* ATiv 5 - Caderno visto OK
 * ATiv 6 - 
 * Ativ 7 - 
 
