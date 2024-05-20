@@ -66,7 +66,7 @@
 * Ativ 2 - https://github.com/bolodepotecincoreais/atividade-podcast-14-05
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
-* ATiv 5 - 
+* ATiv 5 - Caderno visto OK
 * ATiv 6 - 
 * Ativ 7 - 
 
