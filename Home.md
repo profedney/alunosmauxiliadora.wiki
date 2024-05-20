@@ -34,7 +34,7 @@
 * ATiv 2 - 
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
-* ATiv 5 - 
+* ATiv 5 - Caderno visto OK
 * ATiv 6 - 
 * Ativ 7 - 
 
