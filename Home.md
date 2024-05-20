@@ -21,7 +21,7 @@
 * Ativ 2 - https://github.com/DanielVAraujo/Atividade-17
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
-* ATiv 5 - 
+* ATiv 5 - Caderno visto OK
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -101,6 +101,6 @@
 * Ativ 2 - áudio: https://github.com/Vinicius-X/Atividade-Audio
 * Ativ 3 - podcast: https://github.com/Vinicius-X/Podcast-Revolution
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
-* ATiv 5 - 
+* ATiv 5 - Caderno visto OK
 * ATiv 6 - 
 * Ativ 7 - 
