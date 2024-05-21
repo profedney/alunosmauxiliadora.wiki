@@ -36,7 +36,7 @@
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1mwanqryZ2nBFK-9Mo7zCqdsCux1zGHnfAfgH3ZXp7oE/edit?usp=sharing
 
 ### ISABELA RUBINHO MARTINS
 
