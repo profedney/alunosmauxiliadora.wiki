@@ -68,7 +68,7 @@
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1XQhfh1l4n3SLShmc8btgZtDQnOcIuHUmYeoXdHyhsts/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
