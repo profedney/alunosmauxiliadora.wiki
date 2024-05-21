@@ -103,4 +103,4 @@
 * Ativ 4 - Publicação podcast - https://podcasters.spotify.com/pod/show/vinicius-sousa560
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
-* Ativ 7 - 
+* Ativ 7 - Questões https://docs.google.com/document/d/1dvut5mRiBo2ine09faHaCMxeh5Ucp_p5IxKmYKeZccI/edit?usp=sharing
