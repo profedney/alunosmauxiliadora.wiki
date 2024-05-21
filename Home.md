@@ -57,7 +57,7 @@
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - 
 
 ### JOÃO PEDRO MACIEL SOUSA
@@ -67,7 +67,7 @@
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - 
 
 
@@ -79,7 +79,7 @@
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 * ATiv 5 - 
-* ATiv 6 - 
+* ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - 
 
 
@@ -91,7 +91,7 @@
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 * ATiv 5 - Caderno visto OK
-* ATiv 6 - 
+* ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - 
 
 ### VINICIUS SOUSA MORAIS
