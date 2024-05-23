@@ -39,6 +39,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - https://docs.google.com/document/d/1mwanqryZ2nBFK-9Mo7zCqdsCux1zGHnfAfgH3ZXp7oE/edit?usp=sharing
+* Ativ 8 - Game show - ok
+* Ativ 9 - 
 
 ### ISABELA RUBINHO MARTINS
 
@@ -61,6 +63,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - 
+* Ativ 8 - Game show - ok
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -71,6 +75,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - https://docs.google.com/document/d/1XQhfh1l4n3SLShmc8btgZtDQnOcIuHUmYeoXdHyhsts/edit?usp=sharing
+* Ativ 8 - Game show - ok
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -83,6 +89,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - https://docs.google.com/document/d/1Byr-lewDizIaxRhC7FO5xRsKIfX_0WejNHsHXaOGIg8/edit?usp=sharing
+* Ativ 8 - Game show - ok
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 
 
 ### TATIANE MUNIZ
@@ -95,6 +103,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - Questões Interface Humano Computador: https://docs.google.com/document/d/1SZGqC0ZiK1JY1NbClFqOPabwIJlxHWfP3C0T8gKa8uU/edit?usp=sharing
+* Ativ 8 - Game show - ok
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 
 ### VINICIUS SOUSA MORAIS
 
@@ -106,3 +116,5 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - Questões https://docs.google.com/document/d/1dvut5mRiBo2ine09faHaCMxeh5Ucp_p5IxKmYKeZccI/edit?usp=sharing
+* Ativ 8 - Game show - ok
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
