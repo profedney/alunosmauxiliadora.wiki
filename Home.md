@@ -24,6 +24,8 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - 
+* Ativ 8 - 
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 
 
 
