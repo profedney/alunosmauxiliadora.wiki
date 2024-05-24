@@ -108,6 +108,7 @@
 * Ativ 7 - Questões Interface Humano Computador: https://docs.google.com/document/d/1SZGqC0ZiK1JY1NbClFqOPabwIJlxHWfP3C0T8gKa8uU/edit?usp=sharing
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 10 - https://github.com/Tatianemun/atividade-10-
 
 ### VINICIUS SOUSA MORAIS
 
