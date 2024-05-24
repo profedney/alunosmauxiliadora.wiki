@@ -77,6 +77,7 @@
 * Ativ 7 - https://docs.google.com/document/d/1XQhfh1l4n3SLShmc8btgZtDQnOcIuHUmYeoXdHyhsts/edit?usp=sharing
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 10 - https://github.com/bolodepotecincoreais/Atividade-pisca-24-05
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
