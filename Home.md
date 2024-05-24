@@ -122,3 +122,4 @@
 * Ativ 7 - Questões https://docs.google.com/document/d/1dvut5mRiBo2ine09faHaCMxeh5Ucp_p5IxKmYKeZccI/edit?usp=sharing
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 10 - https://github.com/Vinicius-X/Pisca
