@@ -126,6 +126,7 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/Tatianemun/atividade-10-
 * Ativ 11 - Reposição - ok
+* Ativ 12 - Diagrama UML: https://github.com/Tatianemun/diagrama
 
 ### VINICIUS SOUSA MORAIS
 
