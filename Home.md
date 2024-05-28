@@ -92,7 +92,7 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/bolodepotecincoreais/Atividade-pisca-24-05
 * Ativ 11 - Reposição - ok
-
+* Ativ 12 - https://github.com/bolodepotecincoreais/Atividade-28-05
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
