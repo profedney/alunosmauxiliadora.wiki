@@ -35,7 +35,7 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/DanielVAraujo/Atividade-10-Ardu-no
 * Ativ 11 - Reposição - ok
-* Ativ 12 - https://lucid.app/lucidchart/52529c3f-995b-43b3-829b-8eafb9e76039/edit?viewport_loc=98%2C366%2C1691%2C751%2C.Q4MUjXso07N&invitationId=inv_df026f64-0eb9-408c-8417-7b84c4c17ecd
+* Ativ 12 - https://github.com/DanielVAraujo/Atividade-12-Diagrama-
 
 
 
