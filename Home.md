@@ -5,12 +5,19 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* ATiv 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
-* ATiv 4 - 
-* ATiv 5 - 
-* Ativ 6 - 
+* ATiv 1 - Roteiro Podcast
+* Ativ 2 - Captação e Edição Audio
+* Ativ 3 - Criação Prática Podcast
+* ATiv 4 - Publicação Podcast
+* ATiv 5 - Comandos Linux e CMD windows
+* Ativ 6 - Apresentação empresa
+* ATiv 7 - Questões
+* Ativ 8 - 
+* Ativ 9 - Maquina Virtual e comandos Linux
+* Ativ 10 - Arduino Pisca
+* Ativ 11 - Reposição Aula
+* Ativ 12 - Diagrama UML - Casos de Usos
+
 
 
 ## Atividades UX UI
@@ -27,6 +34,7 @@
 * Ativ 8 - 
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/DanielVAraujo/Atividade-10-Ardu-no
+* Ativ 11 - Reposição - ok
 
 
 
@@ -43,6 +51,7 @@
 * Ativ 8 - Game show - ok
 * Ativ 9 - 
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
+* Ativ 11 - Reposição - ok
 
 
 ### ISABELA RUBINHO MARTINS
@@ -68,6 +77,7 @@
 * Ativ 7 - 
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 11 - Reposição - ok
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -81,6 +91,7 @@
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/bolodepotecincoreais/Atividade-pisca-24-05
+* Ativ 11 - Reposição - ok
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -95,6 +106,7 @@
 * Ativ 7 - https://docs.google.com/document/d/1Byr-lewDizIaxRhC7FO5xRsKIfX_0WejNHsHXaOGIg8/edit?usp=sharing
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 11 - Reposição - ok
 
 
 ### TATIANE MUNIZ
@@ -110,6 +122,7 @@
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/Tatianemun/atividade-10-
+* Ativ 11 - Reposição - ok
 
 ### VINICIUS SOUSA MORAIS
 
@@ -124,3 +137,4 @@
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/Vinicius-X/Pisca
+* Ativ 11 - Reposição - ok
