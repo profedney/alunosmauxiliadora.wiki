@@ -107,7 +107,9 @@
 * Ativ 7 - https://docs.google.com/document/d/1Byr-lewDizIaxRhC7FO5xRsKIfX_0WejNHsHXaOGIg8/edit?usp=sharing
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 10 - 
 * Ativ 11 - Reposição - ok
+* Ativ 12 - https://github.com/maducz/diagrama
 
 
 ### TATIANE MUNIZ
