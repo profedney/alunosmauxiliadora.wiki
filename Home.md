@@ -11,8 +11,8 @@
 * ATiv 4 - Publicação Podcast
 * ATiv 5 - Comandos Linux e CMD windows
 * Ativ 6 - Apresentação empresa
-* ATiv 7 - Questões
-* Ativ 8 - 
+* ATiv 7 - Questões portal sequencial
+* Ativ 8 - Questões Game Show
 * Ativ 9 - Maquina Virtual e comandos Linux
 * Ativ 10 - Arduino Pisca
 * Ativ 11 - Reposição Aula
