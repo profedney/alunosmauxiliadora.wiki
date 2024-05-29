@@ -78,6 +78,7 @@
 * Ativ 7 - 
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
+* Ativ 10- https://github.com/jhowMarqs/ativ-10
 * Ativ 11 - Reposição - ok
 
 ### JOÃO PEDRO MACIEL SOUSA
