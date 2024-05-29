@@ -142,3 +142,4 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/Vinicius-X/Pisca
 * Ativ 11 - Reposição - ok
+* Ativ 12 - Diagrama UML: https://github.com/Vinicius-X/Diagrama
