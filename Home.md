@@ -76,7 +76,7 @@
 
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1XQhfh1l4n3SLShmc8btgZtDQnOcIuHUmYeoXdHyhsts/edit
 * Ativ 8 - Game show - ok
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10- https://github.com/jhowMarqs/ativ-10
