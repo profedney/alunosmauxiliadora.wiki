@@ -131,6 +131,7 @@
 * Ativ 11 - Reposição - ok
 * Ativ 12 - Diagrama UML: https://github.com/Tatianemun/diagrama
 * Ativ 13 - Questões sobre Ergonomia: https://docs.google.com/document/d/1jjdhR4YM6TE0ijEK94bC3QElOPEd_arwV5T-KvZPFLw/edit
+https://docs.google.com/document/d/19gc5GGPSwJqjlpo_rAENBA3sNh4He2j_jVQ_86jG6kI/edit?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
 
