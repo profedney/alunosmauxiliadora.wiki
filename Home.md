@@ -147,3 +147,4 @@
 * Ativ 11 - Reposição - ok
 * Ativ 12 - Diagrama UML: https://github.com/Vinicius-X/Diagrama
 * Ativ 13 - Questões https://docs.google.com/document/d/1yFEQGp7cahPHfrA_eNVOvqwjuE9egHpuAwLRgp6JSZE/edit?usp=sharing
+* Ativ 14 - Questões 2 https://docs.google.com/document/d/1nIritcRSYzzB1nVIwCrgihYOSXkhNj4xc2nZIl6Cixs/edit?usp=sharing
