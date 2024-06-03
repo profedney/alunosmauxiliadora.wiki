@@ -50,7 +50,7 @@
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - https://docs.google.com/document/d/1mwanqryZ2nBFK-9Mo7zCqdsCux1zGHnfAfgH3ZXp7oE/edit?usp=sharing
 * Ativ 8 - Game show - ok
-* Ativ 9 - 
+* Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
 * Ativ 11 - Reposição - ok
 
