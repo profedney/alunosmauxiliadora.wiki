@@ -96,6 +96,7 @@
 * Ativ 10 - https://github.com/bolodepotecincoreais/Atividade-pisca-24-05
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/bolodepotecincoreais/Atividade-28-05
+* Ativ 14 - https://docs.google.com/document/d/1R5TDwKTb5meu7NAC3mB3bZIZyg7rfq6fbyzssM1quZU/edit?usp=sharing
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
