@@ -161,7 +161,7 @@
 * Ativ 14 - Questões sobre Affordance: https://docs.google.com/document/d/19gc5GGPSwJqjlpo_rAENBA3sNh4He2j_jVQ_86jG6kI/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - Resenha do Documentário "O Dilema das Redes":
+* Ativ 17 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
 
