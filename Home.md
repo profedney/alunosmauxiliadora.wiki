@@ -17,6 +17,11 @@
 * Ativ 10 - Arduino Pisca
 * Ativ 11 - Reposição Aula
 * Ativ 12 - Diagrama UML - Casos de Usos
+* Ativ 13 - Questões Ergonomia
+* Ativ 14 - Questões Affordance
+* ATiv 15 - Debate Filme o dilema das redes
+* Ativ 16 - wireframe e fluxograma calculadora somadora
+* Ativ 17 - Resenha "O dilema das redes"
 
 
 
@@ -36,6 +41,10 @@
 * Ativ 10 - https://github.com/DanielVAraujo/Atividade-10-Ardu-no
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/DanielVAraujo/Atividade-12-Diagrama-
+* ATiv 13 - 
+* Ativ 14 - 
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 
 
 
@@ -53,6 +62,11 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
 * Ativ 11 - Reposição - ok
+* Ativ 12 -
+* Ativ 13 - 
+* Ativ 14 -
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - 
 
 
 ### ISABELA RUBINHO MARTINS
@@ -73,7 +87,6 @@
 * Ativ 2 - 
 * ATiv 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * ATiv 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
-
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://github.com/bolodepotecincoreais/apresentacao-20-05
 * Ativ 7 - https://docs.google.com/document/d/1XQhfh1l4n3SLShmc8btgZtDQnOcIuHUmYeoXdHyhsts/edit
@@ -81,6 +94,11 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10- https://github.com/jhowMarqs/ativ-10
 * Ativ 11 - Reposição - ok
+* Ativ 12 - 
+* Ativ 13 -
+* Ativ 14 -
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - 
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -97,6 +115,8 @@
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/bolodepotecincoreais/Atividade-28-05
 * Ativ 14 - https://docs.google.com/document/d/1R5TDwKTb5meu7NAC3mB3bZIZyg7rfq6fbyzssM1quZU/edit?usp=sharing
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -113,6 +133,10 @@
 * Ativ 10 - https://github.com/maducz/simula-ao
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/maducz/diagrama
+* ATiv 13 - 
+* Ativ 14 - 
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - 
 
 
 ### TATIANE MUNIZ
@@ -132,6 +156,8 @@
 * Ativ 12 - Diagrama UML: https://github.com/Tatianemun/diagrama
 * Ativ 13 - Questões sobre Ergonomia: https://docs.google.com/document/d/1jjdhR4YM6TE0ijEK94bC3QElOPEd_arwV5T-KvZPFLw/edit
 * Ativ 14 - Questões sobre Affordance: https://docs.google.com/document/d/19gc5GGPSwJqjlpo_rAENBA3sNh4He2j_jVQ_86jG6kI/edit?usp=sharing
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - Resenha do Documentário "O Dilema das Redes":
 
 ### VINICIUS SOUSA MORAIS
