@@ -179,3 +179,4 @@
 * Ativ 14 - Questões 2 https://docs.google.com/document/d/1nIritcRSYzzB1nVIwCrgihYOSXkhNj4xc2nZIl6Cixs/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 17 - Resenha "O Dilema das Redes" https://docs.google.com/document/d/1h-Nrv7I1ff0T97n5Sw6aQOWm3CMfFUeC_eEMTWYEzVw/edit?usp=sharing
