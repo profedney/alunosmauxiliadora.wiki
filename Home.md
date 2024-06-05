@@ -44,7 +44,7 @@
 * ATiv 13 - 
 * Ativ 14 - 
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 16 - 
 
 
 
