@@ -117,6 +117,7 @@
 * Ativ 14 - https://docs.google.com/document/d/1R5TDwKTb5meu7NAC3mB3bZIZyg7rfq6fbyzssM1quZU/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 17 - https://docs.google.com/document/d/1fcs1mMusRR1pRTqBmW4d8XOvSjioc_u2BAax9AMjXAw/edit?usp=sharing
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
