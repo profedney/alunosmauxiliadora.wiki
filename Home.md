@@ -67,6 +67,7 @@
 * Ativ 14 -
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - 
+* Ativ 17 - https://docs.google.com/document/d/13GzARPRg308_V9Vtg60-q1CKYt5zGt4VCwE7N08z-oE/edit?usp=sharing
 
 
 ### ISABELA RUBINHO MARTINS
