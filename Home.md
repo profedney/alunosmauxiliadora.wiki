@@ -135,7 +135,7 @@
 * Ativ 12 - https://github.com/maducz/diagrama
 * ATiv 13 - 
 * Ativ 14 - 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* ATiv 15 - 
 * Ativ 16 - 
 
 
@@ -177,3 +177,5 @@
 * Ativ 12 - Diagrama UML: https://github.com/Vinicius-X/Diagrama
 * Ativ 13 - Questões https://docs.google.com/document/d/1yFEQGp7cahPHfrA_eNVOvqwjuE9egHpuAwLRgp6JSZE/edit?usp=sharing
 * Ativ 14 - Questões 2 https://docs.google.com/document/d/1nIritcRSYzzB1nVIwCrgihYOSXkhNj4xc2nZIl6Cixs/edit?usp=sharing
+* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
