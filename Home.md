@@ -188,3 +188,4 @@
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - Resenha "O Dilema das Redes" https://docs.google.com/document/d/1h-Nrv7I1ff0T97n5Sw6aQOWm3CMfFUeC_eEMTWYEzVw/edit?usp=sharing
+* Ativ 18 - Calculadora repositório: https://github.com/Vinicius-X/Calculadora Site: https://vinicius-x.github.io/Calculadora/
