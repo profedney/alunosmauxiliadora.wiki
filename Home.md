@@ -36,7 +36,7 @@
 * ATiv 5 - Caderno visto OK
 * ATiv 6 - https://prezi.com/view/cq1xqhUVQYJ5IH1lukGk/
 * Ativ 7 - https://docs.google.com/document/d/1ECFUkH6PmQCfDq5c8AotQFg3zPfbm2-fBbswW4vSDJY/edit?usp=sharing
-* Ativ 8 - 
+* Ativ 8 - https://docs.google.com/document/d/1z7YvyB6eyJ3lkqEKjoBp11HUc0DA1uI5yQoIf-91XPQ/edit?usp=sharing
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/DanielVAraujo/Atividade-10-Ardu-no
 * Ativ 11 - Reposição - ok
