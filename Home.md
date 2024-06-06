@@ -64,7 +64,7 @@
 * Ativ 9 - Atividade maquina virtual e comandos linux - OK
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
 * Ativ 11 - Reposição - ok
-* Ativ 12 -
+* Ativ 12 - https://github.com/insomniaZzz0/cinema
 * Ativ 13 - 
 * Ativ 14 -
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
