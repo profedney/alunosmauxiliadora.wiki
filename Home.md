@@ -45,6 +45,8 @@
 * Ativ 14 - 
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - 
+* Ativ 17 - https://docs.google.com/document/d/1HJ40UlAz9zba_t7_aW2tgqSTGoX_LvFvkPmz_yS6Uvg/edit?usp=sharing
+* Ativ 18 - 
 
 
 
