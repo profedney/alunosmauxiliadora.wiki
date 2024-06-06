@@ -65,6 +65,7 @@
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/insomniaZzz0/cinema
+
 * Ativ 13 - https://docs.google.com/document/d/17w6CyehRsN7RXowRv6yTk7rwHxpgxNX_RomOJJqnX1Q/edit?usp=sharing
 * Ativ 14 - https://docs.google.com/document/d/1Tc0nAqcxSAq43S5Vfank6PuHakYfpH7SdIA7sFxp1hI/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
