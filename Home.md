@@ -139,8 +139,9 @@
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/maducz/diagrama
 * ATiv 13 - https://docs.google.com/document/d/1ImsrjU323ZraJaYOWVO80gp_fP49nv6WLofYJEVMYig/edit?usp=sharing
-* Ativ 14 - 
+* Ativ 14 - https://docs.google.com/document/d/1S5vv9OrNucbFJt16HoPTbaxXZHIZ-3U24UMj7aarJ1c/edit?usp=sharing
 * ATiv 15 - 
+* Ativ 16 - 
 * Ativ 16 - 
 
 
