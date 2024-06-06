@@ -144,7 +144,7 @@
 * Ativ 14 - https://docs.google.com/document/d/1S5vv9OrNucbFJt16HoPTbaxXZHIZ-3U24UMj7aarJ1c/edit?usp=sharing
 * ATiv 15 - https://docs.google.com/document/d/1SvNAITNUFcGf_yzMAKRMFeGbHBUV7MM4T3byPcXAkAA/edit?usp=sharing
 * Ativ 16 - 
-* Ativ 17 - 
+* Ativ 17 - https://docs.google.com/document/d/1Q_SNvyJ59GrCzZJLdo9tLOpNOhC8AJsj9ntdXiF1ABY/edit
 * Ativ 18 - 
 
 ### TATIANE MUNIZ
