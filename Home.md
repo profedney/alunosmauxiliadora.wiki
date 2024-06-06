@@ -148,7 +148,7 @@
 
 
 * Ativ 1 -  https://docs.google.com/document/d/1SsIR9E5r-kuVyLyp64YhqkZ_38lIvMN4NCcYpkCeFtU/edit?usp=drivesdk
-* Ativ 2 - áudio: https://github.com/Tatianemun/-udio?tab=readme-ov-file
+* Ativ 2 - Áudio: https://github.com/Tatianemun/-udio?tab=readme-ov-file
 * Ativ 3 - https://github.com/bolodepotecincoreais/podcast-15-05
 * Ativ 4 - https://podcasters.spotify.com/pod/show/headcast5/episodes/EP-1-e2jo0to
 * ATiv 5 - Caderno visto OK
@@ -162,9 +162,9 @@
 * Ativ 13 - Questões sobre Ergonomia: https://docs.google.com/document/d/1jjdhR4YM6TE0ijEK94bC3QElOPEd_arwV5T-KvZPFLw/edit
 * Ativ 14 - Questões sobre Affordance: https://docs.google.com/document/d/19gc5GGPSwJqjlpo_rAENBA3sNh4He2j_jVQ_86jG6kI/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 16 - Wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
-* Ativ 18 - repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  site: https://tatianemun.github.io/Ativ.18-Calculadora/
+* Ativ 18 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
 
 ### VINICIUS SOUSA MORAIS
 
