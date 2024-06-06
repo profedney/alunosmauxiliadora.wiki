@@ -164,6 +164,7 @@
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
+* Ativ 18 - repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  site: https://tatianemun.github.io/Ativ.18-Calculadora/
 
 ### VINICIUS SOUSA MORAIS
 
