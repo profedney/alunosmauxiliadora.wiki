@@ -42,12 +42,13 @@
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/DanielVAraujo/Atividade-12-Diagrama-
 * ATiv 13 - https://docs.google.com/document/d/1q85L823EYEfBE6GU_FaGXT8xrEKSMBQ7dMzrQ5n3yyw/edit?usp=sharing
-* Ativ 14 - 
+* Ativ 14 - https://docs.google.com/document/d/1iTLpUtjDgFQljWWPST60Hsc-4CU0CkxkLxkgm1n5iDw/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - 
 * Ativ 17 - https://docs.google.com/document/d/1HJ40UlAz9zba_t7_aW2tgqSTGoX_LvFvkPmz_yS6Uvg/edit?usp=sharing
 * Ativ 18 - 
-* Ativ 19 -
+* Ativ 19 - Caderno Vistado OK
+* Ativ 20 - 
 
 
 
