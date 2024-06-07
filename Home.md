@@ -173,6 +173,7 @@
 * Ativ 16 - Wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
 * Ativ 18 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
+* Ativ 20 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
 
 ### VINICIUS SOUSA MORAIS
 
