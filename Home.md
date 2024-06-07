@@ -128,6 +128,7 @@
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - https://docs.google.com/document/d/1fcs1mMusRR1pRTqBmW4d8XOvSjioc_u2BAax9AMjXAw/edit?usp=sharing
 * Ativ 18 - Site: https://bolodepotecincoreais.github.io/calculadora-06-06/ Rep: https://github.com/bolodepotecincoreais/calculadora-06-06
+* Ativ 20 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
