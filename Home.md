@@ -48,7 +48,7 @@
 * Ativ 17 - https://docs.google.com/document/d/1HJ40UlAz9zba_t7_aW2tgqSTGoX_LvFvkPmz_yS6Uvg/edit?usp=sharing
 * Ativ 18 - https://github.com/DanielVAraujo/Atividade-18-Site-
 * Ativ 19 - Caderno Vistado OK
-* Ativ 20 - 
+* Ativ 20 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
 
 
 
