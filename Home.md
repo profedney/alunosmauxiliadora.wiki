@@ -66,12 +66,14 @@
 * Ativ 10 - https://github.com/insomniaZzz0/pisca-2
 * Ativ 11 - Reposição - ok
 * Ativ 12 - https://github.com/insomniaZzz0/cinema
-
 * Ativ 13 - https://docs.google.com/document/d/17w6CyehRsN7RXowRv6yTk7rwHxpgxNX_RomOJJqnX1Q/edit?usp=sharing
 * Ativ 14 - https://docs.google.com/document/d/1Tc0nAqcxSAq43S5Vfank6PuHakYfpH7SdIA7sFxp1hI/edit?usp=sharing
 * ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 17 - https://docs.google.com/document/d/13GzARPRg308_V9Vtg60-q1CKYt5zGt4VCwE7N08z-oE/edit?usp=sharing
+* Ativ 18 -
+* Ativ 19 -
+* Ativ 20 - https://github.com/insomniaZzz0/diagrama
 
 
 ### ISABELA RUBINHO MARTINS
