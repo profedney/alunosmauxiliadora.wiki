@@ -11,6 +11,7 @@
 * Ativ 4 - Calculadora Somadora WEB
 * Ativ 5 - No caderno Fluxograma receita bolo
 * Ativ 6 - Fluxograma semáforo
+* Ativ 7 - https://github.com/profedney/cadernohtmlcss
 
 
 
