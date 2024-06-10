@@ -39,6 +39,7 @@
 * Ativ 4 -
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - https://github.com/insomniaZzz0/diagrama
+* Ativ 7 - site https://insomniazzz0.github.io/parodia-2/ repositorio https://github.com/insomniaZzz0/parodia-2
 
 
 ### ISABELA RUBINHO MARTINS
