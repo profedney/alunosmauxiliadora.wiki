@@ -8,9 +8,9 @@
 * ATiv 1 - Debate Filme o dilema das redes
 * Ativ 2 - wireframe e fluxograma calculadora somadora
 * Ativ 3 - Resenha "O dilema das redes"
-* Ativ 4 - 
+* Ativ 4 - Calculadora Somadora WEB
 * Ativ 5 - No caderno Fluxograma receita bolo
-* Ativ 6 -
+* Ativ 6 - Fluxograma semáforo
 
 
 
