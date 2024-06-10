@@ -76,7 +76,7 @@
 * Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 3 - https://docs.google.com/document/d/1Q_SNvyJ59GrCzZJLdo9tLOpNOhC8AJsj9ntdXiF1ABY/edit
 * Ativ 4 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
-* Ativ 5 - Caderno Vistado OK
+* Ativ 5 - 
 
 ### TATIANE MUNIZ
 
