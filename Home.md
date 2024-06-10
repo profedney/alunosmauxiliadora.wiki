@@ -92,6 +92,7 @@
 * Ativ 4 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
+* Ativ 7 - Caderno HTML e CSS: Repositório: https://github.com/Tatianemun/caderno-html-css   Site: https://tatianemun.github.io/caderno-html-css/
 
 ### VINICIUS SOUSA MORAIS
 
