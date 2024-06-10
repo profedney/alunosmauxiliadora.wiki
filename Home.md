@@ -5,19 +5,6 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* ATiv 1 - Roteiro Podcast
-* Ativ 2 - Captação e Edição Audio
-* Ativ 3 - Criação Prática Podcast
-* ATiv 4 - Publicação Podcast
-* ATiv 5 - Comandos Linux e CMD windows
-* Ativ 6 - Apresentação empresa
-* ATiv 7 - Questões portal sequencial
-* Ativ 8 - Questões Game Show
-* Ativ 9 - Maquina Virtual e comandos Linux
-* Ativ 10 - Arduino Pisca
-* Ativ 11 - Reposição Aula
-* Ativ 12 - Diagrama UML - Casos de Usos
-* Ativ 13 - Questões Ergonomia
 * Ativ 14 - Questões Affordance
 * ATiv 15 - Debate Filme o dilema das redes
 * Ativ 16 - wireframe e fluxograma calculadora somadora
