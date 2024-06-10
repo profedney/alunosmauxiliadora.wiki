@@ -5,10 +5,9 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* Ativ 14 - Questões Affordance
-* ATiv 15 - Debate Filme o dilema das redes
-* Ativ 16 - wireframe e fluxograma calculadora somadora
-* Ativ 17 - Resenha "O dilema das redes"
+* ATiv 1 - Debate Filme o dilema das redes
+* Ativ 2 - wireframe e fluxograma calculadora somadora
+* Ativ 3 - Resenha "O dilema das redes"
 
 
 
@@ -17,12 +16,12 @@
 ### DANIEL VITAL ARAUJO
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - 
-* Ativ 17 - https://docs.google.com/document/d/1HJ40UlAz9zba_t7_aW2tgqSTGoX_LvFvkPmz_yS6Uvg/edit?usp=sharing
-* Ativ 18 - https://github.com/DanielVAraujo/Atividade-18-Site-
-* Ativ 19 - Caderno Vistado OK
-* Ativ 20 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - 
+* Ativ 3 - https://docs.google.com/document/d/1HJ40UlAz9zba_t7_aW2tgqSTGoX_LvFvkPmz_yS6Uvg/edit?usp=sharing
+* Ativ 4 - https://github.com/DanielVAraujo/Atividade-18-Site-
+* Ativ 5 - Caderno Vistado OK
+* Ativ 6 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
 
 
 
@@ -30,12 +29,12 @@
 
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - https://docs.google.com/document/d/13GzARPRg308_V9Vtg60-q1CKYt5zGt4VCwE7N08z-oE/edit?usp=sharing
-* Ativ 18 -
-* Ativ 19 -
-* Ativ 20 - https://github.com/insomniaZzz0/diagrama
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - https://docs.google.com/document/d/13GzARPRg308_V9Vtg60-q1CKYt5zGt4VCwE7N08z-oE/edit?usp=sharing
+* Ativ 4 -
+* Ativ 5 - Caderno Vistado OK
+* Ativ 6 - https://github.com/insomniaZzz0/diagrama
 
 
 ### ISABELA RUBINHO MARTINS
@@ -53,41 +52,49 @@
 
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - 
+* Ativ 4 - 
+* Ativ 5 - Caderno Vistado OK
+* Ativ 6 - 
 
 ### JOÃO PEDRO MACIEL SOUSA
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - https://docs.google.com/document/d/1fcs1mMusRR1pRTqBmW4d8XOvSjioc_u2BAax9AMjXAw/edit?usp=sharing
-* Ativ 18 - Site: https://bolodepotecincoreais.github.io/calculadora-06-06/ Rep: https://github.com/bolodepotecincoreais/calculadora-06-06
-* Ativ 20 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - https://docs.google.com/document/d/1fcs1mMusRR1pRTqBmW4d8XOvSjioc_u2BAax9AMjXAw/edit?usp=sharing
+* Ativ 4 - Site: https://bolodepotecincoreais.github.io/calculadora-06-06/ Rep: https://github.com/bolodepotecincoreais/calculadora-06-06
+* Ativ 5 - Caderno Vistado OK 
+* Ativ 6 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
 
-* ATiv 15 - https://docs.google.com/document/d/1SvNAITNUFcGf_yzMAKRMFeGbHBUV7MM4T3byPcXAkAA/edit?usp=sharing
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - https://docs.google.com/document/d/1Q_SNvyJ59GrCzZJLdo9tLOpNOhC8AJsj9ntdXiF1ABY/edit
-* Ativ 18 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
+* ATiv 1 - https://docs.google.com/document/d/1SvNAITNUFcGf_yzMAKRMFeGbHBUV7MM4T3byPcXAkAA/edit?usp=sharing
+* Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - https://docs.google.com/document/d/1Q_SNvyJ59GrCzZJLdo9tLOpNOhC8AJsj9ntdXiF1ABY/edit
+* Ativ 4 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
+* Ativ 5 - Caderno Vistado OK
 
 ### TATIANE MUNIZ
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - Wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
-* Ativ 18 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
-* Ativ 20 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - Wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
+* Ativ 4 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
+* Ativ 5 - Caderno Vistado OK
+* Ativ 6 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
 
 ### VINICIUS SOUSA MORAIS
 
 
 
-* ATiv 15 - Debate Filme o dilema das redes - Participou do debate OK
-* Ativ 16 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 17 - Resenha "O Dilema das Redes" https://docs.google.com/document/d/1h-Nrv7I1ff0T97n5Sw6aQOWm3CMfFUeC_eEMTWYEzVw/edit?usp=sharing
-* Ativ 18 - Calculadora - repositório: https://github.com/Vinicius-X/Calculadora Site: https://vinicius-x.github.io/Calculadora/
-* Ativ 20 - Fluxograma de um semáforo: https://github.com/Vinicius-X/fluxograma
+* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
+* Ativ 3 - Resenha "O Dilema das Redes" https://docs.google.com/document/d/1h-Nrv7I1ff0T97n5Sw6aQOWm3CMfFUeC_eEMTWYEzVw/edit?usp=sharing
+* Ativ 4 - Calculadora - repositório: https://github.com/Vinicius-X/Calculadora Site: https://vinicius-x.github.io/Calculadora/
+* Ativ 5 - Caderno Vistado OK
+* Ativ 6 - Fluxograma de um semáforo: https://github.com/Vinicius-X/fluxograma
