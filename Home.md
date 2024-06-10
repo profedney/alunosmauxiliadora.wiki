@@ -71,6 +71,7 @@
 * Ativ 4 - Site: https://bolodepotecincoreais.github.io/calculadora-06-06/ Rep: https://github.com/bolodepotecincoreais/calculadora-06-06
 * Ativ 5 - Caderno Vistado OK 
 * Ativ 6 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
+* Ativ 7 - https://bolodepotecincoreais.github.io/caderno-html-css/ https://github.com/bolodepotecincoreais/caderno-html-css
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
