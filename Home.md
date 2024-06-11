@@ -12,6 +12,7 @@
 * Ativ 5 - No caderno Fluxograma receita bolo
 * Ativ 6 - Fluxograma semáforo
 * Ativ 7 - https://github.com/profedney/cadernohtmlcss
+* Ativ 8 -
 
 
 
