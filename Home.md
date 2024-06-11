@@ -84,7 +84,7 @@
 * Ativ 4 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
 * Ativ 5 - 
 * Ativ 6 -
-* Ativ 7 - Repositório: https://github.com/maducz/parodia2.0/settings/pages
+* Ativ 7 - Repositório: https://github.com/maducz/parodia2.0/settings/pages site: https://maducz.github.io/parodia2.0/
 
 ### TATIANE MUNIZ
 
