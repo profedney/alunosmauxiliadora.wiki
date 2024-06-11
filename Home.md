@@ -83,11 +83,13 @@
 * Ativ 3 - https://docs.google.com/document/d/1Q_SNvyJ59GrCzZJLdo9tLOpNOhC8AJsj9ntdXiF1ABY/edit
 * Ativ 4 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
 * Ativ 5 - 
+* Ativ 6 -
+*Ativ 7 - Repositório: https://github.com/maducz/parodia2.0/settings/pages
 
 ### TATIANE MUNIZ
 
 
-* ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
+* Ativ 1 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 2 - Wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 3 - Resenha do Documentário "O Dilema das Redes": https://docs.google.com/document/d/1cQQFw9vJAagbRG5HNcs7dE5DZrVP4RHFF722FC8KqdE/edit?usp=sharing
 * Ativ 4 - Repositório: https://github.com/Tatianemun/Ativ.18-Calculadora  Site: https://tatianemun.github.io/Ativ.18-Calculadora/
