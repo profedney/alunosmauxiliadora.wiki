@@ -36,7 +36,7 @@
 * ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
 * Ativ 3 - https://docs.google.com/document/d/13GzARPRg308_V9Vtg60-q1CKYt5zGt4VCwE7N08z-oE/edit?usp=sharing
-* Ativ 4 -
+* Ativ 4 - https://github.com/insomniaZzz0/calculadora-2
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - https://github.com/insomniaZzz0/diagrama
 * Ativ 7 - site https://insomniazzz0.github.io/parodia-2/ repositorio https://github.com/insomniaZzz0/parodia-2
