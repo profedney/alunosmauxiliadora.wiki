@@ -26,6 +26,7 @@
 * Ativ 4 - https://github.com/DanielVAraujo/Atividade-18-Site-
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
+* Ativ 8 - https://github.com/DanielVAraujo/Atividade-8-Javascript
 
 
 
