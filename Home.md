@@ -101,6 +101,7 @@
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
 * Ativ 7 - Caderno HTML e CSS: Repositório: https://github.com/Tatianemun/caderno-html-css   Site: https://tatianemun.github.io/caderno-html-css/
+* Ativ 8 - Repositório: https://github.com/Tatianemun/Ativ.8   Site: https://tatianemun.github.io/Ativ.8/
 
 ### VINICIUS SOUSA MORAIS
 
