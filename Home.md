@@ -77,6 +77,7 @@
 * Ativ 5 - Caderno Vistado OK 
 * Ativ 6 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
 * Ativ 7 - https://bolodepotecincoreais.github.io/caderno-html-css/ https://github.com/bolodepotecincoreais/caderno-html-css
+* Ativ 8 - https://bolodepotecincoreais.github.io/atividade-8-b/ https://github.com/bolodepotecincoreais/atividade-8-b
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
