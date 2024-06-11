@@ -88,7 +88,7 @@
 * Ativ 4 - Repositório: https://github.com/maducz/Calculadora2.0  Site: https://maducz.github.io/Calculadora2.0/
 * Ativ 5 - Caderno vistado OK
 * Ativ 6 - https://github.com/maducz/fluxograma
-* Ativ 7 - Repositório: https://github.com/maducz/parodia2.0/settings/pages site: https://maducz.github.io/parodia2.0/
+* Ativ 7 - Repositório: https://github.com/maducz/parodia2.0 site: https://maducz.github.io/parodia2.0/
 * Ativ 8 - Repositório: https://github.com/maducz/revisao site: https://maducz.github.io/revisao/
 
 ### TATIANE MUNIZ
