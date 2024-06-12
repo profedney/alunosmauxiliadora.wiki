@@ -110,6 +110,7 @@
 * Ativ 7 - Caderno HTML e CSS: Repositório: https://github.com/Tatianemun/caderno-html-css   Site: https://tatianemun.github.io/caderno-html-css/
 * Ativ 8 - Repositório: https://github.com/Tatianemun/Ativ.8   Site: https://tatianemun.github.io/Ativ.8/
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
+* Ativ.9B - Site: https://tatianemun.github.io/Ativ.9B/
 
 ### VINICIUS SOUSA MORAIS
 
