@@ -79,6 +79,7 @@
 * Ativ 6 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
 * Ativ 7 - https://bolodepotecincoreais.github.io/caderno-html-css/ https://github.com/bolodepotecincoreais/caderno-html-css
 * Ativ 8 - https://bolodepotecincoreais.github.io/atividade-8-b/ https://github.com/bolodepotecincoreais/atividade-8-b
+* Ativ 9 - Site: https://bolodepotecincoreais.github.io/Atividade-9-B/ Rep: https://github.com/bolodepotecincoreais/Atividade-9-B
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
