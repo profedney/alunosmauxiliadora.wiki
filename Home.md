@@ -97,6 +97,7 @@
 * Ativ 7 - Repositório: https://github.com/maducz/parodia2.0 site: https://maducz.github.io/parodia2.0/
 * Ativ 8 - Repositório: https://github.com/maducz/revisao site: https://maducz.github.io/revisao/
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
+*Ativ 9B - Repositório: https://github.com/maducz/flexbox site: https://maducz.github.io/flexbox/
 
 ### TATIANE MUNIZ
 
