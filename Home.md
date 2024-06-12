@@ -115,3 +115,5 @@
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - Fluxograma de um semáforo: https://github.com/Vinicius-X/fluxograma
 * Ativ 7 - https://vinicius-x.github.io/cadernohtmlcss/
+* Ativ 8 - Repositório:     Site:
+* Ativ 9 - Repositório: https://github.com/Vinicius-X/container Site:
