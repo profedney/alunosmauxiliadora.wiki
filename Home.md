@@ -12,7 +12,8 @@
 * Ativ 5 - No caderno Fluxograma receita bolo
 * Ativ 6 - Fluxograma semáforo
 * Ativ 7 - https://github.com/profedney/cadernohtmlcss
-* Ativ 8 - REvisão JS CSS -  Site: https://profedney.github.io/cadernohtmlcss/  Repo: https://github.com/profedney/cadernohtmlcss
+* Ativ 8 - Revisão JS CSS -  Site: https://profedney.github.io/cadernohtmlcss/  Repo: https://github.com/profedney/cadernohtmlcss
+* Ativ 9A - Fluxograma robô (caderno)
 
 
 
@@ -43,6 +44,7 @@
 * Ativ 6 - https://github.com/insomniaZzz0/diagrama
 * Ativ 7 - site https://insomniazzz0.github.io/parodia-2/ repositorio https://github.com/insomniaZzz0/parodia-2
 * Ativ 8 - repositorio https://github.com/insomniaZzz0/sol site https://insomniazzz0.github.io/sol/
+* Ativ 9A - Fluxograma robô (caderno) vistado ok
 * Ativ 9 - repositorio https://github.com/insomniaZzz0/conteiner
 
 
@@ -67,6 +69,7 @@
 * Ativ 4 - 
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - 
+* Ativ 9A - Fluxograma robô (caderno) vistado ok
 
 ### JOÃO PEDRO MACIEL SOUSA
 
@@ -79,6 +82,7 @@
 * Ativ 6 - https://github.com/bolodepotecincoreais/Diagrama-Semaforo
 * Ativ 7 - https://bolodepotecincoreais.github.io/caderno-html-css/ https://github.com/bolodepotecincoreais/caderno-html-css
 * Ativ 8 - https://bolodepotecincoreais.github.io/atividade-8-b/ https://github.com/bolodepotecincoreais/atividade-8-b
+* Ativ 9A - Fluxograma robô (caderno) vistado ok
 * Ativ 9 - Site: https://bolodepotecincoreais.github.io/Atividade-9-B/ Rep: https://github.com/bolodepotecincoreais/Atividade-9-B
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -92,6 +96,7 @@
 * Ativ 6 - https://github.com/maducz/fluxograma
 * Ativ 7 - Repositório: https://github.com/maducz/parodia2.0 site: https://maducz.github.io/parodia2.0/
 * Ativ 8 - Repositório: https://github.com/maducz/revisao site: https://maducz.github.io/revisao/
+* Ativ 9A - Fluxograma robô (caderno) vistado ok
 
 ### TATIANE MUNIZ
 
@@ -104,6 +109,7 @@
 * Ativ 6 - Fluxograma de um semáforo: https://github.com/Tatianemun/Ativ.20-Fluxograma
 * Ativ 7 - Caderno HTML e CSS: Repositório: https://github.com/Tatianemun/caderno-html-css   Site: https://tatianemun.github.io/caderno-html-css/
 * Ativ 8 - Repositório: https://github.com/Tatianemun/Ativ.8   Site: https://tatianemun.github.io/Ativ.8/
+* Ativ 9A - Fluxograma robô (caderno) vistado ok
 
 ### VINICIUS SOUSA MORAIS
 
