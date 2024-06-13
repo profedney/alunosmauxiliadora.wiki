@@ -131,3 +131,4 @@
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
 * Ativ 9B - Repositório: https://github.com/Vinicius-X/container Site: https://vinicius-x.github.io/container/
 * Ativ 10A - A hora do código - Atividade concluída - ok
+* Ativ 10B - Flexbox Froggy - Atividade concluída - ok
