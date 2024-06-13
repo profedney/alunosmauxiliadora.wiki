@@ -14,6 +14,9 @@
 * Ativ 7 - https://github.com/profedney/cadernohtmlcss
 * Ativ 8 - Revisão JS CSS -  Site: https://profedney.github.io/cadernohtmlcss/  Repo: https://github.com/profedney/cadernohtmlcss
 * Ativ 9A - Fluxograma robô (caderno)
+* Ativ 9B - CSS Flexbox
+* Ativ 10A - A hora do código
+* Ativ 10B - Flexbox Froggy
 
 
 
@@ -126,4 +129,5 @@
 * Ativ 7 - https://vinicius-x.github.io/cadernohtmlcss/
 * Ativ 8 - Repositório: https://github.com/Vinicius-X/site8 Site:
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
-* Ativ 9 - Repositório: https://github.com/Vinicius-X/container Site: https://vinicius-x.github.io/container/
+* Ativ 9B - Repositório: https://github.com/Vinicius-X/container Site: https://vinicius-x.github.io/container/
+* Ativ 10A - A hora do código - Atividade concluída - ok
