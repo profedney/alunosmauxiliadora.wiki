@@ -33,6 +33,8 @@
 * Ativ 6 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
 * Ativ 8 - https://github.com/DanielVAraujo/Atividade-8-Javascript /
 * Ativ 10A - A hora do código - Atividade concluída - ok
+* Ativ 10B - Flexbox Froggy - Atividade concluída - ok
+
 
 
 
