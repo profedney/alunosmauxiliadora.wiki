@@ -32,6 +32,8 @@
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - https://github.com/DanielVAraujo/Atividade-20-Fluxograma-
 * Ativ 8 - https://github.com/DanielVAraujo/Atividade-8-Javascript /
+* Ativ 10A - A hora do código - Atividade concluída - ok
+
 
 
 
@@ -115,6 +117,8 @@
 * Ativ 8 - Repositório: https://github.com/Tatianemun/Ativ.8   Site: https://tatianemun.github.io/Ativ.8/
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
 * Ativ.9B - Repositório: https://github.com/Tatianemun/Ativ.9B    Site: https://tatianemun.github.io/Ativ.9B/
+* Ativ 10A - A hora do código - Atividade concluída - ok
+* Ativ 10B - Flexbox Froggy - Atividade concluída - ok
 
 ### VINICIUS SOUSA MORAIS
 
