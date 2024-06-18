@@ -35,6 +35,7 @@
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
 * Ativ 10A - A hora do código - Atividade concluída - ok
 * Ativ 10B - Flexbox Froggy - Atividade concluída - ok
+* Ativ 12 - Redação - https://docs.google.com/document/d/1n9SN_8-FtOdGenu2BsIgdi06iNIM3pPbbgAKN8DpvpE/edit?usp=sharing
 
 
 
