@@ -152,4 +152,4 @@
 * Ativ 10B - Flexbox Froggy - Atividade concluída - ok
 * Ativ 11 - https://docs.google.com/document/d/1Jhw6946v9GEb0362BfpYArQqEFDrenJenOgZUnQSXsI/edit?usp=sharing
 * Ativ 12 - Trabalho Reposição Faltas - https://docs.google.com/document/d/1wkvnkf06WtQlkYNzXT5SuAKDOjAD6wJqIQboQpldP-s/edit?usp=sharing
-* Ativ 13 - Repositório: https://github.com/Vinicius-X/VariaveisJS Site:https://vinicius-x.github.io/VariaveisJS/
+* Ativ 13 - Repositório: https://github.com/Vinicius-X/VariaveisJS Site: https://vinicius-x.github.io/VariaveisJS/
