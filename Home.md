@@ -136,6 +136,7 @@
 * Ativ 11 - Questões sobre HTML e CSS: https://docs.google.com/document/d/170RzYB_V5dufrPb8-TkWkmR4xE5HE6AaaR4gKHSRAM0/edit?usp=sharing
 * Ativ 12 - Atividade de Reposição de Faltas: https://docs.google.com/document/d/1SA-vZhiNnPeaqyt5RUkixQ6kuWoxooAVl8pj1RxASdE/edit?usp=sharing
 * Ativ 13 - Repositório: https://github.com/Tatianemun/Ativ13-VariaveisJS        Site: https://tatianemun.github.io/Ativ13-VariaveisJS/
+* Ativ 14 - Repositório: https://github.com/Tatianemun/AlbumTitio
 
 ### VINICIUS SOUSA MORAIS
 
