@@ -38,6 +38,7 @@
 * Ativ 10B - Flexbox Froggy - Atividade concluída - ok
 * Ativ 12 - Redação - https://docs.google.com/document/d/1n9SN_8-FtOdGenu2BsIgdi06iNIM3pPbbgAKN8DpvpE/edit?usp=sharing
 * Ativ 13 - Código: https://github.com/DanielVAraujo/Atividade-13-Vari-veis Site: https://danielvaraujo.github.io/Atividade-13-Vari-veis/
+* Ativ 14 - Código: https://github.com/DanielVAraujo/Atividade-14 Site:
 
 
 
