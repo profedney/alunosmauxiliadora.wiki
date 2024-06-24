@@ -62,6 +62,10 @@
 * Ativ 11 - https://docs.google.com/document/d/1IUNUb3FAAbgPMx9F3i1DrCKJOzJrZPURanmBM6pAjHU/edit?usp=sharing
 * Ativ 12 - https://docs.google.com/document/d/10gQyQ4Y2n8Rj7xohR26hvreTmnys89xZMH6pdYzDEM0/edit?usp=sharing
 * Ativ 13 - repositorio: https://github.com/insomniaZzz0/calculadora site: https://insomniazzz0.github.io/calculadora/
+* Ativ 14 - https://github.com/DanielVAraujo/Atividade-14 Site: https://danielvaraujo.github.io/Atividade-14/
+* Ativ 15 - repositorio: https://github.com/sonecaz0/calculadora3 site:https://sonecaz0.github.io/calculadora3/
+
+
 
 
 ### ISABELA RUBINHO MARTINS
