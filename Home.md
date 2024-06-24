@@ -86,7 +86,7 @@
 
 * ATiv 1 - Debate Filme o dilema das redes - Participou do debate OK
 * Ativ 2 - wireframe e fluxograma calculadora somadora - Caderno vistado OK
-* Ativ 3 - 
+* Ativ 3 -https://docs.google.com/document/d/1D9OKYntz9dfSaqCW255m0NKsBJWCyE3gEwLs1Fz0XWM/edit?usp=sharing 
 * Ativ 4 - 
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - 
