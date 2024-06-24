@@ -143,6 +143,7 @@
 * Ativ 12 - Atividade de Reposição de Faltas: https://docs.google.com/document/d/1SA-vZhiNnPeaqyt5RUkixQ6kuWoxooAVl8pj1RxASdE/edit?usp=sharing
 * Ativ 13 - Repositório: https://github.com/Tatianemun/Ativ13-VariaveisJS        Site: https://tatianemun.github.io/Ativ13-VariaveisJS/
 * Ativ 14 - Repositório: https://github.com/Tatianemun/AlbumTitio     Site: https://tatianemun.github.io/AlbumTitio/
+* Ativ 15 - Repositório: https://github.com/Tatianemun/Ativ15-VariaveisJS2   Site: https://tatianemun.github.io/Ativ15-VariaveisJS2/ 
 
 ### VINICIUS SOUSA MORAIS
 
