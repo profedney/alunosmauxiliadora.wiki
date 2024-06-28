@@ -91,6 +91,7 @@
 * Ativ 5 - Caderno Vistado OK
 * Ativ 6 - 
 * Ativ 9A - Fluxograma robô (caderno) vistado ok
+* Ativ 10A - A hora do código - concluido - ok
 * Ativ 11 - https://docs.google.com/document/d/1Ay0fCfAGJzGuIx99OpnW30GnBXdeIcVIHkrv8NN2OTc/edit
 
 ### JOÃO PEDRO MACIEL SOUSA
