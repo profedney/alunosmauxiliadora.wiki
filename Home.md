@@ -126,7 +126,7 @@
 * Ativ 12 - https://docs.google.com/document/d/1YZEqhX8Rj14OhlVjRumvxupgciFVQLAnMuonUTc0GcA/edit?usp=sharing
 * Ativ 13 - Repositório: https://github.com/maducz/variaveisJS Site: https://maducz.github.io/variaveisJS/
 * Ativ 14 - Repositório: https://github.com/Tatianemun/AlbumTitio Site: https://tatianemun.github.io/AlbumTitio/
-* Ativ 15 - Repositório: https://github.com/maducz/JS2 Site:
+* Ativ 15 - Repositório: https://github.com/maducz/JS2 Site: https://maducz.github.io/JS2/
 
 ### TATIANE MUNIZ
 
