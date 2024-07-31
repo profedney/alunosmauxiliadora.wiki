@@ -94,7 +94,7 @@ repositorio https://github.com/bolodepotecincoreais/htmlccsjs
 * Ativ 1 - OK
 * Ativ 2 - OK
 * Ativ 3 - OK
-* Ativ 4 - Repositório: https: //github.com/maducz/htmlcssjs
+* Ativ 4 - Repositório: https://github.com/maducz/htmlcssjs
   Site: https://maducz.github.io/htmlcssjs/
 * Ativ 5 - Repositório: https://github.com/maducz/Atividade-5
   Site: https://maducz.github.io/Atividade-5/
