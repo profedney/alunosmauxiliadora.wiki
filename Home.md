@@ -95,7 +95,7 @@
 * Ativ 11 - https://docs.google.com/document/d/1Ay0fCfAGJzGuIx99OpnW30GnBXdeIcVIHkrv8NN2OTc/edit
 * Ativ 12 - https://docs.google.com/document/d/18R_Pj7cjugh_U50E5n7OkSpBS0BBsCvue6zRF30aJBY/edit?usp=sharing
 * Ativ 13 - https://docs.google.com/document/d/18R_Pj7cjugh_U50E5n7OkSpBS0BBsCvue6zRF30aJBY/edit?usp=sharing & https://danielvaraujo.github.io/Atividade-14/
-* Ativ Pórtifolio - file:///C:/Users/JHONATHANMARQUESSATU/Documents/portifolio/index.html
+* Ativ Pórtifolio -file:///C:/Users/JHONATHANMARQUESSATU/Documents/portifolio/index.html
 
 ### JOÃO PEDRO MACIEL SOUSA
 
