@@ -21,7 +21,7 @@
 
 * ATiv 1 - Portfólio (4 pontos): link: 
 * Ativ 2 - Entrevista - 
-* Ativ 3 - Revisão PHP - REpositório: 
+* Ativ 3 - Revisão PHP - REpositório: https://github.com/DanielVAraujo/Atividade-2-Revisao-PHP
 * Ativ 4 - 
 * Ativ 5 - 
 
