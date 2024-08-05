@@ -33,7 +33,7 @@
 
 
 
-* ATiv 1 - Portfólio (4 pontos): link: 
+* ATiv 1 - Portfólio (4 pontos): link: https://github.com/sonecaz0/port2
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/sonecaz0/php2
 * Ativ 4 - 
@@ -80,7 +80,7 @@
 
 * ATiv 1 - Portfólio (4 pontos): link: 
 * Ativ 2 - Entrevista - OK trabalho executado
-* Ativ 3 - Revisão PHP - REpositório: https://github.com/Tatianemun/RevisaoPHP 
+* Ativ 3 - Revisão PHP - REpositório: 
 * Ativ 4 - 
 * Ativ 5 - 
 
