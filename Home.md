@@ -90,7 +90,7 @@
 
 * ATiv 1 - Portfólio (4 pontos): link: 
 * Ativ 2 - Entrevista - OK trabalho executado
-* Ativ 3 - Revisão PHP - REpositório: 
+* Ativ 3 - Revisão PHP - REpositório: https://github.com/Vinicius-X/TestePHP
 * Ativ 4 - 
 * Ativ 5 - 
 
