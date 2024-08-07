@@ -23,8 +23,8 @@
 * Ativ 2 - Entrevista - Docs: https://docs.google.com/document/d/1CnHsJRAVxeVnL6weD_wgj2QujY6sWPPc1DFwF5ge4Gw/edit?usp=sharing
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/DanielVAraujo/Atividade-2-Revisao-PHP
 * Ativ 4 - Revisão do Ren´py - Repositório: https://github.com/DanielVAraujo/TCC-Trabalho-Conclus-o-de-Curso
-* Ativ 5 - 
-
+* Ativ 5A - 
+* Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
 
@@ -37,8 +37,8 @@
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/sonecaz0/php2
 * Ativ 4 - 
-* Ativ 5 - 
-
+* Ativ 5A - 
+* Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
 
@@ -97,6 +97,6 @@
 * Ativ 3 - Revisão PHP - Repositório: https://github.com/Vinicius-X/TestePHP
 * Ativ 4 - Teste Renpy - Repositório: https://github.com/Vinicius-X/gametcc
 * Ativ 5A -
-* Ativ 5B - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
+* Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
