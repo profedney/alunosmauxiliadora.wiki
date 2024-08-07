@@ -92,6 +92,7 @@
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - Repositório: https://github.com/Vinicius-X/TestePHP
 * Ativ 4 - Teste Renpy - Repositório: https://github.com/Vinicius-X/gametcc
-* Ativ 5 - 
+* Ativ 5-A - OK
+* Ativ 5-B - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
