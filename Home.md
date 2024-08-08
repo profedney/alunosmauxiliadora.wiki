@@ -25,6 +25,7 @@
 * Ativ 4 - Revisão do Ren´py - Repositório: https://github.com/DanielVAraujo/TCC-Trabalho-Conclus-o-de-Curso
 * Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
+* Ativ 6 - Documento: https://docs.google.com/document/d/10YB-pgSIseYRVWm4uY9pV2XUoG1HPo1Uxn_VxCl6bNk/edit?usp=sharing
 
 
 
@@ -33,7 +34,7 @@
 
 
 
-* ATiv 1 - Portfólio (4 pontos): link: https://sonecaz0.github.io/port2/
+* Ativ 1 - Portfólio (4 pontos): link: https://sonecaz0.github.io/port2/
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/sonecaz0/php2
 * Ativ 4 - 
