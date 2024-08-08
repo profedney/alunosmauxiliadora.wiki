@@ -23,7 +23,7 @@
 * Ativ 2 - Entrevista - Docs: https://docs.google.com/document/d/1CnHsJRAVxeVnL6weD_wgj2QujY6sWPPc1DFwF5ge4Gw/edit?usp=sharing
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/DanielVAraujo/Atividade-2-Revisao-PHP
 * Ativ 4 - Revisão do Ren´py - Repositório: https://github.com/DanielVAraujo/TCC-Trabalho-Conclus-o-de-Curso
-* Ativ 5A - OK
+* Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
@@ -85,7 +85,7 @@
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - Repositório: https://github.com/Tatianemun/RevisaoPHP 
 * Ativ 4 - Teste Renpy - Repositório: https://github.com/Tatianemun/gametcc
-* Ativ 5 - 
+* Ativ 5A - OK caderno vistado
 * Ativ 5B: TCC - https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 6 - Questionário sobre Persistência de Dados - 
 
@@ -97,7 +97,7 @@
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - Repositório: https://github.com/Vinicius-X/TestePHP
 * Ativ 4 - Teste Renpy - Repositório: https://github.com/Vinicius-X/gametcc
-* Ativ 5A -
+* Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 6 - Questões Banco de dados - https://docs.google.com/document/d/1cniGDwFr3qXkMYSmzhyzNrGbnd_dGr-IFPAzoNq5G4E/edit?usp=sharing
 
