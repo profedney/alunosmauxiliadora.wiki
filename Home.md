@@ -19,7 +19,7 @@
 ### DANIEL VITAL ARAUJO
 
 
-* ATiv 1 - Portfólio (4 pontos): link: https://github.com/DanielVAraujo/Atividade-1-Portifolio
+* ATiv 1 - Portfólio (4 pontos): link: https://danielvaraujo.github.io/Atividade-1-Portifolio/
 * Ativ 2 - Entrevista - Docs: https://docs.google.com/document/d/1CnHsJRAVxeVnL6weD_wgj2QujY6sWPPc1DFwF5ge4Gw/edit?usp=sharing
 * Ativ 3 - Revisão PHP - REpositório: https://github.com/DanielVAraujo/Atividade-2-Revisao-PHP
 * Ativ 4 - Revisão do Ren´py - Repositório: https://github.com/DanielVAraujo/TCC-Trabalho-Conclus-o-de-Curso
