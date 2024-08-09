@@ -101,5 +101,5 @@
 * Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 6 - Questões Banco de dados - https://docs.google.com/document/d/1cniGDwFr3qXkMYSmzhyzNrGbnd_dGr-IFPAzoNq5G4E/edit?usp=sharing
-
+* Ativ 7 - Perguntas - https://docs.google.com/document/d/1jhdHd3LAJ4vjhCjZ6Ngel3bb4pAx_DInedVe3b5SBIs/edit?usp=sharing
 
