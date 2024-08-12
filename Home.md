@@ -79,6 +79,7 @@
 * Ativ 5B: TCC - https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 6
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
+* Ativ 8 - https://github.com/maducz/debmobile
 
 
 
