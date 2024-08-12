@@ -26,6 +26,7 @@
 * Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 6 - Documento: https://docs.google.com/document/d/10YB-pgSIseYRVWm4uY9pV2XUoG1HPo1Uxn_VxCl6bNk/edit?usp=sharing
+* Ativ 7 - Aplicativo: https://github.com/DanielVAraujo/Atividade-8-Desenvolvimento-Mobile
 
 
 
