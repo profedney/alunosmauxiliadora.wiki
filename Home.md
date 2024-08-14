@@ -29,7 +29,7 @@
 * Ativ 6 - Documento: https://docs.google.com/document/d/10YB-pgSIseYRVWm4uY9pV2XUoG1HPo1Uxn_VxCl6bNk/edit?usp=sharing
 * Ativ 7 - Aplicativo: https://github.com/DanielVAraujo/Atividade-8-Desenvolvimento-Mobile
 * Ativ 9a - caderno vistado - ok
-* Ativ 9B - Calculadora PHP: https://drive.google.com/file/d/15QKBtbzhKv0XDx3jzNN_JV0Mn2g1Skd9/view?usp=drive_link
+* Ativ 9B - Calculadora PHP: https://drive.google.com/file/d/15QKBtbzhKv0XDx3jzNN_JV0Mn2g1Skd9/view?usp=sharing
 
 
 
