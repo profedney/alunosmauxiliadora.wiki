@@ -44,7 +44,7 @@
 * Ativ 4 - 
 * Ativ 5A - 
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 9a - caderno vistado - ok
+* Ativ 9a - caderno vistado - ok 9b - https://drive.google.com/file/d/1Y2USjT7a7rto2GmaexlWw8A8GIzG35go/view?usp=sharing
 
 
 
