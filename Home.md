@@ -86,6 +86,7 @@
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 8 - https://github.com/maducz/debmobile
 * Ativ 9a - caderno vistado - ok
+* Ativ 9B - https://drive.google.com/file/d/1CwkkgE1hf1lAmPHAikOQr0UYfeXJFDIS/view?usp=sharing
 
 
 
