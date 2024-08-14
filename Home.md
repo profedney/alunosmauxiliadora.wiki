@@ -10,6 +10,7 @@
 * Ativ 3 - Revisão PHP - REpositório:https://github.com/jhowMarqs/-revis-o-php 
 * Ativ 4 - 
 * Ativ 5 - 
+* Ativ 9 - Calculadora soma php - 
 
 
 
