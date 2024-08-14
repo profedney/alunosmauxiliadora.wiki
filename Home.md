@@ -114,3 +114,4 @@
 * Ativ 7 - Perguntas - https://docs.google.com/document/d/1jhdHd3LAJ4vjhCjZ6Ngel3bb4pAx_DInedVe3b5SBIs/edit?usp=sharing
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Vinicius-X/devmobile
 * Ativ 9a - caderno vistado - ok
+* Ativ 9b - https://drive.google.com/file/d/10Quzwi0Ef49UXRE7hK5ldNEHw5YdIZOD/view?usp=sharing
