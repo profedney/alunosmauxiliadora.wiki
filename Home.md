@@ -27,6 +27,7 @@
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 6 - Documento: https://docs.google.com/document/d/10YB-pgSIseYRVWm4uY9pV2XUoG1HPo1Uxn_VxCl6bNk/edit?usp=sharing
 * Ativ 7 - Aplicativo: https://github.com/DanielVAraujo/Atividade-8-Desenvolvimento-Mobile
+* Ativ 9a - caderno vistado - ok
 
 
 
@@ -41,6 +42,7 @@
 * Ativ 4 - 
 * Ativ 5A - 
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
+* Ativ 9a - caderno vistado - ok
 
 
 
@@ -66,6 +68,7 @@
 * Ativ 5 - 
 * Ativ 5B: TCC - https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
+* Ativ 9a - caderno vistado - ok
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -80,6 +83,7 @@
 * Ativ 6
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 8 - https://github.com/maducz/debmobile
+* Ativ 9a - caderno vistado - ok
 
 
 
@@ -95,7 +99,7 @@
 * Ativ 6 - Questionário sobre Persistência de Dados - https://docs.google.com/document/d/1jV0-lUTD6RsFxwBemp9EOxFGKLZp9Cg5/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Tatianemun/devmobile
-
+* Ativ 9a - caderno vistado - ok
 
 ### VINICIUS SOUSA MORAIS
 
