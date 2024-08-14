@@ -112,3 +112,4 @@
 * Ativ 6 - Questões Banco de dados - https://docs.google.com/document/d/1cniGDwFr3qXkMYSmzhyzNrGbnd_dGr-IFPAzoNq5G4E/edit?usp=sharing
 * Ativ 7 - Perguntas - https://docs.google.com/document/d/1jhdHd3LAJ4vjhCjZ6Ngel3bb4pAx_DInedVe3b5SBIs/edit?usp=sharing
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Vinicius-X/devmobile
+* Ativ 9a - caderno vistado - ok
