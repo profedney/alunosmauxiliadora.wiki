@@ -74,6 +74,7 @@
 * Ativ 5B: TCC - https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 9a - caderno vistado - ok
+* Ativ 10 - https://drive.google.com/file/d/1dd6nhwrtYUosRBGUDTt1LPmMRj_VWbKJ/view?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -107,7 +108,6 @@
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Tatianemun/devmobile
 * Ativ 9a - caderno vistado - ok
 * Ativ 9B- link: https://drive.google.com/file/d/1Y9HjiO32q91tycH6hDVzfyaRowtPI-e7/view?usp=sharing
-* Ativ 10 - Aplicativo Cartão de Natal: https://drive.google.com/file/d/107w078zE_X9y9vRn_Pc-er5KkNI7zSCP/view?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
 
