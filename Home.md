@@ -27,6 +27,7 @@
 * Ativ 5A - OK caderno vistado
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 6 - Documento: https://docs.google.com/document/d/10YB-pgSIseYRVWm4uY9pV2XUoG1HPo1Uxn_VxCl6bNk/edit?usp=sharing
+* Ativ 7 - Questões: https://docs.google.com/document/d/1jhdHd3LAJ4vjhCjZ6Ngel3bb4pAx_DInedVe3b5SBIs/edit?usp=sharing
 * Ativ 8 - Aplicativo: https://github.com/DanielVAraujo/Atividade-8-Desenvolvimento-Mobile
 * Ativ 9a - caderno vistado - ok
 * Ativ 9B - Calculadora PHP: https://drive.google.com/file/d/15QKBtbzhKv0XDx3jzNN_JV0Mn2g1Skd9/view?usp=sharing
