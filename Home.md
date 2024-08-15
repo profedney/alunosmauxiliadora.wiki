@@ -123,3 +123,4 @@
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Vinicius-X/devmobile
 * Ativ 9A - caderno vistado - ok
 * Ativ 9B - https://drive.google.com/file/d/10Quzwi0Ef49UXRE7hK5ldNEHw5YdIZOD/view?usp=sharing
+* Ativ 10 - APP Cartão de Natal - https://drive.google.com/file/d/1mTejJkS1FulOJzWUtNV-fNZwIXtPFZYw/view?usp=sharing
