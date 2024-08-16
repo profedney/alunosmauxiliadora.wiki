@@ -126,3 +126,4 @@
 * Ativ 9A - caderno vistado - ok
 * Ativ 9B - https://drive.google.com/file/d/10Quzwi0Ef49UXRE7hK5ldNEHw5YdIZOD/view?usp=sharing
 * Ativ 10 - APP Cartão de Natal - https://drive.google.com/file/d/1nJ8HG2aM5GeAvpjpI9U8LXhg7FDLC-yH/view?usp=sharing
+* Ativ 11 - Aplicativo Raíz da Equação: https://drive.google.com/drive/folders/1pwxhriSFYxkjOZamNc6BvaBOcqhyflQF?usp=sharing
