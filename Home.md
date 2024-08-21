@@ -33,6 +33,7 @@
 * Ativ 9B - Calculadora PHP: https://drive.google.com/file/d/15QKBtbzhKv0XDx3jzNN_JV0Mn2g1Skd9/view?usp=sharing
 * Ativ 10 - Cartão de Natal APP: https://drive.google.com/file/d/1VD0fiiW7Lb3FMOfp3XKnfKKiUTbFgvcF/view?usp=sharing
 * Ativ 11 - AplicativoWeb PHP: https://drive.google.com/file/d/1lV-PpKfh-nOkN4-iu2kNmH9cpq9PqyDn/view?usp=sharing
+* Ativ 12 - Questões Segurança da Informação: https://docs.google.com/document/d/1a-PtZLU-vk2inKaPc6JstAsq1VHPB8YjUqZ_YCXlhbQ/edit?usp=sharing
 
 
 
