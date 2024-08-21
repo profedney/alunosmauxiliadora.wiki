@@ -113,6 +113,7 @@
 * Ativ 9B- link: https://drive.google.com/file/d/1Y9HjiO32q91tycH6hDVzfyaRowtPI-e7/view?usp=sharing
 * Ativ 10 - APP Cartão de Natal - https://drive.google.com/file/d/107w078zE_X9y9vRn_Pc-er5KkNI7zSCP/view?usp=sharing
 * Ativ 11 - Aplicativo Raíz da Equação: https://drive.google.com/file/d/1CcKamJzQD6XE3O3-mhNTEFhXEPTex-0E/view?usp=sharing
+* Ativ 12 - https://docs.google.com/document/d/1fVmG70XBlACmMKg4JoKC6-levs4cl_pf/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 
 ### VINICIUS SOUSA MORAIS
 
