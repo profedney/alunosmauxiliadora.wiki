@@ -77,6 +77,7 @@
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 9a - caderno vistado - ok
 * Ativ 10 - https://drive.google.com/file/d/1dd6nhwrtYUosRBGUDTt1LPmMRj_VWbKJ/view?usp=sharing
+* Ativ 12 - Questões segurança da informação : https://docs.google.com/document/d/1z4xmftuUrMSGWF3A3b1Fu9LXBknfqCLNwaqRmwkvkh8/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
