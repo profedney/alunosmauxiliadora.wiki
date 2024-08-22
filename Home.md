@@ -50,6 +50,8 @@
 * Ativ 5B - TCC - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 9a - caderno vistado - ok 9b - https://drive.google.com/file/d/1Y2USjT7a7rto2GmaexlWw8A8GIzG35go/view?usp=sharing
 * Ativ 10 - https://drive.google.com/file/d/1IyZWRMSwYaIAncjihVO72rRhO2S9eRVw/view?usp=sharing
+* Ativ 11 -
+* Ativ 12 - https://docs.google.com/document/d/1bY2rgkylBt_AQzaIH9qOwfDMce412iC4/edit?usp=sharing&ouid=100474047517273982813&rtpof=true&sd=true
 
 
 
