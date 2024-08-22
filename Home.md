@@ -94,6 +94,7 @@
 * Ativ 8 - https://github.com/maducz/debmobile
 * Ativ 9a - caderno vistado - ok
 * Ativ 9B - https://drive.google.com/file/d/1CwkkgE1hf1lAmPHAikOQr0UYfeXJFDIS/view?usp=sharing
+* Ativ 12 - https://docs.google.com/document/d/1aGJ-9jVFBYC8zKFGdMmoerhJ2el0Ps-QDX7q-vCN7PI/edit?usp=sharing
 
 
 
