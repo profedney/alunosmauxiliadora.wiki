@@ -134,3 +134,5 @@
 * Ativ 10 - APP Cartão de Natal - https://drive.google.com/file/d/1nJ8HG2aM5GeAvpjpI9U8LXhg7FDLC-yH/view?usp=sharing
 * Ativ 11 - Aplicativo Raíz da Equação: https://drive.google.com/drive/folders/1pwxhriSFYxkjOZamNc6BvaBOcqhyflQF?usp=sharing
 * Ativ 12 - Questões Segurança da Informática - https://docs.google.com/document/d/1267dEA5swLP3vrupPIl6dFmtT8UjMQdkcpDc7wgu1hk/edit?usp=sharing
+* Ativ 13 - Elaboração TCC - OK
+* Ativ 14 - Comandos SQL - Caderno vistado OK
