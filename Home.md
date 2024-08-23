@@ -107,7 +107,7 @@
 ### TATIANE MUNIZ
 
 
-* ATiv 1 - Portfólio (4 pontos): link: https://github.com/Tatianemun/PortfolioOficial
+* ATiv 1 - Portfólio (4 pontos): link: https://drive.google.com/file/d/1cglBQQDVjDzC02-HdTBSwKyCc2yX6zMz/view?usp=sharing
 * Ativ 2 - Entrevista - OK trabalho executado
 * Ativ 3 - Revisão PHP - Repositório: https://github.com/Tatianemun/RevisaoPHP 
 * Ativ 4 - Teste Renpy - Repositório: https://github.com/Tatianemun/gametcc
