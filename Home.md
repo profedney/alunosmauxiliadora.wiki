@@ -121,7 +121,7 @@
 * Ativ 6 - Questionário sobre Persistência de Dados - https://docs.google.com/document/d/1jV0-lUTD6RsFxwBemp9EOxFGKLZp9Cg5/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 7 - Questões sobre PHP - https://docs.google.com/document/d/1fUfw2fjlfBo8Zl2VL8ugaPG51psZzQEZcIlRCJRd_ps/edit?usp=sharing
 * Ativ 8 - Desenvolvimento Mobile - Repositório: https://github.com/Tatianemun/devmobile
-* Ativ 9a - caderno vistado - ok
+* Ativ 9a - caderno vistado - ok* Ativ 15 -
 * Ativ 9B- link: https://drive.google.com/file/d/1Y9HjiO32q91tycH6hDVzfyaRowtPI-e7/view?usp=sharing
 * Ativ 10 - APP Cartão de Natal - https://drive.google.com/file/d/107w078zE_X9y9vRn_Pc-er5KkNI7zSCP/view?usp=sharing
 * Ativ 11 - Aplicativo Raíz da Equação: https://drive.google.com/file/d/1CcKamJzQD6XE3O3-mhNTEFhXEPTex-0E/view?usp=sharing
@@ -147,3 +147,4 @@
 * Ativ 12 - Questões Segurança da Informática - https://docs.google.com/document/d/1267dEA5swLP3vrupPIl6dFmtT8UjMQdkcpDc7wgu1hk/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
+* Ativ 15 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/
