@@ -35,6 +35,7 @@
 * Ativ 11 - AplicativoWeb PHP: https://drive.google.com/file/d/1lV-PpKfh-nOkN4-iu2kNmH9cpq9PqyDn/view?usp=sharing
 * Ativ 12 - Questões Segurança da Informação: https://docs.google.com/document/d/1a-PtZLU-vk2inKaPc6JstAsq1VHPB8YjUqZ_YCXlhbQ/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
+* Ativ 14 - Comandos SQL - Caderno vistado OK
 
 
 
@@ -54,6 +55,7 @@
 * Ativ 11 - https://github.com/sonecaz0/bhaskara
 * Ativ 12 - https://docs.google.com/document/d/1bY2rgkylBt_AQzaIH9qOwfDMce412iC4/edit?usp=sharing&ouid=100474047517273982813&rtpof=true&sd=true
 * Ativ 13 - Elaboração TCC - OK
+* Ativ 14 - Comandos SQL - Caderno vistado OK
 
 
 
@@ -122,6 +124,7 @@
 * Ativ 11 - Aplicativo Raíz da Equação: https://drive.google.com/file/d/1CcKamJzQD6XE3O3-mhNTEFhXEPTex-0E/view?usp=sharing
 * Ativ 12 - Questões sobre Segurança da Informação: https://docs.google.com/document/d/1fVmG70XBlACmMKg4JoKC6-levs4cl_pf/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Elaboração TCC - OK
+* Ativ 14 - Comandos SQL - Caderno vistado OK
 
 ### VINICIUS SOUSA MORAIS
 
