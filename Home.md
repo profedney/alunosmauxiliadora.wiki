@@ -106,7 +106,7 @@
 * Ativ 11 -
 * Ativ 12 - https://docs.google.com/document/d/1aGJ-9jVFBYC8zKFGdMmoerhJ2el0Ps-QDX7q-vCN7PI/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
-* Ativ 14 -
+* Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 -
 
 
