@@ -37,6 +37,7 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - https://github.com/DanielVAraujo/Atividade-15-Eleicao-Eleitoral
+* Ativ 16 - https://github.com/profedney/caderno_python_renpy/wiki
 
 
 
