@@ -11,6 +11,8 @@
 * Ativ 4 - 
 * Ativ 5 - 
 * Ativ 9 - Calculadora soma php - https://drive.google.com/file/d/190YqABy_RODJ7BUc_CZycV6Y2GAg99xq/view?usp=sharing
+* Ativ 16 - https://github.com/profedney/caderno_python_renpy/wiki
+
 
 
 
@@ -37,7 +39,6 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - https://github.com/DanielVAraujo/Atividade-15-Eleicao-Eleitoral
-* Ativ 16 - https://github.com/profedney/caderno_python_renpy/wiki
 
 
 
