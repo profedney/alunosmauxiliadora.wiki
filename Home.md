@@ -58,6 +58,7 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - https://github.com/sonecaz0/urna
+* Ativ 16 - caderno: https://github.com/sonecaz0/cadernopythonrenpy/wiki repositorio: https://github.com/sonecaz0/cadernopythonrenpy
 
 
 
