@@ -156,3 +156,4 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Urna Eletrônica - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 16 - Caderno PHP Renpy - https://github.com/Vinicius-X/CadernoPython_Renpy/wiki
+* Ativ 17 - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
