@@ -38,7 +38,8 @@
 * Ativ 12 - Questões Segurança da Informação: https://docs.google.com/document/d/1a-PtZLU-vk2inKaPc6JstAsq1VHPB8YjUqZ_YCXlhbQ/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
-* Ativ 15 - https://github.com/DanielVAraujo/Atividade-15-Eleicao-Eleitoral
+* Ativ 15 - Eleição Eleitoral 1: https://github.com/DanielVAraujo/Atividade-15-Eleicao-Eleitoral
+* Ativ 17 Eleição Eleitoral 2: https://drive.google.com/file/d/19BkPF3OivbifqbF6C02adwKhRastqE1C/view?usp=sharing
 
 
 
