@@ -137,8 +137,8 @@
 * Ativ 12 - Questões sobre Segurança da Informação: https://docs.google.com/document/d/1fVmG70XBlACmMKg4JoKC6-levs4cl_pf/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
-* Ativ 15 -
-* Ativ 17B - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
+* Ativ 15 - Eleição Eleitoral (parte 1) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
+* Ativ 17B - Eleição Eleitoral (parte 2) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
 
