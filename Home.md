@@ -113,6 +113,9 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 -
+* aTIV 16 -
+* Ativ 17A -
+*Ativ 17B - https://drive.google.com/drive/folders/12CMFk0tph-xWLWnE0nLTFxOiI_qvraif?usp=sharing
 
 
 ### TATIANE MUNIZ
