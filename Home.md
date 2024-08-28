@@ -135,6 +135,7 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 -
+* Ativ 17B - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
 
