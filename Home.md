@@ -144,6 +144,7 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Eleição Eleitoral (parte 1) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
+* Ativ 16 - Caderno Python e Renpy: https://github.com/Tatianemun/caderno.python.renpy/wiki
 * Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - Eleição Eleitoral (parte 2) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 
