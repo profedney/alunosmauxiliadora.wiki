@@ -12,6 +12,7 @@
 * Ativ 5 - 
 * Ativ 9 - Calculadora soma php - https://drive.google.com/file/d/190YqABy_RODJ7BUc_CZycV6Y2GAg99xq/view?usp=sharing
 * Ativ 16 - https://github.com/profedney/caderno_python_renpy/wiki
+* Ativ 18A - Tutorial ola mundo Java
 
 
 
