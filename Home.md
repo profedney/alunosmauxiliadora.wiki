@@ -165,6 +165,6 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Urna Eletrônica - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 16 - Caderno PHP Renpy - https://github.com/Vinicius-X/CadernoPython_Renpy/wiki
-* Ativ 17a - Interface Urna no caderno - caderno vistado OK
-* Ativ 17 - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
+* Ativ 17A - Interface Urna no caderno - caderno vistado OK
+* Ativ 17B - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
 * Ativ 18A - Tutorial ola mundo Java - https://github.com/Vinicius-X/CadernoDev_Mobile/wiki
