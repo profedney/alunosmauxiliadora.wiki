@@ -92,6 +92,7 @@
 * Ativ 10 - https://drive.google.com/file/d/1dd6nhwrtYUosRBGUDTt1LPmMRj_VWbKJ/view?usp=sharing
 * Ativ 12 - Questões segurança da informação : https://docs.google.com/document/d/1z4xmftuUrMSGWF3A3b1Fu9LXBknfqCLNwaqRmwkvkh8/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
+* Ativ 17a - Interface Urna no caderno - caderno vistado OK
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -115,8 +116,8 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 -
 * aTIV 16 -
-* Ativ 17A -
-*Ativ 17B - https://drive.google.com/drive/folders/12CMFk0tph-xWLWnE0nLTFxOiI_qvraif?usp=sharing
+* Ativ 17a - Interface Urna no caderno - caderno vistado OK
+* Ativ 17B - https://drive.google.com/drive/folders/12CMFk0tph-xWLWnE0nLTFxOiI_qvraif?usp=sharing
 
 
 ### TATIANE MUNIZ
@@ -139,6 +140,7 @@
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Eleição Eleitoral (parte 1) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
+* Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - Eleição Eleitoral (parte 2) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 
 ### VINICIUS SOUSA MORAIS
@@ -161,4 +163,5 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Urna Eletrônica - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 16 - Caderno PHP Renpy - https://github.com/Vinicius-X/CadernoPython_Renpy/wiki
+* Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17 - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
