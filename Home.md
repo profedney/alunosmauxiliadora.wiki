@@ -173,3 +173,4 @@
 * Ativ 17A - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
 * Ativ 18A - Tutorial ola mundo Java - https://github.com/Vinicius-X/CadernoDev_Mobile/wiki
+* Ativ 18B Ball Bouncer MIT: https://github.com/Vinicius-X/BallBounce_APK
