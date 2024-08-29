@@ -41,8 +41,8 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - Eleição Eleitoral 1: https://github.com/DanielVAraujo/Atividade-15-Eleicao-Eleitoral
 * Ativ 16 - Caderno Python: https://github.com/DanielVAraujo/Atividade-16-Revisao-Python/wiki/Caderno-Python
-* Ativ 17a - Interface Urna no caderno - caderno vistado OK
-* Ativ 17 Eleição Eleitoral 2: https://drive.google.com/file/d/19BkPF3OivbifqbF6C02adwKhRastqE1C/view?usp=sharing
+* Ativ 17A - Interface Urna no caderno - caderno vistado OK
+* Ativ 17B Eleição Eleitoral 2: https://drive.google.com/file/d/19BkPF3OivbifqbF6C02adwKhRastqE1C/view?usp=sharing
 * Ativ 18A Caderno Dev Mobile: https://github.com/DanielVAraujo/Caderno_Dev_Mobile/wiki/Caderno
 * Ativ 18B Ball Bouncer MIT: https://github.com/DanielVAraujo/Atividade-18-BallBouncer
 
