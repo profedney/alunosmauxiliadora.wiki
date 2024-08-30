@@ -45,6 +45,7 @@
 * Ativ 17B Eleição Eleitoral 2: https://drive.google.com/file/d/19BkPF3OivbifqbF6C02adwKhRastqE1C/view?usp=sharing
 * Ativ 18A Caderno Dev Mobile: https://github.com/DanielVAraujo/Caderno_Dev_Mobile/wiki/Caderno
 * Ativ 18B Ball Bouncer MIT: https://github.com/DanielVAraujo/Atividade-18-BallBouncer
+* Ativ 19 - Atividade concluida - ok
 
 
 
@@ -67,6 +68,7 @@
 * Ativ 14 - Comandos SQL - Caderno vistado OK
 * Ativ 15 - https://github.com/sonecaz0/urna
 * Ativ 16 - caderno: https://github.com/sonecaz0/cadernopythonrenpy/wiki repositorio: https://github.com/sonecaz0/cadernopythonrenpy
+* Ativ 19 - Atividade concluida - ok
 
 
 
@@ -97,6 +99,7 @@
 * Ativ 12 - Questões segurança da informação : https://docs.google.com/document/d/1z4xmftuUrMSGWF3A3b1Fu9LXBknfqCLNwaqRmwkvkh8/edit?usp=sharing
 * Ativ 13 - Elaboração TCC - OK
 * Ativ 17a - Interface Urna no caderno - caderno vistado OK
+* Ativ 19 - Atividade concluida - ok
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -122,6 +125,7 @@
 * aTIV 16 -
 * Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - https://drive.google.com/drive/folders/12CMFk0tph-xWLWnE0nLTFxOiI_qvraif?usp=sharing
+* Ativ 19 - Atividade concluida - ok
 
 
 ### TATIANE MUNIZ
@@ -149,6 +153,7 @@
 * Ativ 17B - Eleição Eleitoral (parte 2) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 * Ativ 18A - Tutorial Java - https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 18B -
+* Ativ 19 - Atividade concluida - ok
 
 ### VINICIUS SOUSA MORAIS
 
@@ -174,3 +179,4 @@
 * Ativ 17B - Urna Eletrônica 2 - https://github.com/Vinicius-X/UrnaEletronica - Repositório: https://vinicius-x.github.io/UrnaEletronica/index.html
 * Ativ 18A - Tutorial ola mundo Java - https://github.com/Vinicius-X/CadernoDev_Mobile/wiki
 * Ativ 18B Ball Bouncer MIT: https://github.com/Vinicius-X/BallBounce_APK
+* Ativ 19 - Atividade concluida - ok
