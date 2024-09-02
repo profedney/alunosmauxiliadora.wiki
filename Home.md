@@ -5,7 +5,7 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* Ativ 1 - 
+* Ativ 1 - https://github.com/profedney/cadernophpedb/wiki#tutorial-5-criando-uma-urna-digital-com-php-e-mysql
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
@@ -22,7 +22,7 @@
 ### DANIEL VITAL ARAUJO
 
 
-* Ativ 1 - 
+* Ativ 1 - Caderno vistado - OK
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
@@ -58,7 +58,7 @@
 
 ### JHONATHAN MARQUES SATURNINO
 
-* Ativ 1 - 
+* Ativ 1 - Caderno vistado - OK
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
@@ -69,7 +69,7 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Ativ 1 - 
+* Ativ 1 - Caderno vistado - OK
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
@@ -80,7 +80,7 @@
 
 ### TATIANE MUNIZ
 
-* Ativ 1 - 
+* Ativ 1 - Caderno vistado - OK
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
@@ -91,7 +91,7 @@
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1 - 
+* Ativ 1 - Caderno vistado - OK
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
