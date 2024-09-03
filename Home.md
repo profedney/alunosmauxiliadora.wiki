@@ -82,7 +82,7 @@
 
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2A - Python: https://github.com/Tatianemun/caderno_dev_mobile/wiki
-* Ativ 
+* Ativ 2B - TCC:  
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
