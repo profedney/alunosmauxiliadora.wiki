@@ -125,6 +125,7 @@
 * aTIV 16 -
 * Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - https://drive.google.com/drive/folders/12CMFk0tph-xWLWnE0nLTFxOiI_qvraif?usp=sharing
+* Ativ 18A - https://github.com/maducz/cadernomobile/wiki
 * Ativ 19 - Atividade concluida - ok
 
 
