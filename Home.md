@@ -5,8 +5,8 @@
 * Repositório GitHub: https://github.com/profedney
 
 
-* Ativ 1 - https://github.com/profedney/cadernophpedb/wiki#tutorial-5-criando-uma-urna-digital-com-php-e-mysql
-* Ativ 2 - Python: https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
+* Ativ 1 - Criação tabela SQL - https://github.com/profedney/cadernophpedb/wiki#tutorial-5-criando-uma-urna-digital-com-php-e-mysql
+* Ativ 2 - Variavél e indentação Python: https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
