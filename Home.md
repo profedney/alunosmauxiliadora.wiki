@@ -23,7 +23,7 @@
 
 
 * Ativ 1 - Caderno vistado - OK
-* Ativ 2 - 
+* Ativ 2 - https://github.com/DanielVAraujo/Atividade-2-Python
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
