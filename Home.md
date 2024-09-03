@@ -37,7 +37,7 @@
 
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://github.com/sonecaz0/cadernopythonrenpy
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
