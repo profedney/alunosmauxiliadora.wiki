@@ -153,7 +153,7 @@
 * Ativ 17a - Interface Urna no caderno - caderno vistado OK
 * Ativ 17B - Eleição Eleitoral (parte 2) - https://drive.google.com/drive/folders/1wcLRgISp3EzSYJS9m2JBoGpWhwWFFjMq?usp=sharing
 * Ativ 18A - Tutorial Java - https://github.com/Tatianemun/caderno_dev_mobile/wiki
-* Ativ 18B -
+* Ativ 18B - Ball Bouncer MIT: https://drive.google.com/file/d/1d28HatXSWChSBqX9l5tZHBT3y8lybw5s/view?usp=sharing
 * Ativ 19 - Atividade concluida - ok
 
 ### VINICIUS SOUSA MORAIS
