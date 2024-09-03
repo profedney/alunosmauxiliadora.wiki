@@ -60,7 +60,7 @@
 
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
-* ATiv 3 - 
+* ATiv 3 - https://drive.google.com/file/d/1DfsqnCZPZEWTR-bfOqozSZojEUuJoQc-/view?usp=sharing
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
