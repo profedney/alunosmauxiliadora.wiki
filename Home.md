@@ -81,7 +81,7 @@
 ### TATIANE MUNIZ
 
 * Ativ 1 - Caderno vistado - OK
-* Ativ 2A -
+* Ativ 2A - Python: https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 
 * ATiv 3 - 
 * ATiv 4 - 
