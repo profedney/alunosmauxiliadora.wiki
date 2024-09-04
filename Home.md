@@ -7,7 +7,7 @@
 
 * Ativ 1 - Criação tabela SQL - https://github.com/profedney/cadernophpedb/wiki#tutorial-5-criando-uma-urna-digital-com-php-e-mysql
 * Ativ 2 - Variavél e indentação Python: https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
@@ -24,7 +24,7 @@
 
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - https://github.com/DanielVAraujo/Atividade-2-Python
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
@@ -38,7 +38,7 @@
 
 * Ativ 1 - 
 * Ativ 2 - https://github.com/sonecaz0/cadernopythonrenpy
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
@@ -58,10 +58,11 @@
 
 ### JHONATHAN MARQUES SATURNINO
 
+* portifolio - https://drive.google.com/file/d/1DfsqnCZPZEWTR-bfOqozSZojEUuJoQc-/view?usp=sharing
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
-* ATiv 3 - https://drive.google.com/file/d/1DfsqnCZPZEWTR-bfOqozSZojEUuJoQc-/view?usp=sharing
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
@@ -85,7 +86,7 @@
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2A - Python: https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
@@ -96,7 +97,7 @@
 
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - Python: https://github.com/Vinicius-X/CadernoPython_Renpy
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6 - 
