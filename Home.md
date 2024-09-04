@@ -96,7 +96,7 @@
 ### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - Caderno vistado - OK
-* Ativ 2 - Python: https://github.com/Vinicius-X/CadernoPython_Renpy
+* Ativ 2 - Variavél e indentação Python: https://github.com/Vinicius-X/CadernoPython_Renpy
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - 
