@@ -25,7 +25,8 @@
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - https://github.com/DanielVAraujo/Atividade-2-Python
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
-* ATiv 4 - https://github.com/sonecaz0/cadernodevmobile/blob/main/att.apk
+* ATiv 4A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile/wiki/Tutorial-1-%E2%80%90-Kotlin
+* Ativ 4B -
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
@@ -39,7 +40,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://github.com/sonecaz0/cadernopythonrenpy
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
-* ATiv 4 - 
+* ATiv 4A - https://github.com/sonecaz0/cadernodevmobile/blob/main/att.apk
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
