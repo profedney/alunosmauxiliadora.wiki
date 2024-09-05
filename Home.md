@@ -88,7 +88,7 @@
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Tatianemun/caderno_dev_mobile/wiki
-* Ativ 4B - 
+* Ativ 4B - Digitaldoodle - Rabisco Digital: 
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
