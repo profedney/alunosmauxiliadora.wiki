@@ -98,7 +98,8 @@
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - Variavél e indentação Python: https://github.com/Vinicius-X/CadernoPython_Renpy
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
-* ATiv 4 - 
+* ATiv 4A - https://github.com/Vinicius-X/CadernoJava/blob/main/main.kt
+* ATiv 4B -
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
