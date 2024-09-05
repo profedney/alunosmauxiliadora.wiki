@@ -8,7 +8,7 @@
 * Ativ 1 - Criação tabela SQL - https://github.com/profedney/cadernophpedb/wiki#tutorial-5-criando-uma-urna-digital-com-php-e-mysql
 * Ativ 2 - Variavél e indentação Python: https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
-* ATiv 4 - 
+* ATiv 4A - https://github.com/profedney/cadernojava/blob/main/main.kt
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
