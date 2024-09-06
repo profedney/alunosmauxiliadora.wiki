@@ -9,7 +9,7 @@
 * Ativ 2 - Variavél e indentação Python: https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - https://github.com/profedney/cadernojava/blob/main/main.kt
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM 
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -27,7 +27,7 @@
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile/wiki/Tutorial-1-%E2%80%90-Kotlin
 * Ativ 4B - Digital Doodle: https://github.com/DanielVAraujo/Atividade-4B-DigitalDoodle
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM - Atividade ok
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -65,7 +65,7 @@
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM - Atividade ok
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -77,7 +77,7 @@
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * ATiv 3 - 
 * ATiv 4 - 
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM - Atividade ok
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -90,7 +90,7 @@
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 4B - Digitaldoodle - Rabisco Digital: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/DigitalDoodle.apk
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM - Atividade ok
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -102,6 +102,6 @@
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Vinicius-X/CadernoJava-DevMobile/wiki
 * ATiv 4B - Digitaldoodle - Rabisco Digital: https://github.com/Vinicius-X/CadernoJava-DevMobile
-* ATiv 5 - 
+* ATiv 5 - Apresentação SCRUM - Atividade ok
 * ATiv 6 - 
 * Ativ 7 - 
