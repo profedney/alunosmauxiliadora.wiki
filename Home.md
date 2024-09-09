@@ -79,7 +79,7 @@
 * ATiv 4 - 
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://github.com/maducz/eleicao
 
 
 ### TATIANE MUNIZ
