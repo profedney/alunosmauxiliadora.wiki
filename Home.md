@@ -75,7 +75,7 @@
 * Ativ 1 - Caderno vistado - OK
 * Ativ 2 - https://github.com/profedney/caderno_python_renpy/blob/main/script2.py
 * Ativ 2B - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
-* ATiv 3 - 
+* ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4 - 
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
