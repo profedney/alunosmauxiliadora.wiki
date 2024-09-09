@@ -42,7 +42,7 @@
 * ATiv 3 - Atividade on line Escola Sequencial - Atividade OK
 * ATiv 4A - https://github.com/sonecaz0/cadernodevmobile/blob/main/att.apk
 * ATiv 5 - 
-* ATiv 6 - 
+* ATiv 6 - https://github.com/sonecaz0/votaai
 * Ativ 7 - 
 
 
