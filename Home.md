@@ -91,7 +91,8 @@
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 4B - Digitaldoodle - Rabisco Digital: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/DigitalDoodle.apk
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
-* ATiv 6 - 
+* ATiv 6A - 
+* ATiv 6B - https://drive.google.com/file/d/1Q6R0kYtwMVGhbYU7GDaHmNGmJzQEvE5B/view?usp=sharing
 * Ativ 7 - 
 
 
