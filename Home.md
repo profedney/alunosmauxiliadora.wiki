@@ -103,5 +103,5 @@
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Vinicius-X/CadernoJava-DevMobile/wiki
 * ATiv 4B - Digitaldoodle - Rabisco Digital: https://github.com/Vinicius-X/CadernoJava-DevMobile
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
-* ATiv 6 - 
+* ATiv 6 - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 7 - 
