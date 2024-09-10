@@ -67,7 +67,7 @@
 * ATiv 4 - 
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
-* Ativ 7 - 
+* Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -80,6 +80,7 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
 * Ativ 6B - https://github.com/maducz/eleicao SITE: https://maducz.github.io/eleicao/
+* Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 
 
 ### TATIANE MUNIZ
@@ -93,7 +94,7 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6A - 
 * ATiv 6B - https://drive.google.com/file/d/1Q6R0kYtwMVGhbYU7GDaHmNGmJzQEvE5B/view?usp=sharing
-* Ativ 7 - 
+* Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 
 
 ### VINICIUS SOUSA MORAIS
