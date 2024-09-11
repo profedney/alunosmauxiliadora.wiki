@@ -30,6 +30,7 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
 * Ativ 7 - 
+* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 
@@ -43,7 +44,8 @@
 * ATiv 4A - https://github.com/sonecaz0/cadernodevmobile/blob/main/att.apk
 * ATiv 5 - 
 * ATiv 6 - https://github.com/sonecaz0/votaai
-* Ativ 7 - 
+* Ativ 7 -  
+* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### ISABELA RUBINHO MARTINS
@@ -68,6 +70,7 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
+* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -95,6 +98,7 @@
 * ATiv 6A - 
 * ATiv 6B - https://drive.google.com/file/d/1Q6R0kYtwMVGhbYU7GDaHmNGmJzQEvE5B/view?usp=sharing
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
+* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### VINICIUS SOUSA MORAIS
@@ -106,4 +110,5 @@
 * ATiv 4B - Digitaldoodle - Rabisco Digital: https://github.com/Vinicius-X/CadernoJava-DevMobile
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - https://github.com/Vinicius-X/UrnaEletronica
-* Ativ 7 - 
+* Ativ 7 -
+* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing 
