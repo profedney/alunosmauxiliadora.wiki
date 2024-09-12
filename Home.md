@@ -30,7 +30,8 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing 
-* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 8 -
+* Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 * Ativ 10B - PaintPot: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 
@@ -47,7 +48,8 @@
 * ATiv 5 - 
 * ATiv 6 - https://github.com/sonecaz0/votaai
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 8 -
+* Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### ISABELA RUBINHO MARTINS
@@ -72,7 +74,8 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
-* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 8 -
+* Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -102,7 +105,8 @@
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 * Ativ 8-  
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
-* Ativ 10 - PaintPot: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/PaintPot.apk
+* Ativ 10A -
+* Ativ 10B - PaintPot: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/PaintPot.apk
 
 
 ### VINICIUS SOUSA MORAIS
@@ -116,4 +120,4 @@
 * ATiv 6A -
 * ATiv 6B - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing 
+* Ativ 8 -
