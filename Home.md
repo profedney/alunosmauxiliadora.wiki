@@ -29,7 +29,7 @@
 * Ativ 4B - Digital Doodle: https://github.com/DanielVAraujo/Atividade-4B-DigitalDoodle
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6 - 
-* Ativ 7 - 
+* Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing 
 * Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
@@ -44,7 +44,7 @@
 * ATiv 4A - https://github.com/sonecaz0/cadernodevmobile/blob/main/att.apk
 * ATiv 5 - 
 * ATiv 6 - https://github.com/sonecaz0/votaai
-* Ativ 7 -  
+* Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
@@ -111,5 +111,5 @@
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
 * ATiv 6A -
 * ATiv 6B - https://github.com/Vinicius-X/UrnaEletronica
-* Ativ 7 -
+* Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing 
