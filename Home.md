@@ -31,8 +31,8 @@
 * ATiv 6 - 
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing 
 * Ativ 8B -  Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
-*Ativ 10A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
-*Ativ 10B - PaintPot: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
+* Ativ 10A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
+* Ativ 10B - PaintPot: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 
 
 
