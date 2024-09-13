@@ -90,6 +90,7 @@
 * Ativ 6B - https://github.com/maducz/eleicao SITE: https://maducz.github.io/eleicao/
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 * Ativ 11A - Caderno vistado - ok
+* Ativ 11B - Repositorio : https://github.com/maducz/titioalbum Site:https://maducz.github.io/titioalbum/
 
 ### TATIANE MUNIZ
 
