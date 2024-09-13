@@ -107,8 +107,6 @@
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A - Tutorial Kotlin: https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 10B - PaintPot: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/PaintPot.apk
-* Ativ 11A -
-* Ativ 11B - Álbum de Fotos: https://drive.google.com/file/d/1rB40vrOigYpSbXmYqO12Jx09Lm6iZ0t5/view?usp=sharing
 
 
 ### VINICIUS SOUSA MORAIS
@@ -126,3 +124,5 @@
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A -
 * Ativ 10B - PaintPot: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/PotedeTinta.apk
+* Ativ 11A -
+* Ativ 11B - Álbum de Fotos: https://drive.google.com/file/d/1rB40vrOigYpSbXmYqO12Jx09Lm6iZ0t5/view?usp=sharing
