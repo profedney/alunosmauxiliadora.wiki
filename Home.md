@@ -125,4 +125,4 @@
 * Ativ 10A -
 * Ativ 10B - PaintPot: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/PotedeTinta.apk
 * Ativ 11A -
-* Ativ 11B - Álbum de Fotos: https://drive.google.com/file/d/1rB40vrOigYpSbXmYqO12Jx09Lm6iZ0t5/view?usp=sharing
+* Ativ 11B - Álbum de Fotos: https://vinicius-x.github.io/AlbumCRK/
