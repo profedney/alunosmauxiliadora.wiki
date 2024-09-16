@@ -12,6 +12,7 @@
 * ATiv 5 - Apresentação SCRUM 
 * ATiv 6 - 
 * Ativ 7 - 
+* Ativ 11 - Album Responsivo: https://github.com/profedney/foto2
 
 
 
