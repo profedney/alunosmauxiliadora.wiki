@@ -29,9 +29,10 @@
 * ATiv 4A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile/wiki/Tutorial-1-%E2%80%90-Kotlin
 * Ativ 4B - Digital Doodle: https://github.com/DanielVAraujo/Atividade-4B-DigitalDoodle
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
-* ATiv 6 - 
+* ATiv 6A - Questões: OK
+* Ativ 6B - Debate: OK
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing 
-* Ativ 8 -
+* Ativ 8 - Questões Deep Web: OK
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A - Tutorial Kotlin: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 * Ativ 10B - PaintPot: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
