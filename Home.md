@@ -39,6 +39,7 @@
 * Ativ 10B - PaintPot: https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 * Ativ 11 - Album de Fotos: https://github.com/DanielVAraujo/Atividade-11-Album-de-Fotos   Site:https://danielvaraujo.github.io/Atividade-11-Album-de-Fotos/
 * ATiv 12 - Desenvolvimento TCC - ok
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 
@@ -55,6 +56,7 @@
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 8 -
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### ISABELA RUBINHO MARTINS
@@ -82,6 +84,7 @@
 * Ativ 8 -
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * ATiv 12 - Desenvolvimento TCC - ok
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -98,6 +101,7 @@
 * Ativ 11A - Caderno vistado - ok
 * Ativ 11B - Repositorio : https://github.com/maducz/titioalbum Site:https://maducz.github.io/titioalbum/
 * ATiv 12 - Desenvolvimento TCC - ok
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### TATIANE MUNIZ
@@ -119,7 +123,7 @@
 * Ativ 11A - Caderno vistado - ok
 * Ativ 11B - Repositório: https://github.com/Tatianemun/albumtitio2    Site: https://tatianemun.github.io/albumtitio2/
 * ATiv 12 - Desenvolvimento TCC - ok
-
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 ### VINICIUS SOUSA MORAIS
@@ -140,6 +144,7 @@
 * Ativ 11A - Caderno vistado - ok
 * Ativ 11B - Álbum de Fotos: https://vinicius-x.github.io/AlbumCRK/
 * ATiv 12 - Desenvolvimento TCC - ok
+* ATiv 13 - Podcast 2 - https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 
 
 
