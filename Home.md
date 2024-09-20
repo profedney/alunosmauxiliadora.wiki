@@ -117,6 +117,7 @@
 * Ativ 10A - Tutorial Kotlin: https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 10B - PaintPot: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/PaintPot.apk
 * Ativ 11A - Caderno vistado - ok
+* Ativ 11B - Repositório: https://github.com/Tatianemun/albumtitio2    Site: https://tatianemun.github.io/albumtitio2/
 * ATiv 12 - Desenvolvimento TCC - ok
 
 
