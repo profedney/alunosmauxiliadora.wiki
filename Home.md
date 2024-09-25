@@ -40,6 +40,8 @@
 * Ativ 11 - Album de Fotos: https://github.com/DanielVAraujo/Atividade-11-Album-de-Fotos   Site:https://danielvaraujo.github.io/Atividade-11-Album-de-Fotos/
 * ATiv 12 - Desenvolvimento TCC - ok
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 - ok caderno vistado
+* ATiv 15 - 
 
 
 
@@ -57,6 +59,8 @@
 * Ativ 8 -
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 - ok caderno vistado
+* ATiv 15 - ok caderno vistado
 
 
 ### ISABELA RUBINHO MARTINS
@@ -102,6 +106,8 @@
 * Ativ 11B - Repositorio : https://github.com/maducz/titioalbum Site:https://maducz.github.io/titioalbum/
 * ATiv 12 - Desenvolvimento TCC - ok
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 - 
+* ATiv 15 - ok caderno vistado
 
 
 ### TATIANE MUNIZ
@@ -124,6 +130,8 @@
 * Ativ 11B - Repositório: https://github.com/Tatianemun/albumtitio2    Site: https://tatianemun.github.io/albumtitio2/
 * ATiv 12 - Desenvolvimento TCC - ok
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 - ok caderno vistado
+* ATiv 15 - ok caderno vistado
 
 
 ### VINICIUS SOUSA MORAIS
@@ -145,6 +153,8 @@
 * Ativ 11B - Álbum de Fotos: https://vinicius-x.github.io/AlbumCRK/
 * ATiv 12 - Desenvolvimento TCC - ok
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 - ok caderno vistado
+* ATiv 15 - ok caderno vistado
 
 
 
