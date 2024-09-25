@@ -58,6 +58,9 @@
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 8 -
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* ATiv 10 - 
+* Ativ 11 - 
+* Ativ 12 - 
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
@@ -87,8 +90,12 @@
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
 * Ativ 8 -
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* ATiv 10 -
+* ATiv 11 - 
 * ATiv 12 - Desenvolvimento TCC - ok
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
+* Ativ 14 -
+* ATiv 15 - 
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
