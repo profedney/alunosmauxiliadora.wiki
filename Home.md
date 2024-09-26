@@ -149,10 +149,10 @@
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Vinicius-X/CadernoJava-DevMobile/wiki
 * ATiv 4B - Digitaldoodle - Rabisco Digital: https://github.com/Vinicius-X/CadernoJava-DevMobile
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
-* ATiv 6A -
+* ATiv 6A - Questões: OK
 * ATiv 6B - https://github.com/Vinicius-X/UrnaEletronica
 * Ativ 7 - TCC: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 8 -
+* Ativ 8 - Questões Deep Web: OK
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A - Tutorial Kotlin: https://github.com/Vinicius-X/CadernoJava-DevMobile/wiki
 * Ativ 10B - PaintPot: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/PotedeTinta.apk
