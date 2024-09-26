@@ -162,6 +162,5 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
-* ATiv 16 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
