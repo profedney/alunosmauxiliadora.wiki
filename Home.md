@@ -42,6 +42,7 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - 
+* Ativ 16 - 
 
 
 
@@ -64,6 +65,7 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
+* Ativ 16 - 
 
 
 ### ISABELA RUBINHO MARTINS
@@ -96,6 +98,7 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 -
 * ATiv 15 - 
+* Ativ 16 - 
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -126,10 +129,10 @@
 * ATiv 4A - Tutorial "olá mundo Koplin": https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 4B - Digitaldoodle - Rabisco Digital: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/DigitalDoodle.apk
 * ATiv 5 - Apresentação SCRUM - Atividade ok: https://www.canva.com/design/DAGP_v1MRTc/DbZcnJgHmWV-RmRxdKXMow/view?utm_content=DAGP_v1MRTc&utm_campaign=designshare&utm_medium=link&utm_source=editor
-* ATiv 6A - 
+* ATiv 6A - Questões: OK
 * ATiv 6B - https://drive.google.com/file/d/1Q6R0kYtwMVGhbYU7GDaHmNGmJzQEvE5B/view?usp=sharing
 * Ativ 7 - TCC: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true 
-* Ativ 8-  
+* Ativ 8 -  Questões Deep Web: OK
 * Ativ 9 - Podcast: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 10A - Tutorial Kotlin: https://github.com/Tatianemun/caderno_dev_mobile/wiki
 * Ativ 10B - PaintPot: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/PaintPot.apk
@@ -139,6 +142,7 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
+* Ativ 16 - 
 
 
 ### VINICIUS SOUSA MORAIS
@@ -162,5 +166,6 @@
 * ATiv 13 - Podcast 2: https://docs.google.com/document/d/1CJwZ7eQmuWBsts5ucEeUa_kB695aODj7jceQ1YnKoCo/edit?usp=sharing
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
+* Ativ 16 - ok caderno vistado
 
 
