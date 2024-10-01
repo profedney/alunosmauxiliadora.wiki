@@ -45,7 +45,8 @@
 * ATiv 15 - 
 * Ativ 16 - ok caderno vistado
 * Ativ 17 - ok caderno vistado
-* Ativ 18 - OK - Orientação TCC
+* Ativ 18 - ok - apresentação Urna Eletronica
+* Ativ 19 - OK - Orientação TCC
 
 
 
@@ -70,8 +71,9 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
-* Ativ 17 - 
-* Ativ 18 - OK - Orientação TCC
+* Ativ 17 - ok caderno vistado
+* Ativ 18 - ok - apresentação Urna Eletronica
+* Ativ 19 - OK - Orientação TCC
 
 
 ### ISABELA RUBINHO MARTINS
@@ -106,6 +108,9 @@
 * Ativ 14 -
 * ATiv 15 - 
 * Ativ 16 - 
+* ATiv 17 -
+* Ativ 18 -
+* ATiv 19 -
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -126,6 +131,10 @@
   Áudio: https://podcasters.spotify.com/pod/show/angry5
 * Ativ 14 - 
 * ATiv 15 - ok caderno vistado
+* ATiv 16 -
+* Ativ 17 -
+* Ativ 18 -
+* ATiv 19 - 
 
 
 ### TATIANE MUNIZ
@@ -151,8 +160,10 @@
   Áudio: https://podcasters.spotify.com/pod/show/angry5
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
-* Ativ 16 - 
-* Ativ 18 - OK - Orientação TCC
+* Ativ 16 - ok caderno vistado
+* ATiv 17 - ok caderno vistado
+* ATiv 18 - 
+* Ativ 19 - OK - Orientação TCC
 
 
 
@@ -179,7 +190,9 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
-* Ativ 18 - OK - Orientação TCC
+* ATiv 17 - ok caderno vistado
+* ATiv 18 - 
+* Ativ 19 - OK - Orientação TCC
 
 
 
