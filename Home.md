@@ -191,7 +191,7 @@
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
 * Ativ 17 - ok caderno vistado
-* Ativ 18 - ok - apresentação Urna Eletronica
+* Ativ 18 - ok - apresentação Urna Eletronica (Repositório: https://github.com/Tatianemun/eleicao)
 * Ativ 19 - OK - Orientação TCC
 
 
