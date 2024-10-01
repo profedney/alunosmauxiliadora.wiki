@@ -108,8 +108,8 @@
 * Ativ 14 -
 * ATiv 15 - 
 * Ativ 16 - 
-* ATiv 17 -
-* Ativ 18 -
+* Ativ 17 - ok caderno vistado
+* Ativ 18 - ok - apresentação Urna Eletronica
 * ATiv 19 -
 
 
@@ -132,8 +132,8 @@
 * Ativ 14 - 
 * ATiv 15 - ok caderno vistado
 * ATiv 16 -
-* Ativ 17 -
-* Ativ 18 -
+* Ativ 17 - ok caderno vistado
+* Ativ 18 - ok - apresentação Urna Eletronica
 * ATiv 19 - 
 
 
@@ -161,8 +161,8 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
-* ATiv 17 - ok caderno vistado
-* ATiv 18 - 
+* Ativ 17 - ok caderno vistado
+* Ativ 18 - ok - apresentação Urna Eletronica
 * Ativ 19 - OK - Orientação TCC
 
 
@@ -190,8 +190,8 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
-* ATiv 17 - ok caderno vistado
-* ATiv 18 - 
+* Ativ 17 - ok caderno vistado
+* Ativ 18 - ok - apresentação Urna Eletronica
 * Ativ 19 - OK - Orientação TCC
 
 
