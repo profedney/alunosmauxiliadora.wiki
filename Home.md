@@ -71,7 +71,7 @@
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
 * Ativ 17 - 
-* Ativ 18 -
+* Ativ 18 - OK - Orientação TCC
 
 
 ### ISABELA RUBINHO MARTINS
@@ -152,6 +152,8 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - 
+* Ativ 18 - OK - Orientação TCC
+
 
 
 ### VINICIUS SOUSA MORAIS
@@ -177,5 +179,7 @@
 * Ativ 14 - ok caderno vistado
 * ATiv 15 - ok caderno vistado
 * Ativ 16 - ok caderno vistado
+* Ativ 18 - OK - Orientação TCC
+
 
 
