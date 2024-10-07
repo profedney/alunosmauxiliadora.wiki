@@ -76,7 +76,7 @@
 ### TATIANE MUNIZ
 
 * Ativ 1 - A - caderno vistado - OK
-*          B - repositório - 
+* B - repositório - 
 * Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
