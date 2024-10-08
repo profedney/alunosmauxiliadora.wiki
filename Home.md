@@ -77,7 +77,7 @@
 
 * Ativ 1 - A - caderno vistado - OK
 * B - repositório - https://github.com/Tatianemun/blog
-* Ativ 2 - 
+* Ativ 2 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
