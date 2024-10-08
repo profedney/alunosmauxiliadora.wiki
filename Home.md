@@ -55,7 +55,7 @@
 ### JHONATHAN MARQUES SATURNINO
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky 
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
@@ -66,7 +66,7 @@
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
