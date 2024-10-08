@@ -87,7 +87,7 @@
 ### VINICIUS SOUSA MORAIS
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
