@@ -68,7 +68,7 @@
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
 * Ativ 1 - 
-* Ativ 2 - TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
+* Ativ 2 - 
 * ATiv 3 - 
 * ATiv 4 - 
 * ATiv 5 - 
