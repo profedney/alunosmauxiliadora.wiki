@@ -21,8 +21,8 @@
 * Ativ 1 - 
 * Ativ 2 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 3 - 
-* ATiv 4 - 
-* ATiv 5 - 
+* ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
+* ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -36,7 +36,7 @@
 * Ativ 2 - 
 * ATiv 3 - A - caderno vistado -OK
 * Ativ 3 - B - Atividade Concluida - OK
-* ATiv 4 - 
+* ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - 
 * ATiv 6 - 
 * Ativ 7 - 
@@ -59,8 +59,8 @@
 * Ativ 2 - TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 3 - A - caderno vistado -OK
 * Ativ 3 - B - Atividade Concluida - OK
-* ATiv 4 - 
-* ATiv 5 - 
+* ATiv 4 -  TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
+* ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -82,8 +82,8 @@
 * Ativ 2 - TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 3 - A - caderno vistado -OK
 * Ativ 3 - B - Atividade Concluida - OK
-* ATiv 4 - 
-* ATiv 5 - 
+* ATiv 4 -  TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
+* ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6 - 
 * Ativ 7 - 
 
@@ -94,8 +94,8 @@
 * Ativ 2 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 3A - caderno vistado -OK
 * Ativ 3B - Atividade Concluida - OK
-* ATiv 4 - 
-* ATiv 5 - 
+* ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
+* ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6 - 
 * Ativ 7 - 
 
