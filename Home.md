@@ -24,6 +24,7 @@
 * ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno vistado OK
+* Ativ 6B - https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 * Ativ 7 - 
 
 
