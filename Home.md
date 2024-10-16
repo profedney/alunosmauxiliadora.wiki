@@ -99,7 +99,7 @@
 * ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno Vistado OK
-* ATiv 6B - Repositório: https://github.com/Vinicius-X/CadernoJava-DevMobile/wiki
+* ATiv 6B - Repositório: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/main.kt
 * Ativ 7 - 
 
 
