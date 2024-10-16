@@ -89,7 +89,6 @@
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A- Caderno Vistado OK
 * ATiv 6B- Repositório: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/main.kt
-
 * Ativ 7 - 
 
 ### VINICIUS SOUSA MORAIS
