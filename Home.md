@@ -93,7 +93,7 @@
 
 ### VINICIUS SOUSA MORAIS
 
-* Ativ 1A - 
+* Ativ 1A - caderno vistado OK
 * Ativ 1B - repositório - https://github.com/Vinicius-X/Blog
 * Ativ 2 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 3A - caderno vistado -OK
