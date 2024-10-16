@@ -63,6 +63,7 @@
 * ATiv 4 -  TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno Vistado OK
+* Ativ 6B - https://github.com/jhowMarqs/caderno-dev-mobile
 * Ativ 7 - 
 
 
