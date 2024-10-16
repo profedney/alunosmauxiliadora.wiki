@@ -84,7 +84,9 @@
 * Ativ 3 - B - Atividade Concluida - OK
 * ATiv 4 -  TCC - Lucky: A Jornada do Valor: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true    Repositório: https://github.com/Tatianemun/TCC--Lucky
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
-* ATiv 6 - 
+* ATiv 6A- 
+* ATiv 6B- Repositório: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/main.kt
+
 * Ativ 7 - 
 
 ### VINICIUS SOUSA MORAIS
@@ -96,8 +98,7 @@
 * Ativ 3B - Atividade Concluida - OK
 * ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
-* ATiv 6A -
-* ATiv 6B -  
+* ATiv 6 - 
 * Ativ 7 - 
 
 
