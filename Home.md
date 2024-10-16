@@ -75,6 +75,7 @@
 * ATiv 4 - 
 * ATiv 5 - 
 * ATiv 6A - Caderno Vistado OK
+* Ativ 6b- Repositório: https://github.com/maducz/cadernomobile/blob/main/main2.kt
 * Ativ 7 - 
 
 ### TATIANE MUNIZ
