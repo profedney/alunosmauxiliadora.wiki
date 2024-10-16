@@ -96,7 +96,8 @@
 * Ativ 3B - Atividade Concluida - OK
 * ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
-* ATiv 6 - 
+* ATiv 6A -
+* ATiv 6B -  
 * Ativ 7 - 
 
 
