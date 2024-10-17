@@ -25,7 +25,7 @@
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno vistado OK
 * Ativ 6B - https://github.com/DanielVAraujo/Caderno-DEV-Mobile
-* Ativ 7 - 
+* Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
 
@@ -40,7 +40,8 @@
 * ATiv 4 - Rotten Carnis Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
 * ATiv 5 - https://docs.google.com/document/d/14twf6fQkQ2RKb1q7ZWQ_SpILnOiedsIwTfJL4KeBhTM/edit?usp=sharing
 * ATiv 6 - 
-* Ativ 7 - 
+* Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
+
 
 
 ### ISABELA RUBINHO MARTINS
@@ -102,7 +103,7 @@
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno Vistado OK
 * ATiv 6B - Repositório: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/main.kt
-* Ativ 7 - 
+* Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 
 
 
