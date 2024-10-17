@@ -65,7 +65,7 @@
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A - Caderno Vistado OK
 * Ativ 6B - https://github.com/jhowMarqs/caderno-dev-mobile
-* Ativ 7 - 
+* Ativ 7 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -77,7 +77,7 @@
 * ATiv 5 - 
 * ATiv 6A - Caderno Vistado OK
 * Ativ 6b- Repositório: https://github.com/maducz/cadernomobile/blob/main/main2.kt
-* Ativ 7 - 
+* Ativ 7 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky
 
 ### TATIANE MUNIZ
 
@@ -90,7 +90,7 @@
 * ATiv 5 - https://docs.google.com/document/d/1Fxmf_Nsul5g-GpX_VzXnsuMatnwdq9ZU1lKKyzrOf6Y/edit?usp=sharing
 * ATiv 6A- Caderno Vistado OK
 * ATiv 6B- Repositório: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/main.kt
-* Ativ 7 - 
+* Ativ 7 - TCC - Lucky: A Jornada do Valor: https://github.com/Tatianemun/TCC--Lucky
 
 ### VINICIUS SOUSA MORAIS
 
