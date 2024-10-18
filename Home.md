@@ -26,7 +26,8 @@
 * ATiv 6A - Caderno vistado OK
 * Ativ 6B - https://github.com/DanielVAraujo/Caderno-DEV-Mobile
 * Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 8 - 
+* Ativ 8A - Ok
+* Ativ 8B - https://prezi.com/view/SZw7DFLQqLmVcEW3KZ0Q/
 
 
 
@@ -92,7 +93,8 @@
 * ATiv 6A- Caderno Vistado OK
 * ATiv 6B- Repositório: https://github.com/Tatianemun/caderno_dev_mobile/blob/main/main.kt
 * Ativ 7 - TCC - Lucky: A Jornada do Valor: https://github.com/profedney/tccmauxiliadora/wiki
-* Ativ 8 - 
+* Ativ 8A - Ok
+* Ativ 8B - https://prezi.com/view/SZw7DFLQqLmVcEW3KZ0Q/
 
 ### VINICIUS SOUSA MORAIS
 
@@ -106,7 +108,8 @@
 * ATiv 6A - Caderno Vistado OK
 * ATiv 6B - Repositório: https://github.com/Vinicius-X/CadernoJava-DevMobile/blob/main/main.kt
 * Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 8 - 
+* Ativ 8A - Ok
+* Ativ 8B - https://prezi.com/view/SZw7DFLQqLmVcEW3KZ0Q/
 
 
 
