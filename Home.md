@@ -29,6 +29,8 @@
 * Ativ 8A - Ok
 * Ativ 8B - Roteiro: https://docs.google.com/document/d/1zbovoei1OzwMXGWk44j2Nkri8OF1oN90jkU9U6yhKdI/edit?usp=sharing    Apresentação: https://prezi.com/view/SZw7DFLQqLmVcEW3KZ0Q/
 * Ativ 9 - Site do Jogo: https://danielvaraujo.github.io/Jogo-RenPy/ - Repositório do Jogo: https://github.com/DanielVAraujo/Jogo-RenPy
+* Ativ 10A - Ok
+* Ativ 10B - Ok
 
 
 
