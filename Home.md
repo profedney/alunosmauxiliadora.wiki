@@ -105,6 +105,8 @@
 * Ativ 8A - Ok
 * Ativ 8B - Roteiro: https://docs.google.com/document/d/1zbovoei1OzwMXGWk44j2Nkri8OF1oN90jkU9U6yhKdI/edit?usp=sharing    Apresentação: https://prezi.com/view/SZw7DFLQqLmVcEW3KZ0Q/
 * Ativ 9 - https://maduucz.itch.io/a-jornada-de-lucky
+* Ativ 10A - Ok caderno vistado
+* Ativ 10B - Repositório: https://github.com/Tatianemun/TCC--Lucky
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 
 
