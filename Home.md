@@ -134,6 +134,6 @@
 * Ativ 10A - Ok
 * Ativ 10B - https://github.com/DanielVAraujo/sitejogo
 * Ativ 11 - TCC - Rotten Carnis: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
-* Ativ 12 - Link Slides: https://seducsp-my.sharepoint.com/:p:/g/personal/00001108739611sp_aluno_educacao_sp_gov_br/EbmWcOV1J3xJu7bAr7kKcwwB5ZCc9VDX_C4dbN4XBXMJIQ?e=ZsnWl2
+* Ativ 12 - Link Slides: https://abrir.link/yUZJy
 
 
