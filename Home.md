@@ -79,6 +79,7 @@
 * Ativ 9 - https://maduucz.itch.io/a-jornada-de-lucky
 * Ativ 10B - Repositório: https://github.com/Tatianemun/TCC--Lucky/releases
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
+* Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 
 
 
@@ -95,6 +96,7 @@
 * Ativ 9 - https://maduucz.itch.io/a-jornada-de-lucky
 * Ativ 10B - Repositório: https://github.com/Tatianemun/TCC--Lucky/releases
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
+* Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 
 
 ### TATIANE MUNIZ
@@ -115,7 +117,7 @@
 * Ativ 10A - Ok caderno vistado
 * Ativ 10B - Repositório: https://github.com/Tatianemun/TCC--Lucky/releases
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
-* Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing
+* Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 
 
 ### VINICIUS SOUSA MORAIS
