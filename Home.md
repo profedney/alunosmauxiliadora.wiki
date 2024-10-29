@@ -32,6 +32,7 @@
 * Ativ 10A - Ok
 * Ativ 10B - https://github.com/DanielVAraujo/sitejogo
 * Ativ 11 - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?tab=t.0
+* Ativ 12 - Link Slides: https://abrir.link/yUZJy
 
 
 
@@ -49,7 +50,7 @@
 * Ativ 7 - TCC 2: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 10B - https://github.com/DanielVAraujo/sitejogo
 * Ativ 11 - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?tab=t.0
-
+* Ativ 12 - Link Slides: https://abrir.link/yUZJy
 
 
 
