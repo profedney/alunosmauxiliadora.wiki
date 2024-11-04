@@ -82,6 +82,7 @@
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
+* Ativ 14 - OK - Caderno Vistado
 
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
@@ -99,6 +100,8 @@
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
+* Ativ 14 - OK - Caderno Vistado
+
 
 
 ### TATIANE MUNIZ
@@ -121,6 +124,8 @@
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
+* Ativ 14 - OK - Caderno Vistado
+
 
 
 ### VINICIUS SOUSA MORAIS
