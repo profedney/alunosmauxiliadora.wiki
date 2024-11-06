@@ -34,7 +34,8 @@
 * Ativ 11 - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?tab=t.0
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
 * Ativ 14 - TCC - ok
-* Ativ 15 - Caderno vistado - ok
+* Ativ 15A - Caderno vistado - ok
+* Ativ 5B - https://github.com/DanielVAraujo/Atividade-4B-DigitalDoodle
 
 
 
