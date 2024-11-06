@@ -98,7 +98,10 @@
 * ATiv 6A - Caderno Vistado OK
 * Ativ 6b- Repositório: https://github.com/maducz/cadernomobile/blob/main/main2.kt
 * Ativ 7 - TCC - Lucky: A Jornada do Valor: https://github.com/profedney/tccmauxiliadora/wiki
+* Ativ 8A - 
+* Ativ 8B - 
 * Ativ 9 - https://maduucz.itch.io/a-jornada-de-lucky
+* Ativ 10A - 
 * Ativ 10B - Repositório: https://github.com/Tatianemun/TCC--Lucky/releases
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
