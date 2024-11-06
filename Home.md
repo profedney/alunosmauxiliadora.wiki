@@ -55,6 +55,7 @@
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
 * Ativ 14 - cederno vistado - TCC - ok
 * Ativ 15 - Caderno vistado - ok
+b https://github.com/sonecaz0/pintar
 
 
 ### ISABELA RUBINHO MARTINS
