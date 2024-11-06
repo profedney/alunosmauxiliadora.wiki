@@ -33,6 +33,8 @@
 * Ativ 10B - https://github.com/DanielVAraujo/sitejogo
 * Ativ 11 - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?tab=t.0
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
+* Ativ 14 - TCC - ok
+* Ativ 15 - Caderno vistado - ok
 
 
 
@@ -51,7 +53,8 @@
 * Ativ 10B - https://github.com/DanielVAraujo/sitejogo
 * Ativ 11 - https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?tab=t.0
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
-
+* Ativ 14 - cederno vistado - TCC - ok
+* Ativ 15 - Caderno vistado - ok
 
 
 ### ISABELA RUBINHO MARTINS
@@ -82,8 +85,8 @@
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
-* Ativ 14 - OK - Caderno Vistado
-
+* Ativ 14 - cederno vistado - TCC - ok
+* Ativ 15 - Caderno vistado - ok
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -100,8 +103,8 @@
 * Ativ 11 - TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 12 - Link da preparação dos slides: https://docs.google.com/document/d/1ePMIP0um3sIYOJ-DkEwid6CJAukXyfExZ7xTr0cAB-Q/edit?usp=sharing    TCC - A Jornada de Lucky: https://docs.google.com/document/d/1b8XlI0ETS0DrrSAEGYH6nHRNIopdHo6Z/edit?usp=sharing&ouid=112399300956089920874&rtpof=true&sd=true
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
-* Ativ 14 - OK - Caderno Vistado
-
+* Ativ 14 - cederno vistado - TCC - ok
+* Ativ 15 - Caderno vistado - ok
 
 
 ### TATIANE MUNIZ
@@ -148,5 +151,6 @@
 * Ativ 11 - TCC - Rotten Carnis: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
-
+* Ativ 14 - cederno vistado - TCC - ok
+* Ativ 15 - Caderno vistado - ok
 
