@@ -55,6 +55,7 @@
 * Ativ 12 - Link Slides: https://abrir.link/yUZJy
 * Ativ 14 - cederno vistado - TCC - ok
 * Ativ 15 - Caderno vistado - ok
+* Ativ 16 - Online meet - OK
 
 
 ### ISABELA RUBINHO MARTINS
@@ -87,6 +88,7 @@
 * Ativ 13 - Caderno vistado/ Atividade online sequencial
 * Ativ 14 - cederno vistado - TCC - ok
 * Ativ 15 - Caderno vistado - ok
+* Ativ 16 - Online meet - OK
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
@@ -134,6 +136,7 @@
 * Ativ 14 - OK - Caderno Vistado
 * Ativ 15A - Caderno vistado - ok
 * Ativ 15B - Ok
+* Ativ 16 - Online meet - OK
 
 
 ### VINICIUS SOUSA MORAIS
@@ -159,3 +162,4 @@
 * Ativ 14 - cederno vistado - TCC - ok
 * Ativ 15A - Caderno vistado - ok
 * Ativ 15B - Pote de Tinta - https://github.com/Vinicius-X/CadernoJava-DevMobile
+* Ativ 16 - Online meet - OK
