@@ -166,3 +166,4 @@
 * Ativ 15B - Pote de Tinta - https://github.com/Vinicius-X/CadernoJava-DevMobile
 * Ativ 16 - Online meet - OK
 * Ativ 17 - Online meet - OK
+* Ativ 18 - TCC 3: https://docs.google.com/document/d/1jl3OA_FQ6Opf_xlah0-4ekZO-CkhTjsXNAhO_vKnu8k/edit?usp=sharing
