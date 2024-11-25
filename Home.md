@@ -20,15 +20,6 @@
 * Portfólio:
 * Repositório Github:
 
-### IAGHO MARTINS CARLOS
-
-* Portfólio:
-* Repositório Github:
-
-### ISABELA RUBINHO MARTINS
-
-* Portfólio:
-* Repositório Github:
 
 ### JHONATHAN MARQUES SATURNINO
 
