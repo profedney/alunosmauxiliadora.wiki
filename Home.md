@@ -40,7 +40,7 @@
 ### TATIANE MUNIZ
 
 * Portfólio:
-* Repositório Github:
+* Repositório Github: https://github.com/Tatianemun
 
 
 ### VINICIUS SOUSA MORAIS
