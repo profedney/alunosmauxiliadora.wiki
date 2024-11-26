@@ -28,12 +28,12 @@
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Portfólio: https://maducz.github.io/Portfolio/
+* Portfólio: 
 * Repositório Github: https://github.com/maducz
 
 ### TATIANE MUNIZ
 
-* Portfólio: https://tatianemun.github.io/PortfolioOficial/
+* Portfólio: 
 * Repositório Github: https://github.com/Tatianemun
 
 
