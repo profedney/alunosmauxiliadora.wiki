@@ -13,7 +13,7 @@
 ### DANIEL VITAL ARAUJO5
 
 * Portfólio: https://danielvaraujo.github.io/Atividade-1-Portifolio/
-* Repositório Github:
+* Repositório Github: https://github.com/DanielVAraujo
 
 ### GUSTAVO SILVA DE OLIVEIRA
 
