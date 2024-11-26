@@ -26,15 +26,9 @@
 * Portfólio:
 * Repositório Github:
 
-### JOÃO PEDRO MACIEL SOUSA
-
-* Portfólio:
-* Repositório Github:
-
-
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
-* Portfólio:
+* Portfólio: https://maducz.github.io/Portfolio/
 * Repositório Github: https://github.com/[maducz](https://github.com/maducz)
 
 ### TATIANE MUNIZ
