@@ -39,7 +39,7 @@
 
 ### VINICIUS SOUSA MORAIS
 
-* Portfólio:
-* Repositório Github:
+* Portfólio: https://vinicius-x.github.io/
+* Repositório Github: https://github.com/Vinicius-X
 
 
