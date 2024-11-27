@@ -24,7 +24,7 @@
 ### JHONATHAN MARQUES SATURNINO
 
 * Portfólio:https://github.com/[jhowMarqs/Portifolio](https://github.com/jhowMarqs/Portifolio)
-* Repositório Github:https://github.com/[jhowMarqs/jhowMarqs](https://github.com/jhowMarqs/jhowMarqs)
+* Repositório Github:https://github.com/jhowMarqs
 
 ### MARIA EDUARDA VIEIRA DA CRUZ
 
