@@ -18,7 +18,7 @@
 ### GUSTAVO SILVA DE OLIVEIRA
 
 * Portfólio: https://sonecaz0.github.io/port3/
-* Repositório Github:
+* Repositório Github: https://github.com/sonecaz0
 
 
 ### JHONATHAN MARQUES SATURNINO
